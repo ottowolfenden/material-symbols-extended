@@ -34,7 +34,6 @@ Below are the icons which have been added so far (original Material Symbols are 
 ### Planned Icons
 
 The following is a list of icons planned to be added, in a rough priority order.
-- **_vector_box** (_vector in a box)
 - **_magnet** (U-shaped magnet)
 - **_ethernet** (cross-section of ethernet connector)
 - **_git_branch_create** (plus icon with small branch icon so as not to conflict with git_branch_staged)
