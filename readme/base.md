@@ -36,7 +36,6 @@ Below are the icons which have been added so far (original Material Symbols are 
 The following is a list of icons planned to be added, in a rough priority order.
 - **_vector_box** (_vector in a box)
 - **_magnet** (U-shaped magnet)
-- **_binary** (zeros and ones in a grid, or just text like "bin" or "0b" in a box)
 - **_ethernet** (cross-section of ethernet connector)
 - **_git_branch_create** (plus icon with small branch icon so as not to conflict with git_branch_staged)
 - **_git_branch_delete** (bin icon with small branch icon for consistency with git_branch_create)
