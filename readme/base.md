@@ -34,14 +34,21 @@ Below are the icons which have been added so far (original Material Symbols are 
 ### Planned Icons
 
 The following is a list of icons planned to be added, in a rough priority order.
+- **_move_file** (draft with arrow)
+- **_move_folder** (folder with arrow)
+- **_parent_directory** (folder within folder with arrow up? or outer folder filled? could use folder_match)
+- **_child_directory** (folder within folder with arrow down? or inner folder filled? could use folder_match)
+- **_sibling_directory** (two folders side by side)
+- **_sibling_directory_next** (two folders side by side)
+- **_sibling_directory_previous** (two folders side by side)
 - **_magnet** (U-shaped magnet)
 - **_ethernet** (cross-section of ethernet connector)
 - **_git_branch_create** (plus icon with small branch icon so as not to conflict with git_branch_staged)
 - **_git_branch_delete** (bin icon with small branch icon for consistency with git_branch_create)
-- **_folder_git_clone**
+- **_folder_git_clone** (_folder_git with download icon or git branch with small download icon)
 - **_file_location** (draft with location pin)
 - **_folder_location** (folder with location pin)
-- **_command_palette** (magnifying glass with small bolt symbol)
+- **_command_palette** (magnifying glass with small bolt symbol or bolt with small magnifying glass?)
 
 ## Using on the web
 
