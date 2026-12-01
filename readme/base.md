@@ -42,8 +42,6 @@ The following is a list of icons planned to be added, in a rough priority order.
 - **_sibling_directory** (two folders side by side)
 - **_sibling_directory_next** (two folders side by side)
 - **_sibling_directory_previous** (two folders side by side)
-- **_git_view** (git branch with eye or in frame like view_in_ar icon)
-- **_git_view_off** (git view crossed out)
 - `git status --short` icons
     - **_git_changed_modified** (*M)
     - **_git_changed_added** (*A)
