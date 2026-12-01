@@ -3363,7 +3363,6 @@ The following is a list of icons planned to be added, in a rough priority order.
     - **_lang_graphql**
     - **_lang_groovy**
     - **_lang_haskell**
-    - **_lang_terraform**
     - **_lang_html**
     - **_lang_java**
     - **_lang_js**
@@ -3387,6 +3386,7 @@ The following is a list of icons planned to be added, in a rough priority order.
     - **_lang_sql**
     - **_lang_svelte**
     - **_lang_swift**
+    - **_lang_terraform**
     - **_lang_tex**
     - **_lang_toml**
     - **_lang_ts**
