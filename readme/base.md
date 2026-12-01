@@ -34,7 +34,6 @@ Below are the icons which have been added so far (original Material Symbols are 
 ### Planned Icons
 
 The following is a list of icons planned to be added, in a rough priority order.
-- **_symlink** (curved arrow like _file_symlink, folder_symlink and forward, maybe upside down to signify that the original comes from somewhere else; then could change other symlink icons to match)
 - **_hard_link** (similar to network_node with no arrow to signify that hard links have no direction, or like symlink with the arrow from a hash? or multiple arrow pointing at the same point? or something that symbolises a duplicate inode?)
 - **_parent_directory** (folder within folder with arrow up? or outer folder filled? could use folder_match)
 - **_child_directory** (folder within folder with arrow down? or inner folder filled? could use folder_match)
