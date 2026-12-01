@@ -29,6 +29,7 @@ for icon in newIcons:
     used.add(cp)
 
 assert len(set(codepoints.values())) == len(codepoints.values()), "duplicate codepoints"
+assert set(codepoints.keys()) == set(names), "directories in svgs don't match data.json"
 
 data["displayOrder"] += [s for s in names if s not in data["displayOrder"]]
 
