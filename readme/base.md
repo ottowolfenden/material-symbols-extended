@@ -14,7 +14,7 @@ To download, clone the repository or use the links below for zip archives. Ligat
 ## Icons
 Below are the icons which have been added so far (original Material Symbols are also included in the font and can be browsed at [Google Fonts](https://fonts.google.com/icons)). The tables below display the non-fill and fill variants at optical sizes of 24px and 48px (actually displayed at 50px and 70px respectively). Some icons do not have a fill variant but are still present in the fill variant fonts (consistent with original fonts). The icon table headings can be clicked to expand/collapse them, and clicking on an icon opens its folder with SVGs for all variants.
 <details open>
-    <summary><h3>24px Icons</h3></summary>
+    <summary><h3>24px Icons</h3>&nbsp;&nbsp;&nbsp;(click to expand/collapse)</summary>
     <div align="center">
         <table id="icons-24">
         </table>
@@ -23,7 +23,7 @@ Below are the icons which have been added so far (original Material Symbols are 
 </details>
 
 <details>
-    <summary><h3>48px Icons</h3></summary>
+    <summary><h3>48px Icons</h3>&nbsp;&nbsp;&nbsp;(click to expand/collapse)</summary>
     <div align="center">
         <table id="icons-48">
         </table>
@@ -31,7 +31,9 @@ Below are the icons which have been added so far (original Material Symbols are 
     </div>
 </details>
 
-### Planned Icons
+
+<details>
+    <summary><h3>Planned Icons</h3>&nbsp;&nbsp;&nbsp;(click to expand/collapse)</summary>
 
 The following is a list of icons planned to be added, in a rough priority order.
 - **_hard_link** (similar to network_node with no arrow to signify that hard links have no direction, or like symlink with the arrow from a hash? or multiple arrow pointing at the same point? or something that symbolises a duplicate inode?)
@@ -67,6 +69,55 @@ The following is a list of icons planned to be added, in a rough priority order.
 - **_file_location** (draft with location pin)
 - **_folder_location** (folder with location pin)
 - **_command_palette** (magnifying glass with small bolt symbol or bolt with small magnifying glass?)
+- **_protobuf**
+- programming languages (potentially)
+    - **_lang_asm**
+    - **_lang_c**
+    - **_lang_cpp**
+    - **_lang_csharp**
+    - **_lang_css**
+    - **_lang_dart**
+    - **_lang_docker**
+    - **_lang_fsharp**
+    - **_lang_go**
+    - **_lang_graphql**
+    - **_lang_groovy**
+    - **_lang_haskell**
+    - **_lang_terraform**
+    - **_lang_html**
+    - **_lang_java**
+    - **_lang_js**
+    - **_lang_json**
+    - **_lang_julia**
+    - **_lang_kotlin**
+    - **_lang_lean**
+    - **_lang_lua**
+    - **_lang_markdown**
+    - **_lang_nix**
+    - **_lang_objectivec**
+    - **_lang_php**
+    - **_lang_python**
+    - **_lang_qml**
+    - **_lang_r**
+    - **_lang_react**
+    - **_lang_ruby**
+    - **_lang_rust**
+    - **_lang_sass**
+    - **_lang_scala**
+    - **_lang_sql**
+    - **_lang_svelte**
+    - **_lang_swift**
+    - **_lang_tex**
+    - **_lang_toml**
+    - **_lang_ts**
+    - **_lang_vb**
+    - **_lang_vue**
+    - **_lang_xaml**
+    - **_lang_xml**
+    - **_lang_yaml**
+    - **_lang_zig**
+
+</details>
 
 ## Using on the web
 
