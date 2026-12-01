@@ -34,8 +34,6 @@ Below are the icons which have been added so far (original Material Symbols are 
 ### Planned Icons
 
 The following is a list of icons planned to be added, in a rough priority order.
-- **_move_file** (draft with arrow)
-- **_move_folder** (folder with arrow)
 - **_parent_directory** (folder within folder with arrow up? or outer folder filled? could use folder_match)
 - **_child_directory** (folder within folder with arrow down? or inner folder filled? could use folder_match)
 - **_sibling_directory** (two folders side by side)
