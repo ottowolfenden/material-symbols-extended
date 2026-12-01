@@ -1,7 +1,5 @@
 #!/bin/bash
 
-set -eo pipefail
-
 cd "$(dirname "${BASH_SOURCE[0]}")"/.. || exit 1
 source "src/utils.sh"
 
@@ -18,7 +16,7 @@ totalcount="$((${#props[@]} * $(ls svgs | wc -l)))"
 mkdir -p fonts
 
 printf 'assigning codepoints\n'
-python src/set-codepoints.py
+python src/set-codepoints.py || exit 1
 printf 'adding svgs to fonts\n'
 
 while IFS= read -r details; do
@@ -34,4 +32,6 @@ done < <(
 
 wait
 
-rprintf1 'added %d/%d svgs to fonts\n' "$totalcount" "$totalcount"
+rprintf1 'added %d/%d svgs to fonts\n' "$count" "$totalcount"
+
+[[ "$count" != "$totalcount" ]] && { printf1 'failed to add all svgs\n'; exit 1; } || true
