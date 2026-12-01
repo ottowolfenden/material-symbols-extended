@@ -3230,6 +3230,7 @@ Below are the icons which have been added so far (original Material Symbols are 
 ### Planned Icons
 
 The following is a list of icons planned to be added, in a rough priority order.
+- **_symlink** (curved arrow like _file_symlink, folder_symlink and forward; could have dashed/non-dashed for soft/hard link)
 - **_parent_directory** (folder within folder with arrow up? or outer folder filled? could use folder_match)
 - **_child_directory** (folder within folder with arrow down? or inner folder filled? could use folder_match)
 - **_to_parent_directory** (_parent_directory with arrow)
