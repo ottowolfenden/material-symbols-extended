@@ -3346,7 +3346,6 @@ The following is a list of icons planned to be added, in a rough priority order.
     - **_git_staged_typechange** (+T)
     - **_git_staged_renamed** (+R)
     - **_git_staged_copied** (+C)
-- **_git_branch_conflict** (git branch with !)
 - **_folder_home_alt** (folder with tilde)
 - **_path_posix_home_copy** (copy path with tilde)
 - **_folder_git_clone** (_folder_git with download icon or git branch with small download icon)
