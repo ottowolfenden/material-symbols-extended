@@ -2,6 +2,7 @@
     "codepoints": {
         "bin_box": "0x10FFBA",
         "book_code": "0x10FFFD",
+        "code_css": "0x10FFAC",
         "code_js": "0x10FFAE",
         "code_ts": "0x10FFAD",
         "file_3d": "0x10FFFC",
@@ -163,7 +164,8 @@
         "size_data_pebibyte",
         "size_data_exbibyte",
         "code_js",
-        "code_ts"
+        "code_ts",
+        "code_css"
     ],
     "glyphNames": {
         ".": "period",

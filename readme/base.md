@@ -55,7 +55,6 @@ The following is a list of icons planned to be added, in a rough priority order.
     - **_code_c** ("C" in a hexagon)
     - **_code_cpp** ("++" or "C++" in a box or alone)
     - **_code_csharp** ("#" or "C#" alone or in a hexagon)
-    - **_code_css** ("CSS" in a box positioned at the bottom, potentially with sharp top left corner)
     - **_code_go** ("GO" in a box or alone)
     - **_code_graphql** (hexagon of nodes)
     - **_code_groovy** ("G" in a circle, potentially serif)
