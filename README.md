@@ -3433,45 +3433,37 @@ The following is a list of icons planned to be added, in a rough priority order.
     - **_git_staged_typechange** (+T)
     - **_git_staged_renamed** (+R)
     - **_git_staged_copied** (+C)
-- **_sync_git** (sync icon with small git branch)
-- programming languages (potentially)
-    - **_lang_asm**
-    - **_lang_c**
-    - **_lang_cpp**
-    - **_lang_csharp**
-    - **_lang_css**
-    - **_lang_dart**
-    - **_lang_go**
-    - **_lang_graphql**
-    - **_lang_groovy**
-    - **_lang_haskell**
-    - **_lang_html**
-    - **_lang_java**
-    - **_lang_js**
-    - **_lang_json**
-    - **_lang_kotlin**
-    - **_lang_lua**
-    - **_lang_markdown**
-    - **_lang_php**
-    - **_lang_python**
-    - **_lang_qml**
-    - **_lang_r**
-    - **_lang_react**
-    - **_lang_ruby**
-    - **_lang_rust**
-    - **_lang_sass**
-    - **_lang_scala**
-    - **_lang_sql**
-    - **_lang_svelte**
-    - **_lang_swift**
-    - **_lang_terraform**
-    - **_lang_toml**
-    - **_lang_ts**
-    - **_lang_vb**
-    - **_lang_vue**
-    - **_lang_xaml**
-    - **_lang_xml**
-    - **_lang_yaml**
+- programming languages logos (quotes below refer to material symbols-style text, maybe use generic names?)
+    - **_code_asm** ("ASM" in a box)
+    - **_code_c** ("C" in a hexagon)
+    - **_code_cpp** ("++" or "C++" in a box or alone)
+    - **_code_csharp** ("#" or "C#" alone or in a hexagon)
+    - **_code_css** ("CSS" in a box positioned at the bottom, potentially with sharp top left corner)
+    - **_code_go** ("GO" in a box or alone)
+    - **_code_graphql** (hexagon of nodes)
+    - **_code_haskell** (redrawn haskell logo as already close to material symbols style)
+    - **_code_html** (\<\> positioned or combined in a way to avoid conflict with general code icon or alias for existing icon)
+    - **_code_java** (generic coffee cup with braces)
+    - **_code_js** ("JS" in bottom left of square)
+    - **_code_kotlin** (generic large outlined K)
+    - **_code_lua** (simplified lua logo)
+    - **_code_php** ("PHP" or "php" in ellipse or alone)
+    - **_code_python** ("PY" in a box or redrawn simplified generic mirrorred snakes)
+    - **_code_qml** ("QML" in a box with the top left and bottom right corners cut off)
+    - **_code_r** (ellipse with "R" overlapping in bottom left)
+    - **_code_react** (atom icon, potentially without nucleus and potentially without direct overlaps)
+    - **_code_ruby** (alias or redrawn rotated version of existing diamond icon)
+    - **_code_rust** (generic gear with more teeth than settings icon and generic "R" in centre)
+    - **_code_scala** (simplified logo with three warped rectangles)
+    - **_code_sql** (alias for existing sql logo or database icon)
+    - **_code_svelte** (redrawn S)
+    - **_code_toml** (square brackets enclosing "T")
+    - **_code_ts** ("TS" in bottom left of square)
+    - **_code_vb** ("VB" in circle or alone)
+    - **_code_xaml** (diamond in angle brackets)
+    - **_code_xml** (alias for existing code_xml icon or "XML" in a box)
+    - **_code_yaml** ("Y" in a box)
+- **_git_refresh** (git branch icon with small refresh icon like source_notes)
 - **_folder_git_clone** (_folder_git with download icon or git branch with small download icon)
 - **_git_branch_create** (plus icon with small branch icon so as not to conflict with git_branch_staged)
 - **_git_branch_delete** (bin icon with small branch icon for consistency with git_branch_create)
