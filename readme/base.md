@@ -57,9 +57,6 @@ The following is a list of icons planned to be added, in a rough priority order.
     - **_git_staged_typechange** (+T)
     - **_git_staged_renamed** (+R)
     - **_git_staged_copied** (+C)
-- **_folder_home_alt** (folder with tilde)
-- **_path_posix_home_copy** (copy path with tilde)
-- **_folder_git_clone** (_folder_git with download icon or git branch with small download icon)
 - programming languages (potentially)
     - **_lang_asm**
     - **_lang_c**
@@ -98,9 +95,11 @@ The following is a list of icons planned to be added, in a rough priority order.
     - **_lang_xaml**
     - **_lang_xml**
     - **_lang_yaml**
+- **_folder_git_clone** (_folder_git with download icon or git branch with small download icon)
 - **_git_branch_create** (plus icon with small branch icon so as not to conflict with git_branch_staged)
 - **_git_branch_delete** (bin icon with small branch icon for consistency with git_branch_create)
 - **_protobuf**
+- **_folder_home_alt** (folder with tilde)
 - **_magnet** (U-shaped magnet)
 - **_ethernet** (cross-section of ethernet connector)
 - **_file_location** (draft with location pin)
