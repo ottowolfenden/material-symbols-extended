@@ -14,7 +14,7 @@ To download, clone the repository or use the links below for zip archives. Ligat
 ## Icons
 Below are the icons which have been added so far (original Material Symbols are also included in the font and can be browsed at [Google Fonts](https://fonts.google.com/icons)). The tables below display the non-fill and fill variants at optical sizes of 24px and 48px (actually displayed at 50px and 70px respectively). Some icons do not have a fill variant but are still present in the fill variant fonts (consistent with original fonts). The icon table headings can be clicked to expand/collapse them, and clicking on an icon opens its folder with SVGs for all variants.
 <details open>
-    <summary><h3>24px Icons</h3>&nbsp;&nbsp;&nbsp;(click to expand/collapse)</summary>
+    <summary><h3>&nbsp;24px Icons</h3>&nbsp;&nbsp;&nbsp;(click to expand/collapse)</summary>
     <div align="center">
         <table id="icons-24">
                 <tr>
@@ -1689,7 +1689,7 @@ Below are the icons which have been added so far (original Material Symbols are 
 </details>
 
 <details>
-    <summary><h3>48px Icons</h3>&nbsp;&nbsp;&nbsp;(click to expand/collapse)</summary>
+    <summary><h3>&nbsp;48px Icons</h3>&nbsp;&nbsp;&nbsp;(click to expand/collapse)</summary>
     <div align="center">
         <table id="icons-48">
                 <tr>
@@ -3365,7 +3365,7 @@ Below are the icons which have been added so far (original Material Symbols are 
 
 
 <details>
-    <summary><h3>Planned Icons</h3>&nbsp;&nbsp;&nbsp;(click to expand/collapse)</summary>
+    <summary><h3>&nbsp;Planned Icons</h3>&nbsp;&nbsp;&nbsp;(click to expand/collapse)</summary>
 
 The following is a list of icons planned to be added, in a rough priority order.
 - **_parent_directory** (folder within folder with arrow up? or outer folder filled? could use folder_match)
