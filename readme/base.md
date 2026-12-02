@@ -67,8 +67,6 @@ The following is a list of icons planned to be added, in a rough priority order.
     - **_lang_csharp**
     - **_lang_css**
     - **_lang_dart**
-    - **_lang_docker**
-    - **_lang_fsharp**
     - **_lang_go**
     - **_lang_graphql**
     - **_lang_groovy**
@@ -77,13 +75,9 @@ The following is a list of icons planned to be added, in a rough priority order.
     - **_lang_java**
     - **_lang_js**
     - **_lang_json**
-    - **_lang_julia**
     - **_lang_kotlin**
-    - **_lang_lean**
     - **_lang_lua**
     - **_lang_markdown**
-    - **_lang_nix**
-    - **_lang_objectivec**
     - **_lang_php**
     - **_lang_python**
     - **_lang_qml**
@@ -97,7 +91,6 @@ The following is a list of icons planned to be added, in a rough priority order.
     - **_lang_svelte**
     - **_lang_swift**
     - **_lang_terraform**
-    - **_lang_tex**
     - **_lang_toml**
     - **_lang_ts**
     - **_lang_vb**
@@ -105,7 +98,6 @@ The following is a list of icons planned to be added, in a rough priority order.
     - **_lang_xaml**
     - **_lang_xml**
     - **_lang_yaml**
-    - **_lang_zig**
 - **_git_branch_create** (plus icon with small branch icon so as not to conflict with git_branch_staged)
 - **_git_branch_delete** (bin icon with small branch icon for consistency with git_branch_create)
 - **_protobuf**
