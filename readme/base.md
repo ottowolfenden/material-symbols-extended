@@ -58,6 +58,7 @@ The following is a list of icons planned to be added, in a rough priority order.
     - **_code_css** ("CSS" in a box positioned at the bottom, potentially with sharp top left corner)
     - **_code_go** ("GO" in a box or alone)
     - **_code_graphql** (hexagon of nodes)
+    - **_code_groovy** ("G" in a circle, potentially serif)
     - **_code_haskell** (redrawn haskell logo as already close to material symbols style)
     - **_code_html** (\<\> positioned or combined in a way to avoid conflict with general code icon or alias for existing icon)
     - **_code_java** (generic coffee cup with braces)
