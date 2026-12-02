@@ -57,6 +57,7 @@ The following is a list of icons planned to be added, in a rough priority order.
     - **_git_staged_typechange** (+T)
     - **_git_staged_renamed** (+R)
     - **_git_staged_copied** (+C)
+- **_sync_git** (sync icon with small git branch)
 - programming languages (potentially)
     - **_lang_asm**
     - **_lang_c**
