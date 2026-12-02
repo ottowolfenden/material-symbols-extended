@@ -36,13 +36,6 @@ Below are the icons which have been added so far (original Material Symbols are 
     <summary><h3>&nbsp;Planned Icons</h3>&nbsp;&nbsp;&nbsp;(click to expand/collapse)</summary>
 
 The following is a list of icons planned to be added, in a rough priority order.
-- **_parent_directory** (folder within folder with arrow up? or outer folder filled? could use folder_match)
-- **_child_directory** (folder within folder with arrow down? or inner folder filled? could use folder_match)
-- **_to_parent_directory** (_parent_directory with arrow)
-- **_to_child_directory** (_child_directory with arrow)
-- **_sibling_directory** (two folders side by side)
-- **_sibling_directory_next** (two folders side by side)
-- **_sibling_directory_previous** (two folders side by side)
 - `git status --short` icons
     - **_git_changed_modified** (*M)
     - **_git_changed_added** (*A)
@@ -93,6 +86,9 @@ The following is a list of icons planned to be added, in a rough priority order.
 - **_git_branch_delete** (bin icon with small branch icon for consistency with git_branch_create)
 - **_protobuf**
 - **_folder_home_alt** (folder with tilde)
+- **_sibling_directory** (two folders side by side)
+- **_sibling_directory_next** (two folders side by side)
+- **_sibling_directory_previous** (two folders side by side)
 - **_magnet** (U-shaped magnet)
 - **_ethernet** (cross-section of ethernet connector)
 - **_file_location** (draft with location pin)
