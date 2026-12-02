@@ -2,6 +2,9 @@
     "codepoints": {
         "bin_box": "0x10FFBA",
         "book_code": "0x10FFFD",
+        "c_plus_plus": "0x10FFA9",
+        "code_c": "0x10FFAB",
+        "code_cpp": "0x10FFAA",
         "code_css": "0x10FFAC",
         "code_js": "0x10FFAE",
         "code_ts": "0x10FFAD",
@@ -145,6 +148,7 @@
         "path_win_abs_copy",
         "path_win_rel_copy",
         "tex",
+        "c_plus_plus",
         "bin_box",
         "js_box",
         "hexadecimal",
@@ -165,7 +169,9 @@
         "size_data_exbibyte",
         "code_js",
         "code_ts",
-        "code_css"
+        "code_css",
+        "code_c",
+        "code_cpp"
     ],
     "glyphNames": {
         ".": "period",
