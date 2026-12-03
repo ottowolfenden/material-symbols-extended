@@ -67,10 +67,13 @@ while IFS= read -r line; do
                  [[ -n "$icon" ]] && {
                     codepoint="${codepoints["$icon"]}"
                     codepoint="${codepoint//"0x"/"U+"}"
-                    newtemplate="${template//"%ICON"/"$icon"}"
+                    newtemplate="${template//"%NAME"/"$icon"}"
                     newtemplate="${newtemplate//"%CODEPOINT"/"$codepoint"}"
                     newtemplate="${newtemplate//"%OPSZ"/"$opsz"}"
                     newtemplate="${newtemplate//"%SIZE"/"$([[ $opsz == "24" ]] && echo 50 || echo 70)"}"
+                    [[ "${#icon}" -ge 23 ]] && 
+                        newtemplate="${newtemplate//"%LIGATURE"/"<sub>_$icon</sub>"}" ||
+                        newtemplate="${newtemplate//"%LIGATURE"/"_$icon"}"
                     printf "%s\n" "$newtemplate"
                     newtemplate="$template"
                 }
