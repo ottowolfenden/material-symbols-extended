@@ -1930,6 +1930,28 @@ Below are the icons which have been added so far (original Material Symbols are 
                             >U+10FFAA</code
                         >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</div>
                     </td>
+                    <td align="center">
+                        <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/code_csharp"
+                            ><picture
+                                ><source media="(prefers-color-scheme: light)" srcset="readme/svgs/code_csharp/black-0-24.svg" width="50px" height="50px"></source
+                                ><source media="(prefers-color-scheme: dark)" srcset="readme/svgs/code_csharp/white-0-24.svg" width="50px" height="50px"></source
+                                ><img src="readme/svgs/code_csharp/black-0-24.svg"" width="50px" height="50px"
+                            ></picture
+                        ></a>
+                        &nbsp;
+                        <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/code_csharp"
+                            ><picture
+                                ><source media="(prefers-color-scheme: light)" srcset="readme/svgs/code_csharp/black-1-24.svg" width="50px" height="50px"></source
+                                ><source media="(prefers-color-scheme: dark)" srcset="readme/svgs/code_csharp/white-1-24.svg" width="50px" height="50px"></source
+                                ><img src="readme/svgs/code_csharp/black-1-24.svg" width="50px" height="50px"
+                            ></picture
+                        ></a>
+                        <br>
+                        <div><strong>_code_csharp</strong></div>
+                        <div>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code
+                            >U+10FFA8</code
+                        >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</div>
+                    </td>
                 </tr>
         </table>
     <table><tr><td>Browse the 2000+ original icons included in the fonts at <a href="https://fonts.google.com/icons">Google Fonts</a></td></tr></table>
@@ -3853,6 +3875,28 @@ Below are the icons which have been added so far (original Material Symbols are 
                             >U+10FFAA</code
                         >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</div>
                     </td>
+                    <td align="center">
+                        <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/code_csharp"
+                            ><picture
+                                ><source media="(prefers-color-scheme: light)" srcset="readme/svgs/code_csharp/black-0-48.svg" width="70px" height="70px"></source
+                                ><source media="(prefers-color-scheme: dark)" srcset="readme/svgs/code_csharp/white-0-48.svg" width="70px" height="70px"></source
+                                ><img src="readme/svgs/code_csharp/black-0-48.svg"" width="70px" height="70px"
+                            ></picture
+                        ></a>
+                        &nbsp;
+                        <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/code_csharp"
+                            ><picture
+                                ><source media="(prefers-color-scheme: light)" srcset="readme/svgs/code_csharp/black-1-48.svg" width="70px" height="70px"></source
+                                ><source media="(prefers-color-scheme: dark)" srcset="readme/svgs/code_csharp/white-1-48.svg" width="70px" height="70px"></source
+                                ><img src="readme/svgs/code_csharp/black-1-48.svg" width="70px" height="70px"
+                            ></picture
+                        ></a>
+                        <br>
+                        <div><strong>_code_csharp</strong></div>
+                        <div>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code
+                            >U+10FFA8</code
+                        >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</div>
+                    </td>
                 </tr>
         </table>
     <table><tr><td>Browse the 2000+ original icons included in the fonts at <a href="https://fonts.google.com/icons">Google Fonts</a></td></tr></table>
@@ -3880,7 +3924,6 @@ The following is a list of icons planned to be added, in a rough priority order.
     - **_git_staged_copied** (+C)
 - programming languages logos (quotes below refer to material symbols-style text, maybe use generic names?)
     - **_code_asm** ("ASM" in a box)
-    - **_code_csharp** ("#" or "C#" alone or in a hexagon)
     - **_code_go** ("GO" in a box or alone)
     - **_code_graphql** (hexagon of nodes)
     - **_code_groovy** ("G" in a circle, potentially serif)
@@ -4048,4 +4091,29 @@ To add your own icons, either submit a PR with your SVGs so I can run the script
 
 ## Notice
 
-This repository contains modified verions of [Google Material Symbols](https://github.com/google/material-design-icons/) (which is licensed under the Apache License 2.0) and is not affiliated with Google in any way. The original glyphs in the fonts are Copyright 2026 Google LLC.
+This repository contains modified verions of 
+[Google Material Symbols](https://github.com/google/material-design-icons/)
+(which is licensed under the Apache License 2.0) and is not affiliated with
+Google in any way. The original glyphs in the fonts are Copyright 2026
+Google LLC.
+
+The following icons in this repository are intended to identify
+programming languages or source code file formats (can be viewed in 
+the table above or in the svgs directory).
+
+_code_js, _code_ts, _code_css, _code_c, _code_cpp, _code_csharp
+
+These icons, as well as the rest of the icons in this project are 
+not replicas, traced or copied versions; all are original, 
+monochrome, simplified icons in the material style designed 
+without the use of any assets from the originals, and only use
+generic references to the components of the originals. The icons 
+may be associated with third-party programming languages, 
+organisations or brands. All third-party names, trademarks, logos 
+and brands are property of their respective owners. This project is 
+not affiliated with or sponsored by any of the organisations or 
+trademark owners referenced by these icons. No rights to third-party
+trademarks, logos or other brand assets are granted or implied by 
+the distribution of this font. Users are responsible for ensuring 
+their use of the icons complies with the applicable brand usage 
+requirements and other policies.

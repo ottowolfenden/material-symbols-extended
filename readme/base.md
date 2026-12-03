@@ -52,7 +52,6 @@ The following is a list of icons planned to be added, in a rough priority order.
     - **_git_staged_copied** (+C)
 - programming languages logos (quotes below refer to material symbols-style text, maybe use generic names?)
     - **_code_asm** ("ASM" in a box)
-    - **_code_csharp** ("#" or "C#" alone or in a hexagon)
     - **_code_go** ("GO" in a box or alone)
     - **_code_graphql** (hexagon of nodes)
     - **_code_groovy** ("G" in a circle, potentially serif)

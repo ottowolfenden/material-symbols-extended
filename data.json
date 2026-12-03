@@ -5,6 +5,7 @@
         "c_plus_plus": "0x10FFA9",
         "code_c": "0x10FFAB",
         "code_cpp": "0x10FFAA",
+        "code_csharp": "0x10FFA8",
         "code_css": "0x10FFAC",
         "code_js": "0x10FFAE",
         "code_ts": "0x10FFAD",
@@ -171,7 +172,8 @@
         "code_ts",
         "code_css",
         "code_c",
-        "code_cpp"
+        "code_cpp",
+        "code_csharp"
     ],
     "glyphNames": {
         ".": "period",
