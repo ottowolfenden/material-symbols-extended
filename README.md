@@ -4183,11 +4183,14 @@ This repository contains modified verions of
 Google in any way. The original glyphs in the fonts are Copyright 2026
 Google LLC.
 
-The following icons in this repository are intended to identify
-programming languages or source code file formats (can be viewed in 
-the table above or in the svgs directory).
+The following icons in this repository are intended to be used to 
+identify programming languages or source code file formats (these
+icons can be viewed in the table above or in the 
+[svgs](https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs) 
+directory).
 
-_code_js, _code_ts, _code_css, _code_c, _code_cpp, _code_csharp, _code_vb, _code_lua
+_code_js, _code_ts, _code_css, _code_c, _code_cpp, _code_csharp, 
+_code_vb, _code_lua
 
 These icons, as well as the rest of the icons in this project are 
 not replicas, traced or copied versions; all are original, 
