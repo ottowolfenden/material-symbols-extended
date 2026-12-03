@@ -36,20 +36,6 @@ Below are the icons which have been added so far (original Material Symbols are 
     <summary><h3>&nbsp;Planned Icons</h3>&nbsp;&nbsp;&nbsp;(click to expand/collapse)</summary>
 
 The following is a list of icons planned to be added, in a rough priority order.
-- `git status --short` icons
-    - **_git_changed_modified** (*M)
-    - **_git_changed_added** (*A)
-    - **_git_changed_deleted** (*D)
-    - **_git_changed_typechange** (*T)
-    - **_git_changed_renamed** (*R)
-    - **_git_changed_copied** (*C)
-    - **_git_changed_untracked** (*U)
-    - **_git_staged_modified** (+M)
-    - **_git_staged_added** (+A)
-    - **_git_staged_deleted** (+D)
-    - **_git_staged_typechange** (+T)
-    - **_git_staged_renamed** (+R)
-    - **_git_staged_copied** (+C)
 - programming languages logos (quotes below refer to material symbols-style text, maybe use generic names?)
     - **_code_asm** ("ASM" in a box)
     - **_code_go** ("GO" in a box or alone)

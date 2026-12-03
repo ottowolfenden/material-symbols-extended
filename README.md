@@ -963,6 +963,96 @@ Below are the icons which have been added so far (original Material Symbols are 
                         >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</div>
                     </td>
                     <td align="center">
+                        <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/c_plus_plus"
+                            ><picture
+                                ><source media="(prefers-color-scheme: light)" srcset="readme/svgs/c_plus_plus/black-0-24.svg" width="50px" height="50px"></source
+                                ><source media="(prefers-color-scheme: dark)" srcset="readme/svgs/c_plus_plus/white-0-24.svg" width="50px" height="50px"></source
+                                ><img src="readme/svgs/c_plus_plus/black-0-24.svg"" width="50px" height="50px"
+                            ></picture
+                        ></a>
+                        &nbsp;
+                        <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/c_plus_plus"
+                            ><picture
+                                ><source media="(prefers-color-scheme: light)" srcset="readme/svgs/c_plus_plus/black-1-24.svg" width="50px" height="50px"></source
+                                ><source media="(prefers-color-scheme: dark)" srcset="readme/svgs/c_plus_plus/white-1-24.svg" width="50px" height="50px"></source
+                                ><img src="readme/svgs/c_plus_plus/black-1-24.svg" width="50px" height="50px"
+                            ></picture
+                        ></a>
+                        <br>
+                        <div><strong>_c_plus_plus</strong></div>
+                        <div>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code
+                            >U+10FFA9</code
+                        >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</div>
+                    </td>
+                    <td align="center">
+                        <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/bin_box"
+                            ><picture
+                                ><source media="(prefers-color-scheme: light)" srcset="readme/svgs/bin_box/black-0-24.svg" width="50px" height="50px"></source
+                                ><source media="(prefers-color-scheme: dark)" srcset="readme/svgs/bin_box/white-0-24.svg" width="50px" height="50px"></source
+                                ><img src="readme/svgs/bin_box/black-0-24.svg"" width="50px" height="50px"
+                            ></picture
+                        ></a>
+                        &nbsp;
+                        <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/bin_box"
+                            ><picture
+                                ><source media="(prefers-color-scheme: light)" srcset="readme/svgs/bin_box/black-1-24.svg" width="50px" height="50px"></source
+                                ><source media="(prefers-color-scheme: dark)" srcset="readme/svgs/bin_box/white-1-24.svg" width="50px" height="50px"></source
+                                ><img src="readme/svgs/bin_box/black-1-24.svg" width="50px" height="50px"
+                            ></picture
+                        ></a>
+                        <br>
+                        <div><strong>_bin_box</strong></div>
+                        <div>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code
+                            >U+10FFBA</code
+                        >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</div>
+                    </td>
+                </tr>
+                <tr>
+                    <td align="center">
+                        <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/js_box"
+                            ><picture
+                                ><source media="(prefers-color-scheme: light)" srcset="readme/svgs/js_box/black-0-24.svg" width="50px" height="50px"></source
+                                ><source media="(prefers-color-scheme: dark)" srcset="readme/svgs/js_box/white-0-24.svg" width="50px" height="50px"></source
+                                ><img src="readme/svgs/js_box/black-0-24.svg"" width="50px" height="50px"
+                            ></picture
+                        ></a>
+                        &nbsp;
+                        <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/js_box"
+                            ><picture
+                                ><source media="(prefers-color-scheme: light)" srcset="readme/svgs/js_box/black-1-24.svg" width="50px" height="50px"></source
+                                ><source media="(prefers-color-scheme: dark)" srcset="readme/svgs/js_box/white-1-24.svg" width="50px" height="50px"></source
+                                ><img src="readme/svgs/js_box/black-1-24.svg" width="50px" height="50px"
+                            ></picture
+                        ></a>
+                        <br>
+                        <div><strong>_js_box</strong></div>
+                        <div>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code
+                            >U+10FFE9</code
+                        >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</div>
+                    </td>
+                    <td align="center">
+                        <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/hexadecimal"
+                            ><picture
+                                ><source media="(prefers-color-scheme: light)" srcset="readme/svgs/hexadecimal/black-0-24.svg" width="50px" height="50px"></source
+                                ><source media="(prefers-color-scheme: dark)" srcset="readme/svgs/hexadecimal/white-0-24.svg" width="50px" height="50px"></source
+                                ><img src="readme/svgs/hexadecimal/black-0-24.svg"" width="50px" height="50px"
+                            ></picture
+                        ></a>
+                        &nbsp;
+                        <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/hexadecimal"
+                            ><picture
+                                ><source media="(prefers-color-scheme: light)" srcset="readme/svgs/hexadecimal/black-1-24.svg" width="50px" height="50px"></source
+                                ><source media="(prefers-color-scheme: dark)" srcset="readme/svgs/hexadecimal/white-1-24.svg" width="50px" height="50px"></source
+                                ><img src="readme/svgs/hexadecimal/black-1-24.svg" width="50px" height="50px"
+                            ></picture
+                        ></a>
+                        <br>
+                        <div><strong>_hexadecimal</strong></div>
+                        <div>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code
+                            >U+10FFEA</code
+                        >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</div>
+                    </td>
+                    <td align="center">
                         <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/symlink"
                             ><picture
                                 ><source media="(prefers-color-scheme: light)" srcset="readme/svgs/symlink/black-0-24.svg" width="50px" height="50px"></source
@@ -1391,93 +1481,183 @@ Below are the icons which have been added so far (original Material Symbols are 
                         >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</div>
                     </td>
                     <td align="center">
-                        <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/c_plus_plus"
+                        <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/code_js"
                             ><picture
-                                ><source media="(prefers-color-scheme: light)" srcset="readme/svgs/c_plus_plus/black-0-24.svg" width="50px" height="50px"></source
-                                ><source media="(prefers-color-scheme: dark)" srcset="readme/svgs/c_plus_plus/white-0-24.svg" width="50px" height="50px"></source
-                                ><img src="readme/svgs/c_plus_plus/black-0-24.svg"" width="50px" height="50px"
+                                ><source media="(prefers-color-scheme: light)" srcset="readme/svgs/code_js/black-0-24.svg" width="50px" height="50px"></source
+                                ><source media="(prefers-color-scheme: dark)" srcset="readme/svgs/code_js/white-0-24.svg" width="50px" height="50px"></source
+                                ><img src="readme/svgs/code_js/black-0-24.svg"" width="50px" height="50px"
                             ></picture
                         ></a>
                         &nbsp;
-                        <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/c_plus_plus"
+                        <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/code_js"
                             ><picture
-                                ><source media="(prefers-color-scheme: light)" srcset="readme/svgs/c_plus_plus/black-1-24.svg" width="50px" height="50px"></source
-                                ><source media="(prefers-color-scheme: dark)" srcset="readme/svgs/c_plus_plus/white-1-24.svg" width="50px" height="50px"></source
-                                ><img src="readme/svgs/c_plus_plus/black-1-24.svg" width="50px" height="50px"
+                                ><source media="(prefers-color-scheme: light)" srcset="readme/svgs/code_js/black-1-24.svg" width="50px" height="50px"></source
+                                ><source media="(prefers-color-scheme: dark)" srcset="readme/svgs/code_js/white-1-24.svg" width="50px" height="50px"></source
+                                ><img src="readme/svgs/code_js/black-1-24.svg" width="50px" height="50px"
                             ></picture
                         ></a>
                         <br>
-                        <div><strong>_c_plus_plus</strong></div>
+                        <div><strong>_code_js</strong></div>
                         <div>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code
-                            >U+10FFA9</code
+                            >U+10FFAE</code
                         >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</div>
                     </td>
                     <td align="center">
-                        <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/bin_box"
+                        <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/code_ts"
                             ><picture
-                                ><source media="(prefers-color-scheme: light)" srcset="readme/svgs/bin_box/black-0-24.svg" width="50px" height="50px"></source
-                                ><source media="(prefers-color-scheme: dark)" srcset="readme/svgs/bin_box/white-0-24.svg" width="50px" height="50px"></source
-                                ><img src="readme/svgs/bin_box/black-0-24.svg"" width="50px" height="50px"
+                                ><source media="(prefers-color-scheme: light)" srcset="readme/svgs/code_ts/black-0-24.svg" width="50px" height="50px"></source
+                                ><source media="(prefers-color-scheme: dark)" srcset="readme/svgs/code_ts/white-0-24.svg" width="50px" height="50px"></source
+                                ><img src="readme/svgs/code_ts/black-0-24.svg"" width="50px" height="50px"
                             ></picture
                         ></a>
                         &nbsp;
-                        <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/bin_box"
+                        <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/code_ts"
                             ><picture
-                                ><source media="(prefers-color-scheme: light)" srcset="readme/svgs/bin_box/black-1-24.svg" width="50px" height="50px"></source
-                                ><source media="(prefers-color-scheme: dark)" srcset="readme/svgs/bin_box/white-1-24.svg" width="50px" height="50px"></source
-                                ><img src="readme/svgs/bin_box/black-1-24.svg" width="50px" height="50px"
+                                ><source media="(prefers-color-scheme: light)" srcset="readme/svgs/code_ts/black-1-24.svg" width="50px" height="50px"></source
+                                ><source media="(prefers-color-scheme: dark)" srcset="readme/svgs/code_ts/white-1-24.svg" width="50px" height="50px"></source
+                                ><img src="readme/svgs/code_ts/black-1-24.svg" width="50px" height="50px"
                             ></picture
                         ></a>
                         <br>
-                        <div><strong>_bin_box</strong></div>
+                        <div><strong>_code_ts</strong></div>
                         <div>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code
-                            >U+10FFBA</code
+                            >U+10FFAD</code
                         >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</div>
                     </td>
                     <td align="center">
-                        <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/js_box"
+                        <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/code_css"
                             ><picture
-                                ><source media="(prefers-color-scheme: light)" srcset="readme/svgs/js_box/black-0-24.svg" width="50px" height="50px"></source
-                                ><source media="(prefers-color-scheme: dark)" srcset="readme/svgs/js_box/white-0-24.svg" width="50px" height="50px"></source
-                                ><img src="readme/svgs/js_box/black-0-24.svg"" width="50px" height="50px"
+                                ><source media="(prefers-color-scheme: light)" srcset="readme/svgs/code_css/black-0-24.svg" width="50px" height="50px"></source
+                                ><source media="(prefers-color-scheme: dark)" srcset="readme/svgs/code_css/white-0-24.svg" width="50px" height="50px"></source
+                                ><img src="readme/svgs/code_css/black-0-24.svg"" width="50px" height="50px"
                             ></picture
                         ></a>
                         &nbsp;
-                        <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/js_box"
+                        <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/code_css"
                             ><picture
-                                ><source media="(prefers-color-scheme: light)" srcset="readme/svgs/js_box/black-1-24.svg" width="50px" height="50px"></source
-                                ><source media="(prefers-color-scheme: dark)" srcset="readme/svgs/js_box/white-1-24.svg" width="50px" height="50px"></source
-                                ><img src="readme/svgs/js_box/black-1-24.svg" width="50px" height="50px"
+                                ><source media="(prefers-color-scheme: light)" srcset="readme/svgs/code_css/black-1-24.svg" width="50px" height="50px"></source
+                                ><source media="(prefers-color-scheme: dark)" srcset="readme/svgs/code_css/white-1-24.svg" width="50px" height="50px"></source
+                                ><img src="readme/svgs/code_css/black-1-24.svg" width="50px" height="50px"
                             ></picture
                         ></a>
                         <br>
-                        <div><strong>_js_box</strong></div>
+                        <div><strong>_code_css</strong></div>
                         <div>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code
-                            >U+10FFE9</code
+                            >U+10FFAC</code
                         >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</div>
                     </td>
                 </tr>
                 <tr>
                     <td align="center">
-                        <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/hexadecimal"
+                        <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/code_c"
                             ><picture
-                                ><source media="(prefers-color-scheme: light)" srcset="readme/svgs/hexadecimal/black-0-24.svg" width="50px" height="50px"></source
-                                ><source media="(prefers-color-scheme: dark)" srcset="readme/svgs/hexadecimal/white-0-24.svg" width="50px" height="50px"></source
-                                ><img src="readme/svgs/hexadecimal/black-0-24.svg"" width="50px" height="50px"
+                                ><source media="(prefers-color-scheme: light)" srcset="readme/svgs/code_c/black-0-24.svg" width="50px" height="50px"></source
+                                ><source media="(prefers-color-scheme: dark)" srcset="readme/svgs/code_c/white-0-24.svg" width="50px" height="50px"></source
+                                ><img src="readme/svgs/code_c/black-0-24.svg"" width="50px" height="50px"
                             ></picture
                         ></a>
                         &nbsp;
-                        <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/hexadecimal"
+                        <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/code_c"
                             ><picture
-                                ><source media="(prefers-color-scheme: light)" srcset="readme/svgs/hexadecimal/black-1-24.svg" width="50px" height="50px"></source
-                                ><source media="(prefers-color-scheme: dark)" srcset="readme/svgs/hexadecimal/white-1-24.svg" width="50px" height="50px"></source
-                                ><img src="readme/svgs/hexadecimal/black-1-24.svg" width="50px" height="50px"
+                                ><source media="(prefers-color-scheme: light)" srcset="readme/svgs/code_c/black-1-24.svg" width="50px" height="50px"></source
+                                ><source media="(prefers-color-scheme: dark)" srcset="readme/svgs/code_c/white-1-24.svg" width="50px" height="50px"></source
+                                ><img src="readme/svgs/code_c/black-1-24.svg" width="50px" height="50px"
                             ></picture
                         ></a>
                         <br>
-                        <div><strong>_hexadecimal</strong></div>
+                        <div><strong>_code_c</strong></div>
                         <div>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code
-                            >U+10FFEA</code
+                            >U+10FFAB</code
+                        >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</div>
+                    </td>
+                    <td align="center">
+                        <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/code_cpp"
+                            ><picture
+                                ><source media="(prefers-color-scheme: light)" srcset="readme/svgs/code_cpp/black-0-24.svg" width="50px" height="50px"></source
+                                ><source media="(prefers-color-scheme: dark)" srcset="readme/svgs/code_cpp/white-0-24.svg" width="50px" height="50px"></source
+                                ><img src="readme/svgs/code_cpp/black-0-24.svg"" width="50px" height="50px"
+                            ></picture
+                        ></a>
+                        &nbsp;
+                        <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/code_cpp"
+                            ><picture
+                                ><source media="(prefers-color-scheme: light)" srcset="readme/svgs/code_cpp/black-1-24.svg" width="50px" height="50px"></source
+                                ><source media="(prefers-color-scheme: dark)" srcset="readme/svgs/code_cpp/white-1-24.svg" width="50px" height="50px"></source
+                                ><img src="readme/svgs/code_cpp/black-1-24.svg" width="50px" height="50px"
+                            ></picture
+                        ></a>
+                        <br>
+                        <div><strong>_code_cpp</strong></div>
+                        <div>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code
+                            >U+10FFAA</code
+                        >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</div>
+                    </td>
+                    <td align="center">
+                        <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/code_csharp"
+                            ><picture
+                                ><source media="(prefers-color-scheme: light)" srcset="readme/svgs/code_csharp/black-0-24.svg" width="50px" height="50px"></source
+                                ><source media="(prefers-color-scheme: dark)" srcset="readme/svgs/code_csharp/white-0-24.svg" width="50px" height="50px"></source
+                                ><img src="readme/svgs/code_csharp/black-0-24.svg"" width="50px" height="50px"
+                            ></picture
+                        ></a>
+                        &nbsp;
+                        <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/code_csharp"
+                            ><picture
+                                ><source media="(prefers-color-scheme: light)" srcset="readme/svgs/code_csharp/black-1-24.svg" width="50px" height="50px"></source
+                                ><source media="(prefers-color-scheme: dark)" srcset="readme/svgs/code_csharp/white-1-24.svg" width="50px" height="50px"></source
+                                ><img src="readme/svgs/code_csharp/black-1-24.svg" width="50px" height="50px"
+                            ></picture
+                        ></a>
+                        <br>
+                        <div><strong>_code_csharp</strong></div>
+                        <div>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code
+                            >U+10FFA8</code
+                        >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</div>
+                    </td>
+                    <td align="center">
+                        <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/code_vb"
+                            ><picture
+                                ><source media="(prefers-color-scheme: light)" srcset="readme/svgs/code_vb/black-0-24.svg" width="50px" height="50px"></source
+                                ><source media="(prefers-color-scheme: dark)" srcset="readme/svgs/code_vb/white-0-24.svg" width="50px" height="50px"></source
+                                ><img src="readme/svgs/code_vb/black-0-24.svg"" width="50px" height="50px"
+                            ></picture
+                        ></a>
+                        &nbsp;
+                        <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/code_vb"
+                            ><picture
+                                ><source media="(prefers-color-scheme: light)" srcset="readme/svgs/code_vb/black-1-24.svg" width="50px" height="50px"></source
+                                ><source media="(prefers-color-scheme: dark)" srcset="readme/svgs/code_vb/white-1-24.svg" width="50px" height="50px"></source
+                                ><img src="readme/svgs/code_vb/black-1-24.svg" width="50px" height="50px"
+                            ></picture
+                        ></a>
+                        <br>
+                        <div><strong>_code_vb</strong></div>
+                        <div>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code
+                            >U+10FFA7</code
+                        >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</div>
+                    </td>
+                </tr>
+                <tr>
+                    <td align="center">
+                        <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/code_lua"
+                            ><picture
+                                ><source media="(prefers-color-scheme: light)" srcset="readme/svgs/code_lua/black-0-24.svg" width="50px" height="50px"></source
+                                ><source media="(prefers-color-scheme: dark)" srcset="readme/svgs/code_lua/white-0-24.svg" width="50px" height="50px"></source
+                                ><img src="readme/svgs/code_lua/black-0-24.svg"" width="50px" height="50px"
+                            ></picture
+                        ></a>
+                        &nbsp;
+                        <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/code_lua"
+                            ><picture
+                                ><source media="(prefers-color-scheme: light)" srcset="readme/svgs/code_lua/black-1-24.svg" width="50px" height="50px"></source
+                                ><source media="(prefers-color-scheme: dark)" srcset="readme/svgs/code_lua/white-1-24.svg" width="50px" height="50px"></source
+                                ><img src="readme/svgs/code_lua/black-1-24.svg" width="50px" height="50px"
+                            ></picture
+                        ></a>
+                        <br>
+                        <div><strong>_code_lua</strong></div>
+                        <div>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code
+                            >U+10FFA6</code
                         >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</div>
                     </td>
                     <td align="center">
@@ -1819,181 +1999,295 @@ Below are the icons which have been added so far (original Material Symbols are 
                 </tr>
                 <tr>
                     <td align="center">
-                        <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/code_js"
+                        <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/git_unstaged_untracked"
                             ><picture
-                                ><source media="(prefers-color-scheme: light)" srcset="readme/svgs/code_js/black-0-24.svg" width="50px" height="50px"></source
-                                ><source media="(prefers-color-scheme: dark)" srcset="readme/svgs/code_js/white-0-24.svg" width="50px" height="50px"></source
-                                ><img src="readme/svgs/code_js/black-0-24.svg"" width="50px" height="50px"
+                                ><source media="(prefers-color-scheme: light)" srcset="readme/svgs/git_unstaged_untracked/black-0-24.svg" width="50px" height="50px"></source
+                                ><source media="(prefers-color-scheme: dark)" srcset="readme/svgs/git_unstaged_untracked/white-0-24.svg" width="50px" height="50px"></source
+                                ><img src="readme/svgs/git_unstaged_untracked/black-0-24.svg"" width="50px" height="50px"
                             ></picture
                         ></a>
                         &nbsp;
-                        <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/code_js"
+                        <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/git_unstaged_untracked"
                             ><picture
-                                ><source media="(prefers-color-scheme: light)" srcset="readme/svgs/code_js/black-1-24.svg" width="50px" height="50px"></source
-                                ><source media="(prefers-color-scheme: dark)" srcset="readme/svgs/code_js/white-1-24.svg" width="50px" height="50px"></source
-                                ><img src="readme/svgs/code_js/black-1-24.svg" width="50px" height="50px"
+                                ><source media="(prefers-color-scheme: light)" srcset="readme/svgs/git_unstaged_untracked/black-1-24.svg" width="50px" height="50px"></source
+                                ><source media="(prefers-color-scheme: dark)" srcset="readme/svgs/git_unstaged_untracked/white-1-24.svg" width="50px" height="50px"></source
+                                ><img src="readme/svgs/git_unstaged_untracked/black-1-24.svg" width="50px" height="50px"
                             ></picture
                         ></a>
                         <br>
-                        <div><strong>_code_js</strong></div>
+                        <div><strong>_git_unstaged_untracked</strong></div>
                         <div>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code
-                            >U+10FFAE</code
+                            >U+10FF99</code
                         >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</div>
                     </td>
                     <td align="center">
-                        <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/code_ts"
+                        <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/git_unstaged_added"
                             ><picture
-                                ><source media="(prefers-color-scheme: light)" srcset="readme/svgs/code_ts/black-0-24.svg" width="50px" height="50px"></source
-                                ><source media="(prefers-color-scheme: dark)" srcset="readme/svgs/code_ts/white-0-24.svg" width="50px" height="50px"></source
-                                ><img src="readme/svgs/code_ts/black-0-24.svg"" width="50px" height="50px"
+                                ><source media="(prefers-color-scheme: light)" srcset="readme/svgs/git_unstaged_added/black-0-24.svg" width="50px" height="50px"></source
+                                ><source media="(prefers-color-scheme: dark)" srcset="readme/svgs/git_unstaged_added/white-0-24.svg" width="50px" height="50px"></source
+                                ><img src="readme/svgs/git_unstaged_added/black-0-24.svg"" width="50px" height="50px"
                             ></picture
                         ></a>
                         &nbsp;
-                        <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/code_ts"
+                        <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/git_unstaged_added"
                             ><picture
-                                ><source media="(prefers-color-scheme: light)" srcset="readme/svgs/code_ts/black-1-24.svg" width="50px" height="50px"></source
-                                ><source media="(prefers-color-scheme: dark)" srcset="readme/svgs/code_ts/white-1-24.svg" width="50px" height="50px"></source
-                                ><img src="readme/svgs/code_ts/black-1-24.svg" width="50px" height="50px"
+                                ><source media="(prefers-color-scheme: light)" srcset="readme/svgs/git_unstaged_added/black-1-24.svg" width="50px" height="50px"></source
+                                ><source media="(prefers-color-scheme: dark)" srcset="readme/svgs/git_unstaged_added/white-1-24.svg" width="50px" height="50px"></source
+                                ><img src="readme/svgs/git_unstaged_added/black-1-24.svg" width="50px" height="50px"
                             ></picture
                         ></a>
                         <br>
-                        <div><strong>_code_ts</strong></div>
+                        <div><strong>_git_unstaged_added</strong></div>
                         <div>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code
-                            >U+10FFAD</code
+                            >U+10FF9F</code
                         >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</div>
                     </td>
                     <td align="center">
-                        <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/code_css"
+                        <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/git_unstaged_copied"
                             ><picture
-                                ><source media="(prefers-color-scheme: light)" srcset="readme/svgs/code_css/black-0-24.svg" width="50px" height="50px"></source
-                                ><source media="(prefers-color-scheme: dark)" srcset="readme/svgs/code_css/white-0-24.svg" width="50px" height="50px"></source
-                                ><img src="readme/svgs/code_css/black-0-24.svg"" width="50px" height="50px"
+                                ><source media="(prefers-color-scheme: light)" srcset="readme/svgs/git_unstaged_copied/black-0-24.svg" width="50px" height="50px"></source
+                                ><source media="(prefers-color-scheme: dark)" srcset="readme/svgs/git_unstaged_copied/white-0-24.svg" width="50px" height="50px"></source
+                                ><img src="readme/svgs/git_unstaged_copied/black-0-24.svg"" width="50px" height="50px"
                             ></picture
                         ></a>
                         &nbsp;
-                        <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/code_css"
+                        <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/git_unstaged_copied"
                             ><picture
-                                ><source media="(prefers-color-scheme: light)" srcset="readme/svgs/code_css/black-1-24.svg" width="50px" height="50px"></source
-                                ><source media="(prefers-color-scheme: dark)" srcset="readme/svgs/code_css/white-1-24.svg" width="50px" height="50px"></source
-                                ><img src="readme/svgs/code_css/black-1-24.svg" width="50px" height="50px"
+                                ><source media="(prefers-color-scheme: light)" srcset="readme/svgs/git_unstaged_copied/black-1-24.svg" width="50px" height="50px"></source
+                                ><source media="(prefers-color-scheme: dark)" srcset="readme/svgs/git_unstaged_copied/white-1-24.svg" width="50px" height="50px"></source
+                                ><img src="readme/svgs/git_unstaged_copied/black-1-24.svg" width="50px" height="50px"
                             ></picture
                         ></a>
                         <br>
-                        <div><strong>_code_css</strong></div>
+                        <div><strong>_git_unstaged_copied</strong></div>
                         <div>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code
-                            >U+10FFAC</code
+                            >U+10FF9E</code
                         >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</div>
                     </td>
                     <td align="center">
-                        <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/code_c"
+                        <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/git_unstaged_deleted"
                             ><picture
-                                ><source media="(prefers-color-scheme: light)" srcset="readme/svgs/code_c/black-0-24.svg" width="50px" height="50px"></source
-                                ><source media="(prefers-color-scheme: dark)" srcset="readme/svgs/code_c/white-0-24.svg" width="50px" height="50px"></source
-                                ><img src="readme/svgs/code_c/black-0-24.svg"" width="50px" height="50px"
+                                ><source media="(prefers-color-scheme: light)" srcset="readme/svgs/git_unstaged_deleted/black-0-24.svg" width="50px" height="50px"></source
+                                ><source media="(prefers-color-scheme: dark)" srcset="readme/svgs/git_unstaged_deleted/white-0-24.svg" width="50px" height="50px"></source
+                                ><img src="readme/svgs/git_unstaged_deleted/black-0-24.svg"" width="50px" height="50px"
                             ></picture
                         ></a>
                         &nbsp;
-                        <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/code_c"
+                        <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/git_unstaged_deleted"
                             ><picture
-                                ><source media="(prefers-color-scheme: light)" srcset="readme/svgs/code_c/black-1-24.svg" width="50px" height="50px"></source
-                                ><source media="(prefers-color-scheme: dark)" srcset="readme/svgs/code_c/white-1-24.svg" width="50px" height="50px"></source
-                                ><img src="readme/svgs/code_c/black-1-24.svg" width="50px" height="50px"
+                                ><source media="(prefers-color-scheme: light)" srcset="readme/svgs/git_unstaged_deleted/black-1-24.svg" width="50px" height="50px"></source
+                                ><source media="(prefers-color-scheme: dark)" srcset="readme/svgs/git_unstaged_deleted/white-1-24.svg" width="50px" height="50px"></source
+                                ><img src="readme/svgs/git_unstaged_deleted/black-1-24.svg" width="50px" height="50px"
                             ></picture
                         ></a>
                         <br>
-                        <div><strong>_code_c</strong></div>
+                        <div><strong>_git_unstaged_deleted</strong></div>
                         <div>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code
-                            >U+10FFAB</code
+                            >U+10FF9D</code
                         >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</div>
                     </td>
                 </tr>
                 <tr>
                     <td align="center">
-                        <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/code_cpp"
+                        <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/git_unstaged_modified"
                             ><picture
-                                ><source media="(prefers-color-scheme: light)" srcset="readme/svgs/code_cpp/black-0-24.svg" width="50px" height="50px"></source
-                                ><source media="(prefers-color-scheme: dark)" srcset="readme/svgs/code_cpp/white-0-24.svg" width="50px" height="50px"></source
-                                ><img src="readme/svgs/code_cpp/black-0-24.svg"" width="50px" height="50px"
+                                ><source media="(prefers-color-scheme: light)" srcset="readme/svgs/git_unstaged_modified/black-0-24.svg" width="50px" height="50px"></source
+                                ><source media="(prefers-color-scheme: dark)" srcset="readme/svgs/git_unstaged_modified/white-0-24.svg" width="50px" height="50px"></source
+                                ><img src="readme/svgs/git_unstaged_modified/black-0-24.svg"" width="50px" height="50px"
                             ></picture
                         ></a>
                         &nbsp;
-                        <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/code_cpp"
+                        <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/git_unstaged_modified"
                             ><picture
-                                ><source media="(prefers-color-scheme: light)" srcset="readme/svgs/code_cpp/black-1-24.svg" width="50px" height="50px"></source
-                                ><source media="(prefers-color-scheme: dark)" srcset="readme/svgs/code_cpp/white-1-24.svg" width="50px" height="50px"></source
-                                ><img src="readme/svgs/code_cpp/black-1-24.svg" width="50px" height="50px"
+                                ><source media="(prefers-color-scheme: light)" srcset="readme/svgs/git_unstaged_modified/black-1-24.svg" width="50px" height="50px"></source
+                                ><source media="(prefers-color-scheme: dark)" srcset="readme/svgs/git_unstaged_modified/white-1-24.svg" width="50px" height="50px"></source
+                                ><img src="readme/svgs/git_unstaged_modified/black-1-24.svg" width="50px" height="50px"
                             ></picture
                         ></a>
                         <br>
-                        <div><strong>_code_cpp</strong></div>
+                        <div><strong>_git_unstaged_modified</strong></div>
                         <div>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code
-                            >U+10FFAA</code
+                            >U+10FF9C</code
                         >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</div>
                     </td>
                     <td align="center">
-                        <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/code_csharp"
+                        <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/git_unstaged_renamed"
                             ><picture
-                                ><source media="(prefers-color-scheme: light)" srcset="readme/svgs/code_csharp/black-0-24.svg" width="50px" height="50px"></source
-                                ><source media="(prefers-color-scheme: dark)" srcset="readme/svgs/code_csharp/white-0-24.svg" width="50px" height="50px"></source
-                                ><img src="readme/svgs/code_csharp/black-0-24.svg"" width="50px" height="50px"
+                                ><source media="(prefers-color-scheme: light)" srcset="readme/svgs/git_unstaged_renamed/black-0-24.svg" width="50px" height="50px"></source
+                                ><source media="(prefers-color-scheme: dark)" srcset="readme/svgs/git_unstaged_renamed/white-0-24.svg" width="50px" height="50px"></source
+                                ><img src="readme/svgs/git_unstaged_renamed/black-0-24.svg"" width="50px" height="50px"
                             ></picture
                         ></a>
                         &nbsp;
-                        <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/code_csharp"
+                        <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/git_unstaged_renamed"
                             ><picture
-                                ><source media="(prefers-color-scheme: light)" srcset="readme/svgs/code_csharp/black-1-24.svg" width="50px" height="50px"></source
-                                ><source media="(prefers-color-scheme: dark)" srcset="readme/svgs/code_csharp/white-1-24.svg" width="50px" height="50px"></source
-                                ><img src="readme/svgs/code_csharp/black-1-24.svg" width="50px" height="50px"
+                                ><source media="(prefers-color-scheme: light)" srcset="readme/svgs/git_unstaged_renamed/black-1-24.svg" width="50px" height="50px"></source
+                                ><source media="(prefers-color-scheme: dark)" srcset="readme/svgs/git_unstaged_renamed/white-1-24.svg" width="50px" height="50px"></source
+                                ><img src="readme/svgs/git_unstaged_renamed/black-1-24.svg" width="50px" height="50px"
                             ></picture
                         ></a>
                         <br>
-                        <div><strong>_code_csharp</strong></div>
+                        <div><strong>_git_unstaged_renamed</strong></div>
                         <div>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code
-                            >U+10FFA8</code
+                            >U+10FF9B</code
                         >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</div>
                     </td>
                     <td align="center">
-                        <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/code_vb"
+                        <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/git_unstaged_typechanged"
                             ><picture
-                                ><source media="(prefers-color-scheme: light)" srcset="readme/svgs/code_vb/black-0-24.svg" width="50px" height="50px"></source
-                                ><source media="(prefers-color-scheme: dark)" srcset="readme/svgs/code_vb/white-0-24.svg" width="50px" height="50px"></source
-                                ><img src="readme/svgs/code_vb/black-0-24.svg"" width="50px" height="50px"
+                                ><source media="(prefers-color-scheme: light)" srcset="readme/svgs/git_unstaged_typechanged/black-0-24.svg" width="50px" height="50px"></source
+                                ><source media="(prefers-color-scheme: dark)" srcset="readme/svgs/git_unstaged_typechanged/white-0-24.svg" width="50px" height="50px"></source
+                                ><img src="readme/svgs/git_unstaged_typechanged/black-0-24.svg"" width="50px" height="50px"
                             ></picture
                         ></a>
                         &nbsp;
-                        <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/code_vb"
+                        <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/git_unstaged_typechanged"
                             ><picture
-                                ><source media="(prefers-color-scheme: light)" srcset="readme/svgs/code_vb/black-1-24.svg" width="50px" height="50px"></source
-                                ><source media="(prefers-color-scheme: dark)" srcset="readme/svgs/code_vb/white-1-24.svg" width="50px" height="50px"></source
-                                ><img src="readme/svgs/code_vb/black-1-24.svg" width="50px" height="50px"
+                                ><source media="(prefers-color-scheme: light)" srcset="readme/svgs/git_unstaged_typechanged/black-1-24.svg" width="50px" height="50px"></source
+                                ><source media="(prefers-color-scheme: dark)" srcset="readme/svgs/git_unstaged_typechanged/white-1-24.svg" width="50px" height="50px"></source
+                                ><img src="readme/svgs/git_unstaged_typechanged/black-1-24.svg" width="50px" height="50px"
                             ></picture
                         ></a>
                         <br>
-                        <div><strong>_code_vb</strong></div>
+                        <div><strong>_git_unstaged_typechanged</strong></div>
                         <div>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code
-                            >U+10FFA7</code
+                            >U+10FF9A</code
                         >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</div>
                     </td>
                     <td align="center">
-                        <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/code_lua"
+                        <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/git_staged_added"
                             ><picture
-                                ><source media="(prefers-color-scheme: light)" srcset="readme/svgs/code_lua/black-0-24.svg" width="50px" height="50px"></source
-                                ><source media="(prefers-color-scheme: dark)" srcset="readme/svgs/code_lua/white-0-24.svg" width="50px" height="50px"></source
-                                ><img src="readme/svgs/code_lua/black-0-24.svg"" width="50px" height="50px"
+                                ><source media="(prefers-color-scheme: light)" srcset="readme/svgs/git_staged_added/black-0-24.svg" width="50px" height="50px"></source
+                                ><source media="(prefers-color-scheme: dark)" srcset="readme/svgs/git_staged_added/white-0-24.svg" width="50px" height="50px"></source
+                                ><img src="readme/svgs/git_staged_added/black-0-24.svg"" width="50px" height="50px"
                             ></picture
                         ></a>
                         &nbsp;
-                        <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/code_lua"
+                        <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/git_staged_added"
                             ><picture
-                                ><source media="(prefers-color-scheme: light)" srcset="readme/svgs/code_lua/black-1-24.svg" width="50px" height="50px"></source
-                                ><source media="(prefers-color-scheme: dark)" srcset="readme/svgs/code_lua/white-1-24.svg" width="50px" height="50px"></source
-                                ><img src="readme/svgs/code_lua/black-1-24.svg" width="50px" height="50px"
+                                ><source media="(prefers-color-scheme: light)" srcset="readme/svgs/git_staged_added/black-1-24.svg" width="50px" height="50px"></source
+                                ><source media="(prefers-color-scheme: dark)" srcset="readme/svgs/git_staged_added/white-1-24.svg" width="50px" height="50px"></source
+                                ><img src="readme/svgs/git_staged_added/black-1-24.svg" width="50px" height="50px"
                             ></picture
                         ></a>
                         <br>
-                        <div><strong>_code_lua</strong></div>
+                        <div><strong>_git_staged_added</strong></div>
                         <div>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code
-                            >U+10FFA6</code
+                            >U+10FFA5</code
+                        >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</div>
+                    </td>
+                </tr>
+                <tr>
+                    <td align="center">
+                        <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/git_staged_copied"
+                            ><picture
+                                ><source media="(prefers-color-scheme: light)" srcset="readme/svgs/git_staged_copied/black-0-24.svg" width="50px" height="50px"></source
+                                ><source media="(prefers-color-scheme: dark)" srcset="readme/svgs/git_staged_copied/white-0-24.svg" width="50px" height="50px"></source
+                                ><img src="readme/svgs/git_staged_copied/black-0-24.svg"" width="50px" height="50px"
+                            ></picture
+                        ></a>
+                        &nbsp;
+                        <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/git_staged_copied"
+                            ><picture
+                                ><source media="(prefers-color-scheme: light)" srcset="readme/svgs/git_staged_copied/black-1-24.svg" width="50px" height="50px"></source
+                                ><source media="(prefers-color-scheme: dark)" srcset="readme/svgs/git_staged_copied/white-1-24.svg" width="50px" height="50px"></source
+                                ><img src="readme/svgs/git_staged_copied/black-1-24.svg" width="50px" height="50px"
+                            ></picture
+                        ></a>
+                        <br>
+                        <div><strong>_git_staged_copied</strong></div>
+                        <div>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code
+                            >U+10FFA4</code
+                        >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</div>
+                    </td>
+                    <td align="center">
+                        <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/git_staged_deleted"
+                            ><picture
+                                ><source media="(prefers-color-scheme: light)" srcset="readme/svgs/git_staged_deleted/black-0-24.svg" width="50px" height="50px"></source
+                                ><source media="(prefers-color-scheme: dark)" srcset="readme/svgs/git_staged_deleted/white-0-24.svg" width="50px" height="50px"></source
+                                ><img src="readme/svgs/git_staged_deleted/black-0-24.svg"" width="50px" height="50px"
+                            ></picture
+                        ></a>
+                        &nbsp;
+                        <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/git_staged_deleted"
+                            ><picture
+                                ><source media="(prefers-color-scheme: light)" srcset="readme/svgs/git_staged_deleted/black-1-24.svg" width="50px" height="50px"></source
+                                ><source media="(prefers-color-scheme: dark)" srcset="readme/svgs/git_staged_deleted/white-1-24.svg" width="50px" height="50px"></source
+                                ><img src="readme/svgs/git_staged_deleted/black-1-24.svg" width="50px" height="50px"
+                            ></picture
+                        ></a>
+                        <br>
+                        <div><strong>_git_staged_deleted</strong></div>
+                        <div>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code
+                            >U+10FFA3</code
+                        >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</div>
+                    </td>
+                    <td align="center">
+                        <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/git_staged_modified"
+                            ><picture
+                                ><source media="(prefers-color-scheme: light)" srcset="readme/svgs/git_staged_modified/black-0-24.svg" width="50px" height="50px"></source
+                                ><source media="(prefers-color-scheme: dark)" srcset="readme/svgs/git_staged_modified/white-0-24.svg" width="50px" height="50px"></source
+                                ><img src="readme/svgs/git_staged_modified/black-0-24.svg"" width="50px" height="50px"
+                            ></picture
+                        ></a>
+                        &nbsp;
+                        <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/git_staged_modified"
+                            ><picture
+                                ><source media="(prefers-color-scheme: light)" srcset="readme/svgs/git_staged_modified/black-1-24.svg" width="50px" height="50px"></source
+                                ><source media="(prefers-color-scheme: dark)" srcset="readme/svgs/git_staged_modified/white-1-24.svg" width="50px" height="50px"></source
+                                ><img src="readme/svgs/git_staged_modified/black-1-24.svg" width="50px" height="50px"
+                            ></picture
+                        ></a>
+                        <br>
+                        <div><strong>_git_staged_modified</strong></div>
+                        <div>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code
+                            >U+10FFA2</code
+                        >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</div>
+                    </td>
+                    <td align="center">
+                        <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/git_staged_renamed"
+                            ><picture
+                                ><source media="(prefers-color-scheme: light)" srcset="readme/svgs/git_staged_renamed/black-0-24.svg" width="50px" height="50px"></source
+                                ><source media="(prefers-color-scheme: dark)" srcset="readme/svgs/git_staged_renamed/white-0-24.svg" width="50px" height="50px"></source
+                                ><img src="readme/svgs/git_staged_renamed/black-0-24.svg"" width="50px" height="50px"
+                            ></picture
+                        ></a>
+                        &nbsp;
+                        <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/git_staged_renamed"
+                            ><picture
+                                ><source media="(prefers-color-scheme: light)" srcset="readme/svgs/git_staged_renamed/black-1-24.svg" width="50px" height="50px"></source
+                                ><source media="(prefers-color-scheme: dark)" srcset="readme/svgs/git_staged_renamed/white-1-24.svg" width="50px" height="50px"></source
+                                ><img src="readme/svgs/git_staged_renamed/black-1-24.svg" width="50px" height="50px"
+                            ></picture
+                        ></a>
+                        <br>
+                        <div><strong>_git_staged_renamed</strong></div>
+                        <div>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code
+                            >U+10FFA1</code
+                        >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</div>
+                    </td>
+                </tr>
+                <tr>
+                    <td align="center">
+                        <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/git_staged_typechanged"
+                            ><picture
+                                ><source media="(prefers-color-scheme: light)" srcset="readme/svgs/git_staged_typechanged/black-0-24.svg" width="50px" height="50px"></source
+                                ><source media="(prefers-color-scheme: dark)" srcset="readme/svgs/git_staged_typechanged/white-0-24.svg" width="50px" height="50px"></source
+                                ><img src="readme/svgs/git_staged_typechanged/black-0-24.svg"" width="50px" height="50px"
+                            ></picture
+                        ></a>
+                        &nbsp;
+                        <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/git_staged_typechanged"
+                            ><picture
+                                ><source media="(prefers-color-scheme: light)" srcset="readme/svgs/git_staged_typechanged/black-1-24.svg" width="50px" height="50px"></source
+                                ><source media="(prefers-color-scheme: dark)" srcset="readme/svgs/git_staged_typechanged/white-1-24.svg" width="50px" height="50px"></source
+                                ><img src="readme/svgs/git_staged_typechanged/black-1-24.svg" width="50px" height="50px"
+                            ></picture
+                        ></a>
+                        <br>
+                        <div><strong>_git_staged_typechanged</strong></div>
+                        <div>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code
+                            >U+10FFA0</code
                         >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</div>
                     </td>
                 </tr>
@@ -2952,6 +3246,96 @@ Below are the icons which have been added so far (original Material Symbols are 
                         >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</div>
                     </td>
                     <td align="center">
+                        <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/c_plus_plus"
+                            ><picture
+                                ><source media="(prefers-color-scheme: light)" srcset="readme/svgs/c_plus_plus/black-0-48.svg" width="70px" height="70px"></source
+                                ><source media="(prefers-color-scheme: dark)" srcset="readme/svgs/c_plus_plus/white-0-48.svg" width="70px" height="70px"></source
+                                ><img src="readme/svgs/c_plus_plus/black-0-48.svg"" width="70px" height="70px"
+                            ></picture
+                        ></a>
+                        &nbsp;
+                        <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/c_plus_plus"
+                            ><picture
+                                ><source media="(prefers-color-scheme: light)" srcset="readme/svgs/c_plus_plus/black-1-48.svg" width="70px" height="70px"></source
+                                ><source media="(prefers-color-scheme: dark)" srcset="readme/svgs/c_plus_plus/white-1-48.svg" width="70px" height="70px"></source
+                                ><img src="readme/svgs/c_plus_plus/black-1-48.svg" width="70px" height="70px"
+                            ></picture
+                        ></a>
+                        <br>
+                        <div><strong>_c_plus_plus</strong></div>
+                        <div>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code
+                            >U+10FFA9</code
+                        >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</div>
+                    </td>
+                    <td align="center">
+                        <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/bin_box"
+                            ><picture
+                                ><source media="(prefers-color-scheme: light)" srcset="readme/svgs/bin_box/black-0-48.svg" width="70px" height="70px"></source
+                                ><source media="(prefers-color-scheme: dark)" srcset="readme/svgs/bin_box/white-0-48.svg" width="70px" height="70px"></source
+                                ><img src="readme/svgs/bin_box/black-0-48.svg"" width="70px" height="70px"
+                            ></picture
+                        ></a>
+                        &nbsp;
+                        <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/bin_box"
+                            ><picture
+                                ><source media="(prefers-color-scheme: light)" srcset="readme/svgs/bin_box/black-1-48.svg" width="70px" height="70px"></source
+                                ><source media="(prefers-color-scheme: dark)" srcset="readme/svgs/bin_box/white-1-48.svg" width="70px" height="70px"></source
+                                ><img src="readme/svgs/bin_box/black-1-48.svg" width="70px" height="70px"
+                            ></picture
+                        ></a>
+                        <br>
+                        <div><strong>_bin_box</strong></div>
+                        <div>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code
+                            >U+10FFBA</code
+                        >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</div>
+                    </td>
+                </tr>
+                <tr>
+                    <td align="center">
+                        <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/js_box"
+                            ><picture
+                                ><source media="(prefers-color-scheme: light)" srcset="readme/svgs/js_box/black-0-48.svg" width="70px" height="70px"></source
+                                ><source media="(prefers-color-scheme: dark)" srcset="readme/svgs/js_box/white-0-48.svg" width="70px" height="70px"></source
+                                ><img src="readme/svgs/js_box/black-0-48.svg"" width="70px" height="70px"
+                            ></picture
+                        ></a>
+                        &nbsp;
+                        <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/js_box"
+                            ><picture
+                                ><source media="(prefers-color-scheme: light)" srcset="readme/svgs/js_box/black-1-48.svg" width="70px" height="70px"></source
+                                ><source media="(prefers-color-scheme: dark)" srcset="readme/svgs/js_box/white-1-48.svg" width="70px" height="70px"></source
+                                ><img src="readme/svgs/js_box/black-1-48.svg" width="70px" height="70px"
+                            ></picture
+                        ></a>
+                        <br>
+                        <div><strong>_js_box</strong></div>
+                        <div>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code
+                            >U+10FFE9</code
+                        >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</div>
+                    </td>
+                    <td align="center">
+                        <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/hexadecimal"
+                            ><picture
+                                ><source media="(prefers-color-scheme: light)" srcset="readme/svgs/hexadecimal/black-0-48.svg" width="70px" height="70px"></source
+                                ><source media="(prefers-color-scheme: dark)" srcset="readme/svgs/hexadecimal/white-0-48.svg" width="70px" height="70px"></source
+                                ><img src="readme/svgs/hexadecimal/black-0-48.svg"" width="70px" height="70px"
+                            ></picture
+                        ></a>
+                        &nbsp;
+                        <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/hexadecimal"
+                            ><picture
+                                ><source media="(prefers-color-scheme: light)" srcset="readme/svgs/hexadecimal/black-1-48.svg" width="70px" height="70px"></source
+                                ><source media="(prefers-color-scheme: dark)" srcset="readme/svgs/hexadecimal/white-1-48.svg" width="70px" height="70px"></source
+                                ><img src="readme/svgs/hexadecimal/black-1-48.svg" width="70px" height="70px"
+                            ></picture
+                        ></a>
+                        <br>
+                        <div><strong>_hexadecimal</strong></div>
+                        <div>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code
+                            >U+10FFEA</code
+                        >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</div>
+                    </td>
+                    <td align="center">
                         <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/symlink"
                             ><picture
                                 ><source media="(prefers-color-scheme: light)" srcset="readme/svgs/symlink/black-0-48.svg" width="70px" height="70px"></source
@@ -3380,93 +3764,183 @@ Below are the icons which have been added so far (original Material Symbols are 
                         >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</div>
                     </td>
                     <td align="center">
-                        <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/c_plus_plus"
+                        <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/code_js"
                             ><picture
-                                ><source media="(prefers-color-scheme: light)" srcset="readme/svgs/c_plus_plus/black-0-48.svg" width="70px" height="70px"></source
-                                ><source media="(prefers-color-scheme: dark)" srcset="readme/svgs/c_plus_plus/white-0-48.svg" width="70px" height="70px"></source
-                                ><img src="readme/svgs/c_plus_plus/black-0-48.svg"" width="70px" height="70px"
+                                ><source media="(prefers-color-scheme: light)" srcset="readme/svgs/code_js/black-0-48.svg" width="70px" height="70px"></source
+                                ><source media="(prefers-color-scheme: dark)" srcset="readme/svgs/code_js/white-0-48.svg" width="70px" height="70px"></source
+                                ><img src="readme/svgs/code_js/black-0-48.svg"" width="70px" height="70px"
                             ></picture
                         ></a>
                         &nbsp;
-                        <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/c_plus_plus"
+                        <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/code_js"
                             ><picture
-                                ><source media="(prefers-color-scheme: light)" srcset="readme/svgs/c_plus_plus/black-1-48.svg" width="70px" height="70px"></source
-                                ><source media="(prefers-color-scheme: dark)" srcset="readme/svgs/c_plus_plus/white-1-48.svg" width="70px" height="70px"></source
-                                ><img src="readme/svgs/c_plus_plus/black-1-48.svg" width="70px" height="70px"
+                                ><source media="(prefers-color-scheme: light)" srcset="readme/svgs/code_js/black-1-48.svg" width="70px" height="70px"></source
+                                ><source media="(prefers-color-scheme: dark)" srcset="readme/svgs/code_js/white-1-48.svg" width="70px" height="70px"></source
+                                ><img src="readme/svgs/code_js/black-1-48.svg" width="70px" height="70px"
                             ></picture
                         ></a>
                         <br>
-                        <div><strong>_c_plus_plus</strong></div>
+                        <div><strong>_code_js</strong></div>
                         <div>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code
-                            >U+10FFA9</code
+                            >U+10FFAE</code
                         >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</div>
                     </td>
                     <td align="center">
-                        <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/bin_box"
+                        <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/code_ts"
                             ><picture
-                                ><source media="(prefers-color-scheme: light)" srcset="readme/svgs/bin_box/black-0-48.svg" width="70px" height="70px"></source
-                                ><source media="(prefers-color-scheme: dark)" srcset="readme/svgs/bin_box/white-0-48.svg" width="70px" height="70px"></source
-                                ><img src="readme/svgs/bin_box/black-0-48.svg"" width="70px" height="70px"
+                                ><source media="(prefers-color-scheme: light)" srcset="readme/svgs/code_ts/black-0-48.svg" width="70px" height="70px"></source
+                                ><source media="(prefers-color-scheme: dark)" srcset="readme/svgs/code_ts/white-0-48.svg" width="70px" height="70px"></source
+                                ><img src="readme/svgs/code_ts/black-0-48.svg"" width="70px" height="70px"
                             ></picture
                         ></a>
                         &nbsp;
-                        <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/bin_box"
+                        <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/code_ts"
                             ><picture
-                                ><source media="(prefers-color-scheme: light)" srcset="readme/svgs/bin_box/black-1-48.svg" width="70px" height="70px"></source
-                                ><source media="(prefers-color-scheme: dark)" srcset="readme/svgs/bin_box/white-1-48.svg" width="70px" height="70px"></source
-                                ><img src="readme/svgs/bin_box/black-1-48.svg" width="70px" height="70px"
+                                ><source media="(prefers-color-scheme: light)" srcset="readme/svgs/code_ts/black-1-48.svg" width="70px" height="70px"></source
+                                ><source media="(prefers-color-scheme: dark)" srcset="readme/svgs/code_ts/white-1-48.svg" width="70px" height="70px"></source
+                                ><img src="readme/svgs/code_ts/black-1-48.svg" width="70px" height="70px"
                             ></picture
                         ></a>
                         <br>
-                        <div><strong>_bin_box</strong></div>
+                        <div><strong>_code_ts</strong></div>
                         <div>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code
-                            >U+10FFBA</code
+                            >U+10FFAD</code
                         >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</div>
                     </td>
                     <td align="center">
-                        <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/js_box"
+                        <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/code_css"
                             ><picture
-                                ><source media="(prefers-color-scheme: light)" srcset="readme/svgs/js_box/black-0-48.svg" width="70px" height="70px"></source
-                                ><source media="(prefers-color-scheme: dark)" srcset="readme/svgs/js_box/white-0-48.svg" width="70px" height="70px"></source
-                                ><img src="readme/svgs/js_box/black-0-48.svg"" width="70px" height="70px"
+                                ><source media="(prefers-color-scheme: light)" srcset="readme/svgs/code_css/black-0-48.svg" width="70px" height="70px"></source
+                                ><source media="(prefers-color-scheme: dark)" srcset="readme/svgs/code_css/white-0-48.svg" width="70px" height="70px"></source
+                                ><img src="readme/svgs/code_css/black-0-48.svg"" width="70px" height="70px"
                             ></picture
                         ></a>
                         &nbsp;
-                        <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/js_box"
+                        <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/code_css"
                             ><picture
-                                ><source media="(prefers-color-scheme: light)" srcset="readme/svgs/js_box/black-1-48.svg" width="70px" height="70px"></source
-                                ><source media="(prefers-color-scheme: dark)" srcset="readme/svgs/js_box/white-1-48.svg" width="70px" height="70px"></source
-                                ><img src="readme/svgs/js_box/black-1-48.svg" width="70px" height="70px"
+                                ><source media="(prefers-color-scheme: light)" srcset="readme/svgs/code_css/black-1-48.svg" width="70px" height="70px"></source
+                                ><source media="(prefers-color-scheme: dark)" srcset="readme/svgs/code_css/white-1-48.svg" width="70px" height="70px"></source
+                                ><img src="readme/svgs/code_css/black-1-48.svg" width="70px" height="70px"
                             ></picture
                         ></a>
                         <br>
-                        <div><strong>_js_box</strong></div>
+                        <div><strong>_code_css</strong></div>
                         <div>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code
-                            >U+10FFE9</code
+                            >U+10FFAC</code
                         >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</div>
                     </td>
                 </tr>
                 <tr>
                     <td align="center">
-                        <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/hexadecimal"
+                        <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/code_c"
                             ><picture
-                                ><source media="(prefers-color-scheme: light)" srcset="readme/svgs/hexadecimal/black-0-48.svg" width="70px" height="70px"></source
-                                ><source media="(prefers-color-scheme: dark)" srcset="readme/svgs/hexadecimal/white-0-48.svg" width="70px" height="70px"></source
-                                ><img src="readme/svgs/hexadecimal/black-0-48.svg"" width="70px" height="70px"
+                                ><source media="(prefers-color-scheme: light)" srcset="readme/svgs/code_c/black-0-48.svg" width="70px" height="70px"></source
+                                ><source media="(prefers-color-scheme: dark)" srcset="readme/svgs/code_c/white-0-48.svg" width="70px" height="70px"></source
+                                ><img src="readme/svgs/code_c/black-0-48.svg"" width="70px" height="70px"
                             ></picture
                         ></a>
                         &nbsp;
-                        <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/hexadecimal"
+                        <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/code_c"
                             ><picture
-                                ><source media="(prefers-color-scheme: light)" srcset="readme/svgs/hexadecimal/black-1-48.svg" width="70px" height="70px"></source
-                                ><source media="(prefers-color-scheme: dark)" srcset="readme/svgs/hexadecimal/white-1-48.svg" width="70px" height="70px"></source
-                                ><img src="readme/svgs/hexadecimal/black-1-48.svg" width="70px" height="70px"
+                                ><source media="(prefers-color-scheme: light)" srcset="readme/svgs/code_c/black-1-48.svg" width="70px" height="70px"></source
+                                ><source media="(prefers-color-scheme: dark)" srcset="readme/svgs/code_c/white-1-48.svg" width="70px" height="70px"></source
+                                ><img src="readme/svgs/code_c/black-1-48.svg" width="70px" height="70px"
                             ></picture
                         ></a>
                         <br>
-                        <div><strong>_hexadecimal</strong></div>
+                        <div><strong>_code_c</strong></div>
                         <div>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code
-                            >U+10FFEA</code
+                            >U+10FFAB</code
+                        >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</div>
+                    </td>
+                    <td align="center">
+                        <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/code_cpp"
+                            ><picture
+                                ><source media="(prefers-color-scheme: light)" srcset="readme/svgs/code_cpp/black-0-48.svg" width="70px" height="70px"></source
+                                ><source media="(prefers-color-scheme: dark)" srcset="readme/svgs/code_cpp/white-0-48.svg" width="70px" height="70px"></source
+                                ><img src="readme/svgs/code_cpp/black-0-48.svg"" width="70px" height="70px"
+                            ></picture
+                        ></a>
+                        &nbsp;
+                        <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/code_cpp"
+                            ><picture
+                                ><source media="(prefers-color-scheme: light)" srcset="readme/svgs/code_cpp/black-1-48.svg" width="70px" height="70px"></source
+                                ><source media="(prefers-color-scheme: dark)" srcset="readme/svgs/code_cpp/white-1-48.svg" width="70px" height="70px"></source
+                                ><img src="readme/svgs/code_cpp/black-1-48.svg" width="70px" height="70px"
+                            ></picture
+                        ></a>
+                        <br>
+                        <div><strong>_code_cpp</strong></div>
+                        <div>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code
+                            >U+10FFAA</code
+                        >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</div>
+                    </td>
+                    <td align="center">
+                        <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/code_csharp"
+                            ><picture
+                                ><source media="(prefers-color-scheme: light)" srcset="readme/svgs/code_csharp/black-0-48.svg" width="70px" height="70px"></source
+                                ><source media="(prefers-color-scheme: dark)" srcset="readme/svgs/code_csharp/white-0-48.svg" width="70px" height="70px"></source
+                                ><img src="readme/svgs/code_csharp/black-0-48.svg"" width="70px" height="70px"
+                            ></picture
+                        ></a>
+                        &nbsp;
+                        <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/code_csharp"
+                            ><picture
+                                ><source media="(prefers-color-scheme: light)" srcset="readme/svgs/code_csharp/black-1-48.svg" width="70px" height="70px"></source
+                                ><source media="(prefers-color-scheme: dark)" srcset="readme/svgs/code_csharp/white-1-48.svg" width="70px" height="70px"></source
+                                ><img src="readme/svgs/code_csharp/black-1-48.svg" width="70px" height="70px"
+                            ></picture
+                        ></a>
+                        <br>
+                        <div><strong>_code_csharp</strong></div>
+                        <div>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code
+                            >U+10FFA8</code
+                        >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</div>
+                    </td>
+                    <td align="center">
+                        <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/code_vb"
+                            ><picture
+                                ><source media="(prefers-color-scheme: light)" srcset="readme/svgs/code_vb/black-0-48.svg" width="70px" height="70px"></source
+                                ><source media="(prefers-color-scheme: dark)" srcset="readme/svgs/code_vb/white-0-48.svg" width="70px" height="70px"></source
+                                ><img src="readme/svgs/code_vb/black-0-48.svg"" width="70px" height="70px"
+                            ></picture
+                        ></a>
+                        &nbsp;
+                        <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/code_vb"
+                            ><picture
+                                ><source media="(prefers-color-scheme: light)" srcset="readme/svgs/code_vb/black-1-48.svg" width="70px" height="70px"></source
+                                ><source media="(prefers-color-scheme: dark)" srcset="readme/svgs/code_vb/white-1-48.svg" width="70px" height="70px"></source
+                                ><img src="readme/svgs/code_vb/black-1-48.svg" width="70px" height="70px"
+                            ></picture
+                        ></a>
+                        <br>
+                        <div><strong>_code_vb</strong></div>
+                        <div>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code
+                            >U+10FFA7</code
+                        >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</div>
+                    </td>
+                </tr>
+                <tr>
+                    <td align="center">
+                        <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/code_lua"
+                            ><picture
+                                ><source media="(prefers-color-scheme: light)" srcset="readme/svgs/code_lua/black-0-48.svg" width="70px" height="70px"></source
+                                ><source media="(prefers-color-scheme: dark)" srcset="readme/svgs/code_lua/white-0-48.svg" width="70px" height="70px"></source
+                                ><img src="readme/svgs/code_lua/black-0-48.svg"" width="70px" height="70px"
+                            ></picture
+                        ></a>
+                        &nbsp;
+                        <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/code_lua"
+                            ><picture
+                                ><source media="(prefers-color-scheme: light)" srcset="readme/svgs/code_lua/black-1-48.svg" width="70px" height="70px"></source
+                                ><source media="(prefers-color-scheme: dark)" srcset="readme/svgs/code_lua/white-1-48.svg" width="70px" height="70px"></source
+                                ><img src="readme/svgs/code_lua/black-1-48.svg" width="70px" height="70px"
+                            ></picture
+                        ></a>
+                        <br>
+                        <div><strong>_code_lua</strong></div>
+                        <div>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code
+                            >U+10FFA6</code
                         >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</div>
                     </td>
                     <td align="center">
@@ -3808,181 +4282,295 @@ Below are the icons which have been added so far (original Material Symbols are 
                 </tr>
                 <tr>
                     <td align="center">
-                        <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/code_js"
+                        <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/git_unstaged_untracked"
                             ><picture
-                                ><source media="(prefers-color-scheme: light)" srcset="readme/svgs/code_js/black-0-48.svg" width="70px" height="70px"></source
-                                ><source media="(prefers-color-scheme: dark)" srcset="readme/svgs/code_js/white-0-48.svg" width="70px" height="70px"></source
-                                ><img src="readme/svgs/code_js/black-0-48.svg"" width="70px" height="70px"
+                                ><source media="(prefers-color-scheme: light)" srcset="readme/svgs/git_unstaged_untracked/black-0-48.svg" width="70px" height="70px"></source
+                                ><source media="(prefers-color-scheme: dark)" srcset="readme/svgs/git_unstaged_untracked/white-0-48.svg" width="70px" height="70px"></source
+                                ><img src="readme/svgs/git_unstaged_untracked/black-0-48.svg"" width="70px" height="70px"
                             ></picture
                         ></a>
                         &nbsp;
-                        <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/code_js"
+                        <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/git_unstaged_untracked"
                             ><picture
-                                ><source media="(prefers-color-scheme: light)" srcset="readme/svgs/code_js/black-1-48.svg" width="70px" height="70px"></source
-                                ><source media="(prefers-color-scheme: dark)" srcset="readme/svgs/code_js/white-1-48.svg" width="70px" height="70px"></source
-                                ><img src="readme/svgs/code_js/black-1-48.svg" width="70px" height="70px"
+                                ><source media="(prefers-color-scheme: light)" srcset="readme/svgs/git_unstaged_untracked/black-1-48.svg" width="70px" height="70px"></source
+                                ><source media="(prefers-color-scheme: dark)" srcset="readme/svgs/git_unstaged_untracked/white-1-48.svg" width="70px" height="70px"></source
+                                ><img src="readme/svgs/git_unstaged_untracked/black-1-48.svg" width="70px" height="70px"
                             ></picture
                         ></a>
                         <br>
-                        <div><strong>_code_js</strong></div>
+                        <div><strong>_git_unstaged_untracked</strong></div>
                         <div>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code
-                            >U+10FFAE</code
+                            >U+10FF99</code
                         >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</div>
                     </td>
                     <td align="center">
-                        <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/code_ts"
+                        <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/git_unstaged_added"
                             ><picture
-                                ><source media="(prefers-color-scheme: light)" srcset="readme/svgs/code_ts/black-0-48.svg" width="70px" height="70px"></source
-                                ><source media="(prefers-color-scheme: dark)" srcset="readme/svgs/code_ts/white-0-48.svg" width="70px" height="70px"></source
-                                ><img src="readme/svgs/code_ts/black-0-48.svg"" width="70px" height="70px"
+                                ><source media="(prefers-color-scheme: light)" srcset="readme/svgs/git_unstaged_added/black-0-48.svg" width="70px" height="70px"></source
+                                ><source media="(prefers-color-scheme: dark)" srcset="readme/svgs/git_unstaged_added/white-0-48.svg" width="70px" height="70px"></source
+                                ><img src="readme/svgs/git_unstaged_added/black-0-48.svg"" width="70px" height="70px"
                             ></picture
                         ></a>
                         &nbsp;
-                        <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/code_ts"
+                        <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/git_unstaged_added"
                             ><picture
-                                ><source media="(prefers-color-scheme: light)" srcset="readme/svgs/code_ts/black-1-48.svg" width="70px" height="70px"></source
-                                ><source media="(prefers-color-scheme: dark)" srcset="readme/svgs/code_ts/white-1-48.svg" width="70px" height="70px"></source
-                                ><img src="readme/svgs/code_ts/black-1-48.svg" width="70px" height="70px"
+                                ><source media="(prefers-color-scheme: light)" srcset="readme/svgs/git_unstaged_added/black-1-48.svg" width="70px" height="70px"></source
+                                ><source media="(prefers-color-scheme: dark)" srcset="readme/svgs/git_unstaged_added/white-1-48.svg" width="70px" height="70px"></source
+                                ><img src="readme/svgs/git_unstaged_added/black-1-48.svg" width="70px" height="70px"
                             ></picture
                         ></a>
                         <br>
-                        <div><strong>_code_ts</strong></div>
+                        <div><strong>_git_unstaged_added</strong></div>
                         <div>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code
-                            >U+10FFAD</code
+                            >U+10FF9F</code
                         >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</div>
                     </td>
                     <td align="center">
-                        <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/code_css"
+                        <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/git_unstaged_copied"
                             ><picture
-                                ><source media="(prefers-color-scheme: light)" srcset="readme/svgs/code_css/black-0-48.svg" width="70px" height="70px"></source
-                                ><source media="(prefers-color-scheme: dark)" srcset="readme/svgs/code_css/white-0-48.svg" width="70px" height="70px"></source
-                                ><img src="readme/svgs/code_css/black-0-48.svg"" width="70px" height="70px"
+                                ><source media="(prefers-color-scheme: light)" srcset="readme/svgs/git_unstaged_copied/black-0-48.svg" width="70px" height="70px"></source
+                                ><source media="(prefers-color-scheme: dark)" srcset="readme/svgs/git_unstaged_copied/white-0-48.svg" width="70px" height="70px"></source
+                                ><img src="readme/svgs/git_unstaged_copied/black-0-48.svg"" width="70px" height="70px"
                             ></picture
                         ></a>
                         &nbsp;
-                        <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/code_css"
+                        <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/git_unstaged_copied"
                             ><picture
-                                ><source media="(prefers-color-scheme: light)" srcset="readme/svgs/code_css/black-1-48.svg" width="70px" height="70px"></source
-                                ><source media="(prefers-color-scheme: dark)" srcset="readme/svgs/code_css/white-1-48.svg" width="70px" height="70px"></source
-                                ><img src="readme/svgs/code_css/black-1-48.svg" width="70px" height="70px"
+                                ><source media="(prefers-color-scheme: light)" srcset="readme/svgs/git_unstaged_copied/black-1-48.svg" width="70px" height="70px"></source
+                                ><source media="(prefers-color-scheme: dark)" srcset="readme/svgs/git_unstaged_copied/white-1-48.svg" width="70px" height="70px"></source
+                                ><img src="readme/svgs/git_unstaged_copied/black-1-48.svg" width="70px" height="70px"
                             ></picture
                         ></a>
                         <br>
-                        <div><strong>_code_css</strong></div>
+                        <div><strong>_git_unstaged_copied</strong></div>
                         <div>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code
-                            >U+10FFAC</code
+                            >U+10FF9E</code
                         >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</div>
                     </td>
                     <td align="center">
-                        <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/code_c"
+                        <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/git_unstaged_deleted"
                             ><picture
-                                ><source media="(prefers-color-scheme: light)" srcset="readme/svgs/code_c/black-0-48.svg" width="70px" height="70px"></source
-                                ><source media="(prefers-color-scheme: dark)" srcset="readme/svgs/code_c/white-0-48.svg" width="70px" height="70px"></source
-                                ><img src="readme/svgs/code_c/black-0-48.svg"" width="70px" height="70px"
+                                ><source media="(prefers-color-scheme: light)" srcset="readme/svgs/git_unstaged_deleted/black-0-48.svg" width="70px" height="70px"></source
+                                ><source media="(prefers-color-scheme: dark)" srcset="readme/svgs/git_unstaged_deleted/white-0-48.svg" width="70px" height="70px"></source
+                                ><img src="readme/svgs/git_unstaged_deleted/black-0-48.svg"" width="70px" height="70px"
                             ></picture
                         ></a>
                         &nbsp;
-                        <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/code_c"
+                        <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/git_unstaged_deleted"
                             ><picture
-                                ><source media="(prefers-color-scheme: light)" srcset="readme/svgs/code_c/black-1-48.svg" width="70px" height="70px"></source
-                                ><source media="(prefers-color-scheme: dark)" srcset="readme/svgs/code_c/white-1-48.svg" width="70px" height="70px"></source
-                                ><img src="readme/svgs/code_c/black-1-48.svg" width="70px" height="70px"
+                                ><source media="(prefers-color-scheme: light)" srcset="readme/svgs/git_unstaged_deleted/black-1-48.svg" width="70px" height="70px"></source
+                                ><source media="(prefers-color-scheme: dark)" srcset="readme/svgs/git_unstaged_deleted/white-1-48.svg" width="70px" height="70px"></source
+                                ><img src="readme/svgs/git_unstaged_deleted/black-1-48.svg" width="70px" height="70px"
                             ></picture
                         ></a>
                         <br>
-                        <div><strong>_code_c</strong></div>
+                        <div><strong>_git_unstaged_deleted</strong></div>
                         <div>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code
-                            >U+10FFAB</code
+                            >U+10FF9D</code
                         >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</div>
                     </td>
                 </tr>
                 <tr>
                     <td align="center">
-                        <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/code_cpp"
+                        <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/git_unstaged_modified"
                             ><picture
-                                ><source media="(prefers-color-scheme: light)" srcset="readme/svgs/code_cpp/black-0-48.svg" width="70px" height="70px"></source
-                                ><source media="(prefers-color-scheme: dark)" srcset="readme/svgs/code_cpp/white-0-48.svg" width="70px" height="70px"></source
-                                ><img src="readme/svgs/code_cpp/black-0-48.svg"" width="70px" height="70px"
+                                ><source media="(prefers-color-scheme: light)" srcset="readme/svgs/git_unstaged_modified/black-0-48.svg" width="70px" height="70px"></source
+                                ><source media="(prefers-color-scheme: dark)" srcset="readme/svgs/git_unstaged_modified/white-0-48.svg" width="70px" height="70px"></source
+                                ><img src="readme/svgs/git_unstaged_modified/black-0-48.svg"" width="70px" height="70px"
                             ></picture
                         ></a>
                         &nbsp;
-                        <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/code_cpp"
+                        <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/git_unstaged_modified"
                             ><picture
-                                ><source media="(prefers-color-scheme: light)" srcset="readme/svgs/code_cpp/black-1-48.svg" width="70px" height="70px"></source
-                                ><source media="(prefers-color-scheme: dark)" srcset="readme/svgs/code_cpp/white-1-48.svg" width="70px" height="70px"></source
-                                ><img src="readme/svgs/code_cpp/black-1-48.svg" width="70px" height="70px"
+                                ><source media="(prefers-color-scheme: light)" srcset="readme/svgs/git_unstaged_modified/black-1-48.svg" width="70px" height="70px"></source
+                                ><source media="(prefers-color-scheme: dark)" srcset="readme/svgs/git_unstaged_modified/white-1-48.svg" width="70px" height="70px"></source
+                                ><img src="readme/svgs/git_unstaged_modified/black-1-48.svg" width="70px" height="70px"
                             ></picture
                         ></a>
                         <br>
-                        <div><strong>_code_cpp</strong></div>
+                        <div><strong>_git_unstaged_modified</strong></div>
                         <div>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code
-                            >U+10FFAA</code
+                            >U+10FF9C</code
                         >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</div>
                     </td>
                     <td align="center">
-                        <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/code_csharp"
+                        <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/git_unstaged_renamed"
                             ><picture
-                                ><source media="(prefers-color-scheme: light)" srcset="readme/svgs/code_csharp/black-0-48.svg" width="70px" height="70px"></source
-                                ><source media="(prefers-color-scheme: dark)" srcset="readme/svgs/code_csharp/white-0-48.svg" width="70px" height="70px"></source
-                                ><img src="readme/svgs/code_csharp/black-0-48.svg"" width="70px" height="70px"
+                                ><source media="(prefers-color-scheme: light)" srcset="readme/svgs/git_unstaged_renamed/black-0-48.svg" width="70px" height="70px"></source
+                                ><source media="(prefers-color-scheme: dark)" srcset="readme/svgs/git_unstaged_renamed/white-0-48.svg" width="70px" height="70px"></source
+                                ><img src="readme/svgs/git_unstaged_renamed/black-0-48.svg"" width="70px" height="70px"
                             ></picture
                         ></a>
                         &nbsp;
-                        <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/code_csharp"
+                        <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/git_unstaged_renamed"
                             ><picture
-                                ><source media="(prefers-color-scheme: light)" srcset="readme/svgs/code_csharp/black-1-48.svg" width="70px" height="70px"></source
-                                ><source media="(prefers-color-scheme: dark)" srcset="readme/svgs/code_csharp/white-1-48.svg" width="70px" height="70px"></source
-                                ><img src="readme/svgs/code_csharp/black-1-48.svg" width="70px" height="70px"
+                                ><source media="(prefers-color-scheme: light)" srcset="readme/svgs/git_unstaged_renamed/black-1-48.svg" width="70px" height="70px"></source
+                                ><source media="(prefers-color-scheme: dark)" srcset="readme/svgs/git_unstaged_renamed/white-1-48.svg" width="70px" height="70px"></source
+                                ><img src="readme/svgs/git_unstaged_renamed/black-1-48.svg" width="70px" height="70px"
                             ></picture
                         ></a>
                         <br>
-                        <div><strong>_code_csharp</strong></div>
+                        <div><strong>_git_unstaged_renamed</strong></div>
                         <div>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code
-                            >U+10FFA8</code
+                            >U+10FF9B</code
                         >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</div>
                     </td>
                     <td align="center">
-                        <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/code_vb"
+                        <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/git_unstaged_typechanged"
                             ><picture
-                                ><source media="(prefers-color-scheme: light)" srcset="readme/svgs/code_vb/black-0-48.svg" width="70px" height="70px"></source
-                                ><source media="(prefers-color-scheme: dark)" srcset="readme/svgs/code_vb/white-0-48.svg" width="70px" height="70px"></source
-                                ><img src="readme/svgs/code_vb/black-0-48.svg"" width="70px" height="70px"
+                                ><source media="(prefers-color-scheme: light)" srcset="readme/svgs/git_unstaged_typechanged/black-0-48.svg" width="70px" height="70px"></source
+                                ><source media="(prefers-color-scheme: dark)" srcset="readme/svgs/git_unstaged_typechanged/white-0-48.svg" width="70px" height="70px"></source
+                                ><img src="readme/svgs/git_unstaged_typechanged/black-0-48.svg"" width="70px" height="70px"
                             ></picture
                         ></a>
                         &nbsp;
-                        <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/code_vb"
+                        <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/git_unstaged_typechanged"
                             ><picture
-                                ><source media="(prefers-color-scheme: light)" srcset="readme/svgs/code_vb/black-1-48.svg" width="70px" height="70px"></source
-                                ><source media="(prefers-color-scheme: dark)" srcset="readme/svgs/code_vb/white-1-48.svg" width="70px" height="70px"></source
-                                ><img src="readme/svgs/code_vb/black-1-48.svg" width="70px" height="70px"
+                                ><source media="(prefers-color-scheme: light)" srcset="readme/svgs/git_unstaged_typechanged/black-1-48.svg" width="70px" height="70px"></source
+                                ><source media="(prefers-color-scheme: dark)" srcset="readme/svgs/git_unstaged_typechanged/white-1-48.svg" width="70px" height="70px"></source
+                                ><img src="readme/svgs/git_unstaged_typechanged/black-1-48.svg" width="70px" height="70px"
                             ></picture
                         ></a>
                         <br>
-                        <div><strong>_code_vb</strong></div>
+                        <div><strong>_git_unstaged_typechanged</strong></div>
                         <div>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code
-                            >U+10FFA7</code
+                            >U+10FF9A</code
                         >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</div>
                     </td>
                     <td align="center">
-                        <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/code_lua"
+                        <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/git_staged_added"
                             ><picture
-                                ><source media="(prefers-color-scheme: light)" srcset="readme/svgs/code_lua/black-0-48.svg" width="70px" height="70px"></source
-                                ><source media="(prefers-color-scheme: dark)" srcset="readme/svgs/code_lua/white-0-48.svg" width="70px" height="70px"></source
-                                ><img src="readme/svgs/code_lua/black-0-48.svg"" width="70px" height="70px"
+                                ><source media="(prefers-color-scheme: light)" srcset="readme/svgs/git_staged_added/black-0-48.svg" width="70px" height="70px"></source
+                                ><source media="(prefers-color-scheme: dark)" srcset="readme/svgs/git_staged_added/white-0-48.svg" width="70px" height="70px"></source
+                                ><img src="readme/svgs/git_staged_added/black-0-48.svg"" width="70px" height="70px"
                             ></picture
                         ></a>
                         &nbsp;
-                        <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/code_lua"
+                        <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/git_staged_added"
                             ><picture
-                                ><source media="(prefers-color-scheme: light)" srcset="readme/svgs/code_lua/black-1-48.svg" width="70px" height="70px"></source
-                                ><source media="(prefers-color-scheme: dark)" srcset="readme/svgs/code_lua/white-1-48.svg" width="70px" height="70px"></source
-                                ><img src="readme/svgs/code_lua/black-1-48.svg" width="70px" height="70px"
+                                ><source media="(prefers-color-scheme: light)" srcset="readme/svgs/git_staged_added/black-1-48.svg" width="70px" height="70px"></source
+                                ><source media="(prefers-color-scheme: dark)" srcset="readme/svgs/git_staged_added/white-1-48.svg" width="70px" height="70px"></source
+                                ><img src="readme/svgs/git_staged_added/black-1-48.svg" width="70px" height="70px"
                             ></picture
                         ></a>
                         <br>
-                        <div><strong>_code_lua</strong></div>
+                        <div><strong>_git_staged_added</strong></div>
                         <div>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code
-                            >U+10FFA6</code
+                            >U+10FFA5</code
+                        >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</div>
+                    </td>
+                </tr>
+                <tr>
+                    <td align="center">
+                        <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/git_staged_copied"
+                            ><picture
+                                ><source media="(prefers-color-scheme: light)" srcset="readme/svgs/git_staged_copied/black-0-48.svg" width="70px" height="70px"></source
+                                ><source media="(prefers-color-scheme: dark)" srcset="readme/svgs/git_staged_copied/white-0-48.svg" width="70px" height="70px"></source
+                                ><img src="readme/svgs/git_staged_copied/black-0-48.svg"" width="70px" height="70px"
+                            ></picture
+                        ></a>
+                        &nbsp;
+                        <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/git_staged_copied"
+                            ><picture
+                                ><source media="(prefers-color-scheme: light)" srcset="readme/svgs/git_staged_copied/black-1-48.svg" width="70px" height="70px"></source
+                                ><source media="(prefers-color-scheme: dark)" srcset="readme/svgs/git_staged_copied/white-1-48.svg" width="70px" height="70px"></source
+                                ><img src="readme/svgs/git_staged_copied/black-1-48.svg" width="70px" height="70px"
+                            ></picture
+                        ></a>
+                        <br>
+                        <div><strong>_git_staged_copied</strong></div>
+                        <div>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code
+                            >U+10FFA4</code
+                        >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</div>
+                    </td>
+                    <td align="center">
+                        <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/git_staged_deleted"
+                            ><picture
+                                ><source media="(prefers-color-scheme: light)" srcset="readme/svgs/git_staged_deleted/black-0-48.svg" width="70px" height="70px"></source
+                                ><source media="(prefers-color-scheme: dark)" srcset="readme/svgs/git_staged_deleted/white-0-48.svg" width="70px" height="70px"></source
+                                ><img src="readme/svgs/git_staged_deleted/black-0-48.svg"" width="70px" height="70px"
+                            ></picture
+                        ></a>
+                        &nbsp;
+                        <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/git_staged_deleted"
+                            ><picture
+                                ><source media="(prefers-color-scheme: light)" srcset="readme/svgs/git_staged_deleted/black-1-48.svg" width="70px" height="70px"></source
+                                ><source media="(prefers-color-scheme: dark)" srcset="readme/svgs/git_staged_deleted/white-1-48.svg" width="70px" height="70px"></source
+                                ><img src="readme/svgs/git_staged_deleted/black-1-48.svg" width="70px" height="70px"
+                            ></picture
+                        ></a>
+                        <br>
+                        <div><strong>_git_staged_deleted</strong></div>
+                        <div>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code
+                            >U+10FFA3</code
+                        >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</div>
+                    </td>
+                    <td align="center">
+                        <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/git_staged_modified"
+                            ><picture
+                                ><source media="(prefers-color-scheme: light)" srcset="readme/svgs/git_staged_modified/black-0-48.svg" width="70px" height="70px"></source
+                                ><source media="(prefers-color-scheme: dark)" srcset="readme/svgs/git_staged_modified/white-0-48.svg" width="70px" height="70px"></source
+                                ><img src="readme/svgs/git_staged_modified/black-0-48.svg"" width="70px" height="70px"
+                            ></picture
+                        ></a>
+                        &nbsp;
+                        <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/git_staged_modified"
+                            ><picture
+                                ><source media="(prefers-color-scheme: light)" srcset="readme/svgs/git_staged_modified/black-1-48.svg" width="70px" height="70px"></source
+                                ><source media="(prefers-color-scheme: dark)" srcset="readme/svgs/git_staged_modified/white-1-48.svg" width="70px" height="70px"></source
+                                ><img src="readme/svgs/git_staged_modified/black-1-48.svg" width="70px" height="70px"
+                            ></picture
+                        ></a>
+                        <br>
+                        <div><strong>_git_staged_modified</strong></div>
+                        <div>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code
+                            >U+10FFA2</code
+                        >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</div>
+                    </td>
+                    <td align="center">
+                        <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/git_staged_renamed"
+                            ><picture
+                                ><source media="(prefers-color-scheme: light)" srcset="readme/svgs/git_staged_renamed/black-0-48.svg" width="70px" height="70px"></source
+                                ><source media="(prefers-color-scheme: dark)" srcset="readme/svgs/git_staged_renamed/white-0-48.svg" width="70px" height="70px"></source
+                                ><img src="readme/svgs/git_staged_renamed/black-0-48.svg"" width="70px" height="70px"
+                            ></picture
+                        ></a>
+                        &nbsp;
+                        <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/git_staged_renamed"
+                            ><picture
+                                ><source media="(prefers-color-scheme: light)" srcset="readme/svgs/git_staged_renamed/black-1-48.svg" width="70px" height="70px"></source
+                                ><source media="(prefers-color-scheme: dark)" srcset="readme/svgs/git_staged_renamed/white-1-48.svg" width="70px" height="70px"></source
+                                ><img src="readme/svgs/git_staged_renamed/black-1-48.svg" width="70px" height="70px"
+                            ></picture
+                        ></a>
+                        <br>
+                        <div><strong>_git_staged_renamed</strong></div>
+                        <div>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code
+                            >U+10FFA1</code
+                        >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</div>
+                    </td>
+                </tr>
+                <tr>
+                    <td align="center">
+                        <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/git_staged_typechanged"
+                            ><picture
+                                ><source media="(prefers-color-scheme: light)" srcset="readme/svgs/git_staged_typechanged/black-0-48.svg" width="70px" height="70px"></source
+                                ><source media="(prefers-color-scheme: dark)" srcset="readme/svgs/git_staged_typechanged/white-0-48.svg" width="70px" height="70px"></source
+                                ><img src="readme/svgs/git_staged_typechanged/black-0-48.svg"" width="70px" height="70px"
+                            ></picture
+                        ></a>
+                        &nbsp;
+                        <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/git_staged_typechanged"
+                            ><picture
+                                ><source media="(prefers-color-scheme: light)" srcset="readme/svgs/git_staged_typechanged/black-1-48.svg" width="70px" height="70px"></source
+                                ><source media="(prefers-color-scheme: dark)" srcset="readme/svgs/git_staged_typechanged/white-1-48.svg" width="70px" height="70px"></source
+                                ><img src="readme/svgs/git_staged_typechanged/black-1-48.svg" width="70px" height="70px"
+                            ></picture
+                        ></a>
+                        <br>
+                        <div><strong>_git_staged_typechanged</strong></div>
+                        <div>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code
+                            >U+10FFA0</code
                         >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</div>
                     </td>
                 </tr>
@@ -3996,20 +4584,6 @@ Below are the icons which have been added so far (original Material Symbols are 
     <summary><h3>&nbsp;Planned Icons</h3>&nbsp;&nbsp;&nbsp;(click to expand/collapse)</summary>
 
 The following is a list of icons planned to be added, in a rough priority order.
-- `git status --short` icons
-    - **_git_changed_modified** (*M)
-    - **_git_changed_added** (*A)
-    - **_git_changed_deleted** (*D)
-    - **_git_changed_typechange** (*T)
-    - **_git_changed_renamed** (*R)
-    - **_git_changed_copied** (*C)
-    - **_git_changed_untracked** (*U)
-    - **_git_staged_modified** (+M)
-    - **_git_staged_added** (+A)
-    - **_git_staged_deleted** (+D)
-    - **_git_staged_typechange** (+T)
-    - **_git_staged_renamed** (+R)
-    - **_git_staged_copied** (+C)
 - programming languages logos (quotes below refer to material symbols-style text, maybe use generic names?)
     - **_code_asm** ("ASM" in a box)
     - **_code_go** ("GO" in a box or alone)
