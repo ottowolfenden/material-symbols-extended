@@ -1974,6 +1974,28 @@ Below are the icons which have been added so far (original Material Symbols are 
                             >U+10FFA7</code
                         >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</div>
                     </td>
+                    <td align="center">
+                        <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/code_lua"
+                            ><picture
+                                ><source media="(prefers-color-scheme: light)" srcset="readme/svgs/code_lua/black-0-24.svg" width="50px" height="50px"></source
+                                ><source media="(prefers-color-scheme: dark)" srcset="readme/svgs/code_lua/white-0-24.svg" width="50px" height="50px"></source
+                                ><img src="readme/svgs/code_lua/black-0-24.svg"" width="50px" height="50px"
+                            ></picture
+                        ></a>
+                        &nbsp;
+                        <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/code_lua"
+                            ><picture
+                                ><source media="(prefers-color-scheme: light)" srcset="readme/svgs/code_lua/black-1-24.svg" width="50px" height="50px"></source
+                                ><source media="(prefers-color-scheme: dark)" srcset="readme/svgs/code_lua/white-1-24.svg" width="50px" height="50px"></source
+                                ><img src="readme/svgs/code_lua/black-1-24.svg" width="50px" height="50px"
+                            ></picture
+                        ></a>
+                        <br>
+                        <div><strong>_code_lua</strong></div>
+                        <div>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code
+                            >U+10FFA6</code
+                        >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</div>
+                    </td>
                 </tr>
         </table>
     <table><tr><td>Browse the 2000+ original icons included in the fonts at <a href="https://fonts.google.com/icons">Google Fonts</a></td></tr></table>
@@ -3941,6 +3963,28 @@ Below are the icons which have been added so far (original Material Symbols are 
                             >U+10FFA7</code
                         >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</div>
                     </td>
+                    <td align="center">
+                        <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/code_lua"
+                            ><picture
+                                ><source media="(prefers-color-scheme: light)" srcset="readme/svgs/code_lua/black-0-48.svg" width="70px" height="70px"></source
+                                ><source media="(prefers-color-scheme: dark)" srcset="readme/svgs/code_lua/white-0-48.svg" width="70px" height="70px"></source
+                                ><img src="readme/svgs/code_lua/black-0-48.svg"" width="70px" height="70px"
+                            ></picture
+                        ></a>
+                        &nbsp;
+                        <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/code_lua"
+                            ><picture
+                                ><source media="(prefers-color-scheme: light)" srcset="readme/svgs/code_lua/black-1-48.svg" width="70px" height="70px"></source
+                                ><source media="(prefers-color-scheme: dark)" srcset="readme/svgs/code_lua/white-1-48.svg" width="70px" height="70px"></source
+                                ><img src="readme/svgs/code_lua/black-1-48.svg" width="70px" height="70px"
+                            ></picture
+                        ></a>
+                        <br>
+                        <div><strong>_code_lua</strong></div>
+                        <div>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code
+                            >U+10FFA6</code
+                        >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</div>
+                    </td>
                 </tr>
         </table>
     <table><tr><td>Browse the 2000+ original icons included in the fonts at <a href="https://fonts.google.com/icons">Google Fonts</a></td></tr></table>
@@ -3975,7 +4019,6 @@ The following is a list of icons planned to be added, in a rough priority order.
     - **_code_html** (\<\> positioned or combined in a way to avoid conflict with general code icon or alias for existing icon)
     - **_code_java** (generic coffee cup with braces)
     - **_code_kotlin** (generic large outlined K)
-    - **_code_lua** (simplified lua logo)
     - **_code_php** ("PHP" or "php" in ellipse or alone)
     - **_code_python** ("PY" in a box or redrawn simplified generic mirrorred snakes)
     - **_code_qml** ("QML" in a box with the top left and bottom right corners cut off)
@@ -4144,7 +4187,7 @@ The following icons in this repository are intended to identify
 programming languages or source code file formats (can be viewed in 
 the table above or in the svgs directory).
 
-_code_js, _code_ts, _code_css, _code_c, _code_cpp, _code_csharp, _code_vb
+_code_js, _code_ts, _code_css, _code_c, _code_cpp, _code_csharp, _code_vb, _code_lua
 
 These icons, as well as the rest of the icons in this project are 
 not replicas, traced or copied versions; all are original, 
