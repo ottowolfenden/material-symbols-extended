@@ -71,7 +71,7 @@ while IFS= read -r line; do
                     newtemplate="${newtemplate//"%CODEPOINT"/"$codepoint"}"
                     newtemplate="${newtemplate//"%OPSZ"/"$opsz"}"
                     newtemplate="${newtemplate//"%SIZE"/"$([[ $opsz == "24" ]] && echo 50 || echo 70)"}"
-                    [[ "${#icon}" -ge 23 ]] && 
+                    [[ "${#icon}" -ge 20 ]] && 
                         newtemplate="${newtemplate//"%LIGATURE"/"<sub>_$icon</sub>"}" ||
                         newtemplate="${newtemplate//"%LIGATURE"/"_$icon"}"
                     printf "%s\n" "$newtemplate"

@@ -327,7 +327,7 @@ Below are the icons which have been added so far (original Material Symbols are 
                             ></picture
                         ></a>
                         <br>
-                        <div><strong>_to_parent_folder_alt</strong></div>
+                        <div><strong><sub>_to_parent_folder_alt</sub></strong></div>
                         <div>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code
                             >U+10FFB1</code
                         >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</div>
@@ -529,7 +529,7 @@ Below are the icons which have been added so far (original Material Symbols are 
                             ></picture
                         ></a>
                         <br>
-                        <div><strong>_git_branch_conflicts</strong></div>
+                        <div><strong><sub>_git_branch_conflicts</sub></strong></div>
                         <div>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code
                             >U+10FFD7</code
                         >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</div>
@@ -1407,7 +1407,7 @@ Below are the icons which have been added so far (original Material Symbols are 
                             ></picture
                         ></a>
                         <br>
-                        <div><strong>_path_posix_home_copy</strong></div>
+                        <div><strong><sub>_path_posix_home_copy</sub></strong></div>
                         <div>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code
                             >U+10FFB3</code
                         >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</div>
@@ -2015,7 +2015,7 @@ Below are the icons which have been added so far (original Material Symbols are 
                             ></picture
                         ></a>
                         <br>
-                        <div><strong>_git_unstaged_untracked</strong></div>
+                        <div><strong><sub>_git_unstaged_untracked</sub></strong></div>
                         <div>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code
                             >U+10FF99</code
                         >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</div>
@@ -2081,7 +2081,7 @@ Below are the icons which have been added so far (original Material Symbols are 
                             ></picture
                         ></a>
                         <br>
-                        <div><strong>_git_unstaged_deleted</strong></div>
+                        <div><strong><sub>_git_unstaged_deleted</sub></strong></div>
                         <div>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code
                             >U+10FF9D</code
                         >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</div>
@@ -2105,7 +2105,7 @@ Below are the icons which have been added so far (original Material Symbols are 
                             ></picture
                         ></a>
                         <br>
-                        <div><strong>_git_unstaged_modified</strong></div>
+                        <div><strong><sub>_git_unstaged_modified</sub></strong></div>
                         <div>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code
                             >U+10FF9C</code
                         >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</div>
@@ -2127,7 +2127,7 @@ Below are the icons which have been added so far (original Material Symbols are 
                             ></picture
                         ></a>
                         <br>
-                        <div><strong>_git_unstaged_renamed</strong></div>
+                        <div><strong><sub>_git_unstaged_renamed</sub></strong></div>
                         <div>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code
                             >U+10FF9B</code
                         >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</div>
@@ -2285,7 +2285,7 @@ Below are the icons which have been added so far (original Material Symbols are 
                             ></picture
                         ></a>
                         <br>
-                        <div><strong>_git_staged_typechanged</strong></div>
+                        <div><strong><sub>_git_staged_typechanged</sub></strong></div>
                         <div>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code
                             >U+10FFA0</code
                         >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</div>
@@ -2610,7 +2610,7 @@ Below are the icons which have been added so far (original Material Symbols are 
                             ></picture
                         ></a>
                         <br>
-                        <div><strong>_to_parent_folder_alt</strong></div>
+                        <div><strong><sub>_to_parent_folder_alt</sub></strong></div>
                         <div>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code
                             >U+10FFB1</code
                         >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</div>
@@ -2812,7 +2812,7 @@ Below are the icons which have been added so far (original Material Symbols are 
                             ></picture
                         ></a>
                         <br>
-                        <div><strong>_git_branch_conflicts</strong></div>
+                        <div><strong><sub>_git_branch_conflicts</sub></strong></div>
                         <div>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code
                             >U+10FFD7</code
                         >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</div>
@@ -3690,7 +3690,7 @@ Below are the icons which have been added so far (original Material Symbols are 
                             ></picture
                         ></a>
                         <br>
-                        <div><strong>_path_posix_home_copy</strong></div>
+                        <div><strong><sub>_path_posix_home_copy</sub></strong></div>
                         <div>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code
                             >U+10FFB3</code
                         >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</div>
@@ -4298,7 +4298,7 @@ Below are the icons which have been added so far (original Material Symbols are 
                             ></picture
                         ></a>
                         <br>
-                        <div><strong>_git_unstaged_untracked</strong></div>
+                        <div><strong><sub>_git_unstaged_untracked</sub></strong></div>
                         <div>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code
                             >U+10FF99</code
                         >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</div>
@@ -4364,7 +4364,7 @@ Below are the icons which have been added so far (original Material Symbols are 
                             ></picture
                         ></a>
                         <br>
-                        <div><strong>_git_unstaged_deleted</strong></div>
+                        <div><strong><sub>_git_unstaged_deleted</sub></strong></div>
                         <div>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code
                             >U+10FF9D</code
                         >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</div>
@@ -4388,7 +4388,7 @@ Below are the icons which have been added so far (original Material Symbols are 
                             ></picture
                         ></a>
                         <br>
-                        <div><strong>_git_unstaged_modified</strong></div>
+                        <div><strong><sub>_git_unstaged_modified</sub></strong></div>
                         <div>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code
                             >U+10FF9C</code
                         >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</div>
@@ -4410,7 +4410,7 @@ Below are the icons which have been added so far (original Material Symbols are 
                             ></picture
                         ></a>
                         <br>
-                        <div><strong>_git_unstaged_renamed</strong></div>
+                        <div><strong><sub>_git_unstaged_renamed</sub></strong></div>
                         <div>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code
                             >U+10FF9B</code
                         >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</div>
@@ -4568,7 +4568,7 @@ Below are the icons which have been added so far (original Material Symbols are 
                             ></picture
                         ></a>
                         <br>
-                        <div><strong>_git_staged_typechanged</strong></div>
+                        <div><strong><sub>_git_staged_typechanged</sub></strong></div>
                         <div>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code
                             >U+10FFA0</code
                         >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</div>
