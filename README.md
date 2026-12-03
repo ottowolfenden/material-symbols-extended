@@ -2149,7 +2149,7 @@ Below are the icons which have been added so far (original Material Symbols are 
                             ></picture
                         ></a>
                         <br>
-                        <div><strong>_git_unstaged_typechanged</strong></div>
+                        <div><strong><sub>_git_unstaged_typechanged</sub></strong></div>
                         <div>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code
                             >U+10FF9A</code
                         >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</div>
@@ -4432,7 +4432,7 @@ Below are the icons which have been added so far (original Material Symbols are 
                             ></picture
                         ></a>
                         <br>
-                        <div><strong>_git_unstaged_typechanged</strong></div>
+                        <div><strong><sub>_git_unstaged_typechanged</sub></strong></div>
                         <div>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code
                             >U+10FF9A</code
                         >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</div>
