@@ -71,7 +71,6 @@ The following is a list of icons planned to be added, in a rough priority order.
     - **_code_sql** (alias for existing sql logo or database icon)
     - **_code_svelte** (redrawn S)
     - **_code_toml** (square brackets enclosing "T")
-    - **_code_vb** ("VB" in circle or alone)
     - **_code_xaml** (diamond in angle brackets)
     - **_code_xml** (alias for existing code_xml icon or "XML" in a box)
     - **_code_yaml** ("Y" in a box)

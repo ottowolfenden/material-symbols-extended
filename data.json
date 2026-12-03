@@ -9,6 +9,7 @@
         "code_css": "0x10FFAC",
         "code_js": "0x10FFAE",
         "code_ts": "0x10FFAD",
+        "code_vb": "0x10FFA7",
         "file_3d": "0x10FFFC",
         "file_code": "0x10FFFB",
         "file_cursor": "0x10FFFA",
@@ -173,7 +174,8 @@
         "code_css",
         "code_c",
         "code_cpp",
-        "code_csharp"
+        "code_csharp",
+        "code_vb"
     ],
     "glyphNames": {
         ".": "period",

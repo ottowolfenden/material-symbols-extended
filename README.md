@@ -1952,6 +1952,28 @@ Below are the icons which have been added so far (original Material Symbols are 
                             >U+10FFA8</code
                         >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</div>
                     </td>
+                    <td align="center">
+                        <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/code_vb"
+                            ><picture
+                                ><source media="(prefers-color-scheme: light)" srcset="readme/svgs/code_vb/black-0-24.svg" width="50px" height="50px"></source
+                                ><source media="(prefers-color-scheme: dark)" srcset="readme/svgs/code_vb/white-0-24.svg" width="50px" height="50px"></source
+                                ><img src="readme/svgs/code_vb/black-0-24.svg"" width="50px" height="50px"
+                            ></picture
+                        ></a>
+                        &nbsp;
+                        <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/code_vb"
+                            ><picture
+                                ><source media="(prefers-color-scheme: light)" srcset="readme/svgs/code_vb/black-1-24.svg" width="50px" height="50px"></source
+                                ><source media="(prefers-color-scheme: dark)" srcset="readme/svgs/code_vb/white-1-24.svg" width="50px" height="50px"></source
+                                ><img src="readme/svgs/code_vb/black-1-24.svg" width="50px" height="50px"
+                            ></picture
+                        ></a>
+                        <br>
+                        <div><strong>_code_vb</strong></div>
+                        <div>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code
+                            >U+10FFA7</code
+                        >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</div>
+                    </td>
                 </tr>
         </table>
     <table><tr><td>Browse the 2000+ original icons included in the fonts at <a href="https://fonts.google.com/icons">Google Fonts</a></td></tr></table>
@@ -3897,6 +3919,28 @@ Below are the icons which have been added so far (original Material Symbols are 
                             >U+10FFA8</code
                         >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</div>
                     </td>
+                    <td align="center">
+                        <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/code_vb"
+                            ><picture
+                                ><source media="(prefers-color-scheme: light)" srcset="readme/svgs/code_vb/black-0-48.svg" width="70px" height="70px"></source
+                                ><source media="(prefers-color-scheme: dark)" srcset="readme/svgs/code_vb/white-0-48.svg" width="70px" height="70px"></source
+                                ><img src="readme/svgs/code_vb/black-0-48.svg"" width="70px" height="70px"
+                            ></picture
+                        ></a>
+                        &nbsp;
+                        <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/code_vb"
+                            ><picture
+                                ><source media="(prefers-color-scheme: light)" srcset="readme/svgs/code_vb/black-1-48.svg" width="70px" height="70px"></source
+                                ><source media="(prefers-color-scheme: dark)" srcset="readme/svgs/code_vb/white-1-48.svg" width="70px" height="70px"></source
+                                ><img src="readme/svgs/code_vb/black-1-48.svg" width="70px" height="70px"
+                            ></picture
+                        ></a>
+                        <br>
+                        <div><strong>_code_vb</strong></div>
+                        <div>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code
+                            >U+10FFA7</code
+                        >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</div>
+                    </td>
                 </tr>
         </table>
     <table><tr><td>Browse the 2000+ original icons included in the fonts at <a href="https://fonts.google.com/icons">Google Fonts</a></td></tr></table>
@@ -3943,7 +3987,6 @@ The following is a list of icons planned to be added, in a rough priority order.
     - **_code_sql** (alias for existing sql logo or database icon)
     - **_code_svelte** (redrawn S)
     - **_code_toml** (square brackets enclosing "T")
-    - **_code_vb** ("VB" in circle or alone)
     - **_code_xaml** (diamond in angle brackets)
     - **_code_xml** (alias for existing code_xml icon or "XML" in a box)
     - **_code_yaml** ("Y" in a box)
@@ -4101,14 +4144,14 @@ The following icons in this repository are intended to identify
 programming languages or source code file formats (can be viewed in 
 the table above or in the svgs directory).
 
-_code_js, _code_ts, _code_css, _code_c, _code_cpp, _code_csharp
+_code_js, _code_ts, _code_css, _code_c, _code_cpp, _code_csharp, _code_vb
 
 These icons, as well as the rest of the icons in this project are 
 not replicas, traced or copied versions; all are original, 
 monochrome, simplified icons in the material style designed 
-without the use of any assets from the originals, and only use
-generic references to the components of the originals. The icons 
-may be associated with third-party programming languages, 
+without the use of any assets from the originals, and only using
+generic references to components of the originals. The icons may 
+be associated with third-party programming languages, 
 organisations or brands. All third-party names, trademarks, logos 
 and brands are property of their respective owners. This project is 
 not affiliated with or sponsored by any of the organisations or 
