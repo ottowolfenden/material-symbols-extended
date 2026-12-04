@@ -42,7 +42,6 @@ The following is a list of icons planned to be added, in a rough priority order.
     - **_code_groovy** ("G" in a circle, potentially serif)
     - **_code_html** (\<\> positioned or combined in a way to avoid conflict with general code icon or alias for existing icon, could use shield?)
     - **_code_java** (generic coffee cup with braces)
-    - **_code_php** ("PHP" or "php" in ellipse or alone)
     - **_code_python** ("PY" in a box or redrawn simplified generic mirrorred snakes)
     - **_code_r** (ellipse with "R" overlapping in bottom left)
     - **_code_react** (atom icon, potentially without nucleus and potentially without direct overlaps)

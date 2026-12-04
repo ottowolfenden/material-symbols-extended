@@ -11,7 +11,8 @@ icons can be viewed in the table above or in the
 directory).
 
 _code_js, _code_ts, _code_css, _code_c, _code_cpp, _code_csharp, 
-_code_vb, _code_lua, _code_hs, _code_qml, _code_kotlin, _code_go
+_code_vb, _code_lua, _code_hs, _code_qml, _code_kotlin, _code_go,
+code_php
 
 These icons, as well as the rest of the icons in this project are 
 not replicas, traced or copied versions; all are original, 
