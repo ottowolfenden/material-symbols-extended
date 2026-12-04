@@ -38,7 +38,6 @@ Below are the icons which have been added so far (original Material Symbols are 
 The following is a list of icons planned to be added, in a rough priority order.
 - programming languages logos (quotes below refer to material symbols-style text, maybe use generic names?)
     - **_code_asm** ("ASM" in a box)
-    - **_code_go** ("GO" in a box or alone)
     - **_code_graphql** (hexagon of nodes)
     - **_code_groovy** ("G" in a circle, potentially serif)
     - **_code_html** (\<\> positioned or combined in a way to avoid conflict with general code icon or alias for existing icon, could use shield?)
@@ -69,6 +68,7 @@ The following is a list of icons planned to be added, in a rough priority order.
 - **_file_location** (draft with location pin)
 - **_folder_location** (folder with location pin)
 - **_command_palette** (magnifying glass with small bolt symbol or bolt with small magnifying glass?)
+- **_folder_unzip**
 
 </details>
 
