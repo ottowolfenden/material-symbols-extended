@@ -46,7 +46,6 @@ The following is a list of icons planned to be added, in a rough priority order.
     - **_code_kotlin** (generic large outlined K)
     - **_code_php** ("PHP" or "php" in ellipse or alone)
     - **_code_python** ("PY" in a box or redrawn simplified generic mirrorred snakes)
-    - **_code_qml** ("QML" in a box with the top left and bottom right corners cut off)
     - **_code_r** (ellipse with "R" overlapping in bottom left)
     - **_code_react** (atom icon, potentially without nucleus and potentially without direct overlaps)
     - **_code_ruby** (alias or redrawn rotated version of existing diamond icon)
