@@ -45,7 +45,6 @@ The following is a list of icons planned to be added, in a rough priority order.
     - **_code_python** ("PY" in a box or redrawn simplified generic mirrorred snakes)
     - **_code_r** (ellipse with "R" overlapping in bottom left)
     - **_code_react** (atom icon, potentially without nucleus and potentially without direct overlaps)
-    - **_code_rust** (generic gear with more teeth than settings icon and generic "R" in centre)
     - **_code_scala** (simplified logo with three warped rectangles)
     - **_code_svelte** (redrawn S)
 - **_git_refresh** (git branch icon with small refresh icon like source_notes)
