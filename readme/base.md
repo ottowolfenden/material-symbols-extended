@@ -37,7 +37,11 @@ Below are the icons which have been added so far (original Material Symbols are 
 
 The following is a list of icons planned to be added, in a rough priority order.
 - programming languages logos (quotes below refer to material symbols-style text, maybe use generic names?)
+- **_zip** (box with zip rather than folder)
+- **_dotenv**
     - **_code_asm** ("ASM" in a box)
+    - **_code_npm** ("n" in style of npm logo)
+    - **_code_julia** (therefore symbol)
     - **_code_graphql** (hexagon of nodes)
     - **_code_groovy** ("G" in a circle, potentially serif)
     - **_code_python** ("PY" in a box or redrawn simplified generic mirrorred snakes)
@@ -46,6 +50,7 @@ The following is a list of icons planned to be added, in a rough priority order.
     - **_code_rust** (generic gear with more teeth than settings icon and generic "R" in centre)
     - **_code_scala** (simplified logo with three warped rectangles)
     - **_code_svelte** (redrawn S)
+- **_git_box** (git branch icon in box)
 - **_git_refresh** (git branch icon with small refresh icon like source_notes)
 - **_folder_git_clone** (_folder_git with download icon or git branch with small download icon)
 - **_git_branch_create** (plus icon with small branch icon so as not to conflict with git_branch_staged)
@@ -61,7 +66,6 @@ The following is a list of icons planned to be added, in a rough priority order.
 - **_folder_location** (folder with location pin)
 - **_command_palette** (magnifying glass with small bolt symbol or bolt with small magnifying glass?)
 - **_folder_unzip**
-- **zip** (box with zip rather than folder)
 
 </details>
 
