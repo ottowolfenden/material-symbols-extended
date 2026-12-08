@@ -1,5 +1,6 @@
 {
     "codepoints": {
+        "atom": "0x10FF89",
         "bin_box": "0x10FFBA",
         "book_code": "0x10FFFD",
         "c_plus_plus": "0x10FFA9",
@@ -156,6 +157,7 @@
         "fuzzy_search",
         "vector",
         "vector_box",
+        "atom",
         "file_3d",
         "file_code",
         "file_cursor",
