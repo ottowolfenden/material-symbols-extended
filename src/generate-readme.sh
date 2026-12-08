@@ -43,7 +43,7 @@ template=$(<"readme/icon-td.html")
 icons=()
 cols=4
 inside=false
-trindent='                '
+trindent='            '
 
 mapfile -t icons < <(jq -r '.displayOrder[]' data.json)
 eval "$(
