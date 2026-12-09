@@ -36,7 +36,7 @@ Below are the icons which have been added so far (original Material Symbols are 
     <summary><h3>&nbsp;Planned Icons</h3>&nbsp;&nbsp;&nbsp;(click to expand/collapse)</summary>
 
 The following is a list of icons planned to be added, in a rough priority order.
-- programming languages logos (quotes below refer to material symbols-style text, maybe use generic names?)
+- programming languages logos (quotes below refer to material symbols-style text)
     - **_code_graphql** (hexagon of nodes)
     - **_code_groovy** ("G" in a circle, potentially serif)
     - **_code_scala** (simplified logo with three warped rectangles)
@@ -45,7 +45,6 @@ The following is a list of icons planned to be added, in a rough priority order.
 - **_folder_git_clone** (_folder_git with download icon or git branch with small download icon)
 - **_git_branch_create** (plus icon with small branch icon so as not to conflict with git_branch_staged)
 - **_git_branch_delete** (bin icon with small branch icon for consistency with git_branch_create)
-- **_protobuf**
 - **_folder_home_alt** (folder with tilde)
 - **_sibling_directory** (two folders side by side)
 - **_sibling_directory_next** (two folders side by side)
