@@ -37,10 +37,8 @@ Below are the icons which have been added so far (original Material Symbols are 
 
 The following is a list of icons planned to be added, in a rough priority order.
 - programming languages logos (quotes below refer to material symbols-style text, maybe use generic names?)
-    - **_code_asm** ("ASM" in a box)
     - **_code_graphql** (hexagon of nodes)
     - **_code_groovy** ("G" in a circle, potentially serif)
-    - **_code_r** (ellipse with "R" overlapping in bottom left)
     - **_code_scala** (simplified logo with three warped rectangles)
     - **_code_svelte** (redrawn S)
 - **_git_refresh** (git branch icon with small refresh icon like source_notes)
