@@ -11,7 +11,7 @@ But its name indicates it should be mapped to|\
 The following table\(s\) in the font have been ignored by FontForge|\
   Ignoring 'STAT' style attributes table)"
 count=0
-totalcount="$((${#props[@]} * $(ls svgs | wc -l)))" 
+totalcount="$((${#props[@]} * $(ls svgs | wc -l)))"
 
 mkdir -p fonts
 
