@@ -36,19 +36,34 @@ Below are the icons which have been added so far (original Material Symbols are 
     <summary><h3>&nbsp;Planned Icons</h3>&nbsp;&nbsp;&nbsp;(click to expand/collapse)</summary>
 
 The following is a list of icons planned to be added, in a rough priority order.
-- programming languages logos (quotes below refer to material symbols-style text)
-    - **_code_graphql** (hexagon of nodes)
-    - **_code_groovy** ("G" in a circle, potentially serif)
-    - **_code_scala** (simplified logo with three warped rectangles)
-    - **_code_svelte** (redrawn S)
-- **_git_refresh** (git branch icon with small refresh icon like source_notes)
-- **_folder_git_clone** (_folder_git with download icon or git branch with small download icon)
-- **_git_branch_create** (plus icon with small branch icon so as not to conflict with git_branch_staged)
-- **_git_branch_delete** (bin icon with small branch icon for consistency with git_branch_create)
 - **_folder_home_alt** (folder with tilde)
+- **_folder_git_clone** (_folder_git with download icon or git branch with small download icon)
 - **_sibling_directory** (two folders side by side)
 - **_sibling_directory_next** (two folders side by side)
 - **_sibling_directory_previous** (two folders side by side)
+- programming related logos
+    - **_code_graphql**
+    - **_code_groovy**
+    - **_code_scala**
+    - **_code_svelte**
+    - **_code_angular**
+    - **_code_webpack**
+    - **_code_ts_settings**
+    - **_code_eslint**
+    - **_code_yarn**
+    - **_code_yarn_lock**
+    - **_code_cargo_lock**
+    - **_code_vite**
+    - **_code_autohotkey**
+    - **_code_dart**
+    - **_code_docker**
+    - **_code_fsharp**
+    - **_code_zig**
+    - **_code_terraform**
+    - **_code_nix**
+    - **_code_ocaml**
+    - **_code_perl**
+- **_vs_code**
 - **_magnet** (U-shaped magnet)
 - **_ethernet** (cross-section of ethernet connector)
 - **_file_location** (draft with location pin)
