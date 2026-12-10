@@ -41,6 +41,7 @@ The following is a list of icons planned to be added, in a rough priority order.
     - **_code_groovy** ("G" in a circle, potentially serif)
     - **_code_scala** (simplified logo with three warped rectangles)
     - **_code_svelte** (redrawn S)
+    - **_code_cmake**
 - **_git_refresh** (git branch icon with small refresh icon like source_notes)
 - **_folder_git_clone** (_folder_git with download icon or git branch with small download icon)
 - **_git_branch_create** (plus icon with small branch icon so as not to conflict with git_branch_staged)
