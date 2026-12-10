@@ -79,6 +79,7 @@
         "language_search": "0x10FFE6",
         "move_file": "0x10FFB8",
         "move_folder": "0x10FFB7",
+        "object_package": "0x10FF83",
         "open_in_terminal": "0x10FFE5",
         "path_posix_abs_copy": "0x10FFDF",
         "path_posix_home_copy": "0x10FFB3",
@@ -124,7 +125,6 @@
         "yaml": "0x10FF92"
     },
     "displayOrder": [
-        "json",
         "globbing",
         "book_code",
         "spreadsheet",
@@ -163,6 +163,8 @@
         "vector",
         "vector_box",
         "atom",
+        "json",
+        "object_package",
         "file_3d",
         "file_code",
         "file_cursor",
