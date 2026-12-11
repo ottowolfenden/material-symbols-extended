@@ -36,7 +36,6 @@ Below are the icons which have been added so far (original Material Symbols are 
     <summary><h3>&nbsp;Planned Icons</h3>&nbsp;&nbsp;&nbsp;(click to expand/collapse)</summary>
 
 The following is a list of icons planned to be added, in a rough priority order.
-- **_folder_home_alt** (folder with tilde)
 - **_folder_git_clone** (_folder_git with download icon or git branch with small download icon)
 - **_sibling_directory** (two folders side by side)
 - **_sibling_directory_next** (two folders side by side)
