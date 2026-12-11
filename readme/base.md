@@ -36,9 +36,6 @@ Below are the icons which have been added so far (original Material Symbols are 
     <summary><h3>&nbsp;Planned Icons</h3>&nbsp;&nbsp;&nbsp;(click to expand/collapse)</summary>
 
 The following is a list of icons planned to be added, in a rough priority order.
-- **_sibling_directory** (two folders side by side)
-- **_sibling_directory_next** (two folders side by side)
-- **_sibling_directory_previous** (two folders side by side)
 - programming related logos
     - **_code_graphql**
     - **_code_groovy**
