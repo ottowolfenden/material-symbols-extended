@@ -36,7 +36,6 @@ Below are the icons which have been added so far (original Material Symbols are 
     <summary><h3>&nbsp;Planned Icons</h3>&nbsp;&nbsp;&nbsp;(click to expand/collapse)</summary>
 
 The following is a list of icons planned to be added, in a rough priority order.
-- **_folder_git_clone** (_folder_git with download icon or git branch with small download icon)
 - **_sibling_directory** (two folders side by side)
 - **_sibling_directory_next** (two folders side by side)
 - **_sibling_directory_previous** (two folders side by side)
@@ -49,8 +48,6 @@ The following is a list of icons planned to be added, in a rough priority order.
     - **_code_webpack**
     - **_code_ts_settings**
     - **_code_eslint**
-    - **_code_yarn**
-    - **_code_yarn_lock**
     - **_code_cargo_lock**
     - **_code_vite**
     - **_code_autohotkey**
@@ -62,6 +59,8 @@ The following is a list of icons planned to be added, in a rough priority order.
     - **_code_nix**
     - **_code_ocaml**
     - **_code_perl**
+- **_yarn** (for a general yarn icon and to identify .yarnrc, yarn.config.js etc.)
+- **_yarn_lock** (to identify yarn.lock)
 - **_vs_code**
 - **_magnet** (U-shaped magnet)
 - **_ethernet** (cross-section of ethernet connector)
