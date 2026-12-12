@@ -46,7 +46,6 @@ The following is a list of icons planned to be added, in a rough priority order.
     - **_code_eslint**
     - **_code_cargo_lock**
     - **_code_vite**
-    - **_code_autohotkey**
     - **_code_dart**
     - **_code_docker**
     - **_code_fsharp**
