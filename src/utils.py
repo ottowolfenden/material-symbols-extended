@@ -70,3 +70,7 @@ def addMetadata(font, srcFontPath, property):
 
 def indent(text, level):
     return ("    " * level) + text
+
+
+def ligToName(lig):
+    return next((k for k, v in data["glyphNames"].items() if v == lig), lig)

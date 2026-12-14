@@ -1,7 +1,7 @@
 #!/bin/bash
 
 cd "$(dirname "${BASH_SOURCE[0]}")"/.. || exit 1
-source "src/utils.sh"
+source src/utils.sh
 
 [[ "$1" == "--cancel" ]] && { printf 'cancelled\n'; exit 0; }
 
@@ -33,5 +33,10 @@ done < <(
 wait
 
 rprintf1 'added %d/%d svgs to fonts\n' "$count" "$totalcount"
+
+rprintf 'updating ligature-codepoints.json\n'
+python src/get-ligature-codepoints.py || exit 1
+rprintf 'updated ligature-codepoints.json\n'
+
 
 [[ "$count" != "$totalcount" ]] && { printf1 'failed to add all svgs\n'; exit 1; } || true
