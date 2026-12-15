@@ -45,13 +45,13 @@ cols=4
 inside=false
 trindent='            '
 
-mapfile -t icons < <(jq -r '.displayOrder[]' data.json)
+mapfile -t icons < <(jq -r '.displayOrder[]' src/data.json)
 eval "$(
     jq -r '
         .codepoints
         | to_entries[]
         | @sh "codepoints[\(.key)]=\(.value)"
-    ' data.json
+    ' src/data.json
 )"
 
 while IFS= read -r line; do

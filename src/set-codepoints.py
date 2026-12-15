@@ -33,6 +33,6 @@ assert set(codepoints.keys()) == set(names), "directories in svgs don't match da
 
 data["displayOrder"] += [s for s in names if s not in data["displayOrder"]]
 
-with open("data.json", "w") as f:
+with open("src/data.json", "w") as f:
     json.dump(data, f, indent=4, sort_keys=True)
     f.write("\n")
