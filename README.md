@@ -355,6 +355,52 @@ Below are the icons which have been added so far (original Material Symbols are 
                     >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</div>
                 </td>
                 <td align="center">
+                    <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/sibling_folder_next_alt"
+                        ><picture
+                            ><source media="(prefers-color-scheme: light)" srcset="readme/svgs/sibling_folder_next_alt/black-0-24.svg" width="50px" height="50px"></source
+                            ><source media="(prefers-color-scheme: dark)" srcset="readme/svgs/sibling_folder_next_alt/white-0-24.svg" width="50px" height="50px"></source
+                            ><img src="readme/svgs/sibling_folder_next_alt/black-0-24.svg"" width="50px" height="50px"
+                        ></picture
+                    ></a>
+                    &nbsp;
+                    <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/sibling_folder_next_alt"
+                        ><picture
+                            ><source media="(prefers-color-scheme: light)" srcset="readme/svgs/sibling_folder_next_alt/black-1-24.svg" width="50px" height="50px"></source
+                            ><source media="(prefers-color-scheme: dark)" srcset="readme/svgs/sibling_folder_next_alt/white-1-24.svg" width="50px" height="50px"></source
+                            ><img src="readme/svgs/sibling_folder_next_alt/black-1-24.svg" width="50px" height="50px"
+                        ></picture
+                    ></a>
+                    <br>
+                    <div><strong><sub>_sibling_folder_next_alt</sub></strong></div>
+                    <div>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code
+                        >U+10FF79</code
+                    >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</div>
+                </td>
+            </tr>
+            <tr>
+                <td align="center">
+                    <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/sibling_folder_previous_alt"
+                        ><picture
+                            ><source media="(prefers-color-scheme: light)" srcset="readme/svgs/sibling_folder_previous_alt/black-0-24.svg" width="50px" height="50px"></source
+                            ><source media="(prefers-color-scheme: dark)" srcset="readme/svgs/sibling_folder_previous_alt/white-0-24.svg" width="50px" height="50px"></source
+                            ><img src="readme/svgs/sibling_folder_previous_alt/black-0-24.svg"" width="50px" height="50px"
+                        ></picture
+                    ></a>
+                    &nbsp;
+                    <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/sibling_folder_previous_alt"
+                        ><picture
+                            ><source media="(prefers-color-scheme: light)" srcset="readme/svgs/sibling_folder_previous_alt/black-1-24.svg" width="50px" height="50px"></source
+                            ><source media="(prefers-color-scheme: dark)" srcset="readme/svgs/sibling_folder_previous_alt/white-1-24.svg" width="50px" height="50px"></source
+                            ><img src="readme/svgs/sibling_folder_previous_alt/black-1-24.svg" width="50px" height="50px"
+                        ></picture
+                    ></a>
+                    <br>
+                    <div><strong><sub>_sibling_folder_previous_alt</sub></strong></div>
+                    <div>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code
+                        >U+10FF78</code
+                    >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</div>
+                </td>
+                <td align="center">
                     <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/open_in_terminal"
                         ><picture
                             ><source media="(prefers-color-scheme: light)" srcset="readme/svgs/open_in_terminal/black-0-24.svg" width="50px" height="50px"></source
@@ -376,8 +422,6 @@ Below are the icons which have been added so far (original Material Symbols are 
                         >U+10FFE5</code
                     >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</div>
                 </td>
-            </tr>
-            <tr>
                 <td align="center">
                     <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/terminal_search"
                         ><picture
@@ -422,6 +466,8 @@ Below are the icons which have been added so far (original Material Symbols are 
                         >U+10FFE2</code
                     >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</div>
                 </td>
+            </tr>
+            <tr>
                 <td align="center">
                     <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/terminal_lock"
                         ><picture
@@ -466,8 +512,6 @@ Below are the icons which have been added so far (original Material Symbols are 
                         >U+10FFF6</code
                     >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</div>
                 </td>
-            </tr>
-            <tr>
                 <td align="center">
                     <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/git_branch"
                         ><picture
@@ -512,6 +556,8 @@ Below are the icons which have been added so far (original Material Symbols are 
                         >U+10FFD2</code
                     >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</div>
                 </td>
+            </tr>
+            <tr>
                 <td align="center">
                     <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/git_branch_changes"
                         ><picture
@@ -556,8 +602,6 @@ Below are the icons which have been added so far (original Material Symbols are 
                         >U+10FFD7</code
                     >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</div>
                 </td>
-            </tr>
-            <tr>
                 <td align="center">
                     <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/git_branch_staged"
                         ><picture
@@ -602,6 +646,8 @@ Below are the icons which have been added so far (original Material Symbols are 
                         >U+10FFB6</code
                     >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</div>
                 </td>
+            </tr>
+            <tr>
                 <td align="center">
                     <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/frame_git_off"
                         ><picture
@@ -646,8 +692,6 @@ Below are the icons which have been added so far (original Material Symbols are 
                         >U+10FF8C</code
                     >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</div>
                 </td>
-            </tr>
-            <tr>
                 <td align="center">
                     <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/language_history"
                         ><picture
@@ -692,6 +736,8 @@ Below are the icons which have been added so far (original Material Symbols are 
                         >U+10FFE6</code
                     >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</div>
                 </td>
+            </tr>
+            <tr>
                 <td align="center">
                     <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/move_file"
                         ><picture
@@ -736,8 +782,6 @@ Below are the icons which have been added so far (original Material Symbols are 
                         >U+10FFB7</code
                     >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</div>
                 </td>
-            </tr>
-            <tr>
                 <td align="center">
                     <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/file_dashed"
                         ><picture
@@ -782,6 +826,8 @@ Below are the icons which have been added so far (original Material Symbols are 
                         >U+10FFF5</code
                     >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</div>
                 </td>
+            </tr>
+            <tr>
                 <td align="center">
                     <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/file_diff"
                         ><picture
@@ -826,8 +872,6 @@ Below are the icons which have been added so far (original Material Symbols are 
                         >U+10FFBF</code
                     >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</div>
                 </td>
-            </tr>
-            <tr>
                 <td align="center">
                     <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/fuzzy_search"
                         ><picture
@@ -872,6 +916,8 @@ Below are the icons which have been added so far (original Material Symbols are 
                         >U+10FFBE</code
                     >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</div>
                 </td>
+            </tr>
+            <tr>
                 <td align="center">
                     <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/vector_box"
                         ><picture
@@ -916,8 +962,6 @@ Below are the icons which have been added so far (original Material Symbols are 
                         >U+10FF89</code
                     >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</div>
                 </td>
-            </tr>
-            <tr>
                 <td align="center">
                     <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/json"
                         ><picture
@@ -962,6 +1006,8 @@ Below are the icons which have been added so far (original Material Symbols are 
                         >U+10FF83</code
                     >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</div>
                 </td>
+            </tr>
+            <tr>
                 <td align="center">
                     <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/file_3d"
                         ><picture
@@ -1006,8 +1052,6 @@ Below are the icons which have been added so far (original Material Symbols are 
                         >U+10FFFB</code
                     >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</div>
                 </td>
-            </tr>
-            <tr>
                 <td align="center">
                     <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/file_cursor"
                         ><picture
@@ -1052,6 +1096,8 @@ Below are the icons which have been added so far (original Material Symbols are 
                         >U+10FFF8</code
                     >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</div>
                 </td>
+            </tr>
+            <tr>
                 <td align="center">
                     <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/file_settings"
                         ><picture
@@ -1096,8 +1142,6 @@ Below are the icons which have been added so far (original Material Symbols are 
                         >U+10FFA9</code
                     >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</div>
                 </td>
-            </tr>
-            <tr>
                 <td align="center">
                     <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/yaml"
                         ><picture
@@ -1142,6 +1186,8 @@ Below are the icons which have been added so far (original Material Symbols are 
                         >U+10FFBA</code
                     >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</div>
                 </td>
+            </tr>
+            <tr>
                 <td align="center">
                     <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/js_box"
                         ><picture
@@ -1186,8 +1232,6 @@ Below are the icons which have been added so far (original Material Symbols are 
                         >U+10FFEA</code
                     >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</div>
                 </td>
-            </tr>
-            <tr>
                 <td align="center">
                     <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/toml"
                         ><picture
@@ -1232,6 +1276,8 @@ Below are the icons which have been added so far (original Material Symbols are 
                         >U+10FFD5</code
                     >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</div>
                 </td>
+            </tr>
+            <tr>
                 <td align="center">
                     <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/symlink_file"
                         ><picture
@@ -1276,8 +1322,6 @@ Below are the icons which have been added so far (original Material Symbols are 
                         >U+10FFD3</code
                     >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</div>
                 </td>
-            </tr>
-            <tr>
                 <td align="center">
                     <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/hard_link_file"
                         ><picture
@@ -1322,6 +1366,8 @@ Below are the icons which have been added so far (original Material Symbols are 
                         >U+10FFF4</code
                     >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</div>
                 </td>
+            </tr>
+            <tr>
                 <td align="center">
                     <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/folder_documents"
                         ><picture
@@ -1366,8 +1412,6 @@ Below are the icons which have been added so far (original Material Symbols are 
                         >U+10FFF2</code
                     >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</div>
                 </td>
-            </tr>
-            <tr>
                 <td align="center">
                     <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/folder_git"
                         ><picture
@@ -1412,6 +1456,8 @@ Below are the icons which have been added so far (original Material Symbols are 
                         >U+10FFF0</code
                     >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</div>
                 </td>
+            </tr>
+            <tr>
                 <td align="center">
                     <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/folder_lock"
                         ><picture
@@ -1456,8 +1502,6 @@ Below are the icons which have been added so far (original Material Symbols are 
                         >U+10FFEE</code
                     >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</div>
                 </td>
-            </tr>
-            <tr>
                 <td align="center">
                     <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/folder_pictures"
                         ><picture
@@ -1502,6 +1546,8 @@ Below are the icons which have been added so far (original Material Symbols are 
                         >U+10FFEC</code
                     >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</div>
                 </td>
+            </tr>
+            <tr>
                 <td align="center">
                     <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/folder_movies"
                         ><picture
@@ -1546,8 +1592,6 @@ Below are the icons which have been added so far (original Material Symbols are 
                         >U+10FFDF</code
                     >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</div>
                 </td>
-            </tr>
-            <tr>
                 <td align="center">
                     <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/path_posix_rel_copy"
                         ><picture
@@ -1592,6 +1636,8 @@ Below are the icons which have been added so far (original Material Symbols are 
                         >U+10FFB3</code
                     >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</div>
                 </td>
+            </tr>
+            <tr>
                 <td align="center">
                     <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/path_win_abs_copy"
                         ><picture
@@ -1636,8 +1682,6 @@ Below are the icons which have been added so far (original Material Symbols are 
                         >U+10FFDC</code
                     >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</div>
                 </td>
-            </tr>
-            <tr>
                 <td align="center">
                     <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/tex"
                         ><picture
@@ -1682,6 +1726,8 @@ Below are the icons which have been added so far (original Material Symbols are 
                         >U+10FF86</code
                     >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</div>
                 </td>
+            </tr>
+            <tr>
                 <td align="center">
                     <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/code_js"
                         ><picture
@@ -1726,8 +1772,6 @@ Below are the icons which have been added so far (original Material Symbols are 
                         >U+10FF8D</code
                     >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</div>
                 </td>
-            </tr>
-            <tr>
                 <td align="center">
                     <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/code_ts"
                         ><picture
@@ -1772,6 +1816,8 @@ Below are the icons which have been added so far (original Material Symbols are 
                         >U+10FF7E</code
                     >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</div>
                 </td>
+            </tr>
+            <tr>
                 <td align="center">
                     <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/code_css"
                         ><picture
@@ -1816,8 +1862,6 @@ Below are the icons which have been added so far (original Material Symbols are 
                         >U+10FF8E</code
                     >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</div>
                 </td>
-            </tr>
-            <tr>
                 <td align="center">
                     <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/code_c"
                         ><picture
@@ -1862,6 +1906,8 @@ Below are the icons which have been added so far (original Material Symbols are 
                         >U+10FFAA</code
                     >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</div>
                 </td>
+            </tr>
+            <tr>
                 <td align="center">
                     <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/code_csharp"
                         ><picture
@@ -1906,8 +1952,6 @@ Below are the icons which have been added so far (original Material Symbols are 
                         >U+10FFA7</code
                     >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</div>
                 </td>
-            </tr>
-            <tr>
                 <td align="center">
                     <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/code_lua"
                         ><picture
@@ -1952,6 +1996,8 @@ Below are the icons which have been added so far (original Material Symbols are 
                         >U+10FF98</code
                     >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</div>
                 </td>
+            </tr>
+            <tr>
                 <td align="center">
                     <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/code_qml"
                         ><picture
@@ -1996,8 +2042,6 @@ Below are the icons which have been added so far (original Material Symbols are 
                         >U+10FF95</code
                     >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</div>
                 </td>
-            </tr>
-            <tr>
                 <td align="center">
                     <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/code_go"
                         ><picture
@@ -2042,6 +2086,8 @@ Below are the icons which have been added so far (original Material Symbols are 
                         >U+10FF93</code
                     >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</div>
                 </td>
+            </tr>
+            <tr>
                 <td align="center">
                     <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/code_xaml"
                         ><picture
@@ -2086,8 +2132,6 @@ Below are the icons which have been added so far (original Material Symbols are 
                         >U+10FF90</code
                     >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</div>
                 </td>
-            </tr>
-            <tr>
                 <td align="center">
                     <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/code_java_box"
                         ><picture
@@ -2132,6 +2176,8 @@ Below are the icons which have been added so far (original Material Symbols are 
                         >U+10FF8B</code
                     >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</div>
                 </td>
+            </tr>
+            <tr>
                 <td align="center">
                     <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/code_python"
                         ><picture
@@ -2176,8 +2222,6 @@ Below are the icons which have been added so far (original Material Symbols are 
                         >U+10FF88</code
                     >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</div>
                 </td>
-            </tr>
-            <tr>
                 <td align="center">
                     <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/code_r"
                         ><picture
@@ -2222,6 +2266,8 @@ Below are the icons which have been added so far (original Material Symbols are 
                         >U+10FF85</code
                     >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</div>
                 </td>
+            </tr>
+            <tr>
                 <td align="center">
                     <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/code_npm_lock"
                         ><picture
@@ -2266,8 +2312,6 @@ Below are the icons which have been added so far (original Material Symbols are 
                         >U+10FF82</code
                     >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</div>
                 </td>
-            </tr>
-            <tr>
                 <td align="center">
                     <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/code_ahk"
                         ><picture
@@ -2312,6 +2356,8 @@ Below are the icons which have been added so far (original Material Symbols are 
                         >U+10FF7C</code
                     >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</div>
                 </td>
+            </tr>
+            <tr>
                 <td align="center">
                     <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/code_docker"
                         ><picture
@@ -2332,6 +2378,28 @@ Below are the icons which have been added so far (original Material Symbols are 
                     <div><strong>_code_docker</strong></div>
                     <div>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code
                         >U+10FF7B</code
+                    >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</div>
+                </td>
+                <td align="center">
+                    <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/code_scala"
+                        ><picture
+                            ><source media="(prefers-color-scheme: light)" srcset="readme/svgs/code_scala/black-0-24.svg" width="50px" height="50px"></source
+                            ><source media="(prefers-color-scheme: dark)" srcset="readme/svgs/code_scala/white-0-24.svg" width="50px" height="50px"></source
+                            ><img src="readme/svgs/code_scala/black-0-24.svg"" width="50px" height="50px"
+                        ></picture
+                    ></a>
+                    &nbsp;
+                    <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/code_scala"
+                        ><picture
+                            ><source media="(prefers-color-scheme: light)" srcset="readme/svgs/code_scala/black-1-24.svg" width="50px" height="50px"></source
+                            ><source media="(prefers-color-scheme: dark)" srcset="readme/svgs/code_scala/white-1-24.svg" width="50px" height="50px"></source
+                            ><img src="readme/svgs/code_scala/black-1-24.svg" width="50px" height="50px"
+                        ></picture
+                    ></a>
+                    <br>
+                    <div><strong>_code_scala</strong></div>
+                    <div>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code
+                        >U+10FF7A</code
                     >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</div>
                 </td>
                 <td align="center">
@@ -2356,8 +2424,6 @@ Below are the icons which have been added so far (original Material Symbols are 
                         >U+10FFC1</code
                     >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</div>
                 </td>
-            </tr>
-            <tr>
                 <td align="center">
                     <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/size_data_byte"
                         ><picture
@@ -2380,6 +2446,8 @@ Below are the icons which have been added so far (original Material Symbols are 
                         >U+10FFCF</code
                     >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</div>
                 </td>
+            </tr>
+            <tr>
                 <td align="center">
                     <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/size_data_kilobyte"
                         ><picture
@@ -2446,8 +2514,6 @@ Below are the icons which have been added so far (original Material Symbols are 
                         >U+10FFCA</code
                     >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</div>
                 </td>
-            </tr>
-            <tr>
                 <td align="center">
                     <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/size_data_terabyte"
                         ><picture
@@ -2470,6 +2536,8 @@ Below are the icons which have been added so far (original Material Symbols are 
                         >U+10FFC2</code
                     >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</div>
                 </td>
+            </tr>
+            <tr>
                 <td align="center">
                     <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/size_data_petabyte"
                         ><picture
@@ -2536,8 +2604,6 @@ Below are the icons which have been added so far (original Material Symbols are 
                         >U+10FFCE</code
                     >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</div>
                 </td>
-            </tr>
-            <tr>
                 <td align="center">
                     <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/size_data_kibibyte"
                         ><picture
@@ -2560,6 +2626,8 @@ Below are the icons which have been added so far (original Material Symbols are 
                         >U+10FFC9</code
                     >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</div>
                 </td>
+            </tr>
+            <tr>
                 <td align="center">
                     <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/size_data_mebibyte"
                         ><picture
@@ -2626,8 +2694,6 @@ Below are the icons which have been added so far (original Material Symbols are 
                         >U+10FFC3</code
                     >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</div>
                 </td>
-            </tr>
-            <tr>
                 <td align="center">
                     <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/size_data_pebibyte"
                         ><picture
@@ -2650,6 +2716,8 @@ Below are the icons which have been added so far (original Material Symbols are 
                         >U+10FFC5</code
                     >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</div>
                 </td>
+            </tr>
+            <tr>
                 <td align="center">
                     <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/size_data_exbibyte"
                         ><picture
@@ -2716,8 +2784,6 @@ Below are the icons which have been added so far (original Material Symbols are 
                         >U+10FF9F</code
                     >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</div>
                 </td>
-            </tr>
-            <tr>
                 <td align="center">
                     <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/git_unstaged_copied"
                         ><picture
@@ -2740,6 +2806,8 @@ Below are the icons which have been added so far (original Material Symbols are 
                         >U+10FF9E</code
                     >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</div>
                 </td>
+            </tr>
+            <tr>
                 <td align="center">
                     <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/git_unstaged_deleted"
                         ><picture
@@ -2806,8 +2874,6 @@ Below are the icons which have been added so far (original Material Symbols are 
                         >U+10FF9B</code
                     >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</div>
                 </td>
-            </tr>
-            <tr>
                 <td align="center">
                     <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/git_unstaged_typechanged"
                         ><picture
@@ -2830,6 +2896,8 @@ Below are the icons which have been added so far (original Material Symbols are 
                         >U+10FF9A</code
                     >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</div>
                 </td>
+            </tr>
+            <tr>
                 <td align="center">
                     <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/git_staged_added"
                         ><picture
@@ -2896,8 +2964,6 @@ Below are the icons which have been added so far (original Material Symbols are 
                         >U+10FFA3</code
                     >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</div>
                 </td>
-            </tr>
-            <tr>
                 <td align="center">
                     <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/git_staged_modified"
                         ><picture
@@ -2920,6 +2986,8 @@ Below are the icons which have been added so far (original Material Symbols are 
                         >U+10FFA2</code
                     >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</div>
                 </td>
+            </tr>
+            <tr>
                 <td align="center">
                     <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/git_staged_renamed"
                         ><picture
@@ -2962,28 +3030,6 @@ Below are the icons which have been added so far (original Material Symbols are 
                     <div><strong><sub>_git_staged_typechanged</sub></strong></div>
                     <div>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code
                         >U+10FFA0</code
-                    >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</div>
-                </td>
-                <td align="center">
-                    <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/code_scala"
-                        ><picture
-                            ><source media="(prefers-color-scheme: light)" srcset="readme/svgs/code_scala/black-0-24.svg" width="50px" height="50px"></source
-                            ><source media="(prefers-color-scheme: dark)" srcset="readme/svgs/code_scala/white-0-24.svg" width="50px" height="50px"></source
-                            ><img src="readme/svgs/code_scala/black-0-24.svg"" width="50px" height="50px"
-                        ></picture
-                    ></a>
-                    &nbsp;
-                    <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/code_scala"
-                        ><picture
-                            ><source media="(prefers-color-scheme: light)" srcset="readme/svgs/code_scala/black-1-24.svg" width="50px" height="50px"></source
-                            ><source media="(prefers-color-scheme: dark)" srcset="readme/svgs/code_scala/white-1-24.svg" width="50px" height="50px"></source
-                            ><img src="readme/svgs/code_scala/black-1-24.svg" width="50px" height="50px"
-                        ></picture
-                    ></a>
-                    <br>
-                    <div><strong>_code_scala</strong></div>
-                    <div>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code
-                        >U+10FF7A</code
                     >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</div>
                 </td>
             </tr>
@@ -3334,6 +3380,52 @@ Below are the icons which have been added so far (original Material Symbols are 
                     >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</div>
                 </td>
                 <td align="center">
+                    <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/sibling_folder_next_alt"
+                        ><picture
+                            ><source media="(prefers-color-scheme: light)" srcset="readme/svgs/sibling_folder_next_alt/black-0-48.svg" width="70px" height="70px"></source
+                            ><source media="(prefers-color-scheme: dark)" srcset="readme/svgs/sibling_folder_next_alt/white-0-48.svg" width="70px" height="70px"></source
+                            ><img src="readme/svgs/sibling_folder_next_alt/black-0-48.svg"" width="70px" height="70px"
+                        ></picture
+                    ></a>
+                    &nbsp;
+                    <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/sibling_folder_next_alt"
+                        ><picture
+                            ><source media="(prefers-color-scheme: light)" srcset="readme/svgs/sibling_folder_next_alt/black-1-48.svg" width="70px" height="70px"></source
+                            ><source media="(prefers-color-scheme: dark)" srcset="readme/svgs/sibling_folder_next_alt/white-1-48.svg" width="70px" height="70px"></source
+                            ><img src="readme/svgs/sibling_folder_next_alt/black-1-48.svg" width="70px" height="70px"
+                        ></picture
+                    ></a>
+                    <br>
+                    <div><strong><sub>_sibling_folder_next_alt</sub></strong></div>
+                    <div>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code
+                        >U+10FF79</code
+                    >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</div>
+                </td>
+            </tr>
+            <tr>
+                <td align="center">
+                    <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/sibling_folder_previous_alt"
+                        ><picture
+                            ><source media="(prefers-color-scheme: light)" srcset="readme/svgs/sibling_folder_previous_alt/black-0-48.svg" width="70px" height="70px"></source
+                            ><source media="(prefers-color-scheme: dark)" srcset="readme/svgs/sibling_folder_previous_alt/white-0-48.svg" width="70px" height="70px"></source
+                            ><img src="readme/svgs/sibling_folder_previous_alt/black-0-48.svg"" width="70px" height="70px"
+                        ></picture
+                    ></a>
+                    &nbsp;
+                    <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/sibling_folder_previous_alt"
+                        ><picture
+                            ><source media="(prefers-color-scheme: light)" srcset="readme/svgs/sibling_folder_previous_alt/black-1-48.svg" width="70px" height="70px"></source
+                            ><source media="(prefers-color-scheme: dark)" srcset="readme/svgs/sibling_folder_previous_alt/white-1-48.svg" width="70px" height="70px"></source
+                            ><img src="readme/svgs/sibling_folder_previous_alt/black-1-48.svg" width="70px" height="70px"
+                        ></picture
+                    ></a>
+                    <br>
+                    <div><strong><sub>_sibling_folder_previous_alt</sub></strong></div>
+                    <div>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code
+                        >U+10FF78</code
+                    >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</div>
+                </td>
+                <td align="center">
                     <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/open_in_terminal"
                         ><picture
                             ><source media="(prefers-color-scheme: light)" srcset="readme/svgs/open_in_terminal/black-0-48.svg" width="70px" height="70px"></source
@@ -3355,8 +3447,6 @@ Below are the icons which have been added so far (original Material Symbols are 
                         >U+10FFE5</code
                     >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</div>
                 </td>
-            </tr>
-            <tr>
                 <td align="center">
                     <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/terminal_search"
                         ><picture
@@ -3401,6 +3491,8 @@ Below are the icons which have been added so far (original Material Symbols are 
                         >U+10FFE2</code
                     >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</div>
                 </td>
+            </tr>
+            <tr>
                 <td align="center">
                     <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/terminal_lock"
                         ><picture
@@ -3445,8 +3537,6 @@ Below are the icons which have been added so far (original Material Symbols are 
                         >U+10FFF6</code
                     >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</div>
                 </td>
-            </tr>
-            <tr>
                 <td align="center">
                     <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/git_branch"
                         ><picture
@@ -3491,6 +3581,8 @@ Below are the icons which have been added so far (original Material Symbols are 
                         >U+10FFD2</code
                     >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</div>
                 </td>
+            </tr>
+            <tr>
                 <td align="center">
                     <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/git_branch_changes"
                         ><picture
@@ -3535,8 +3627,6 @@ Below are the icons which have been added so far (original Material Symbols are 
                         >U+10FFD7</code
                     >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</div>
                 </td>
-            </tr>
-            <tr>
                 <td align="center">
                     <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/git_branch_staged"
                         ><picture
@@ -3581,6 +3671,8 @@ Below are the icons which have been added so far (original Material Symbols are 
                         >U+10FFB6</code
                     >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</div>
                 </td>
+            </tr>
+            <tr>
                 <td align="center">
                     <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/frame_git_off"
                         ><picture
@@ -3625,8 +3717,6 @@ Below are the icons which have been added so far (original Material Symbols are 
                         >U+10FF8C</code
                     >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</div>
                 </td>
-            </tr>
-            <tr>
                 <td align="center">
                     <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/language_history"
                         ><picture
@@ -3671,6 +3761,8 @@ Below are the icons which have been added so far (original Material Symbols are 
                         >U+10FFE6</code
                     >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</div>
                 </td>
+            </tr>
+            <tr>
                 <td align="center">
                     <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/move_file"
                         ><picture
@@ -3715,8 +3807,6 @@ Below are the icons which have been added so far (original Material Symbols are 
                         >U+10FFB7</code
                     >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</div>
                 </td>
-            </tr>
-            <tr>
                 <td align="center">
                     <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/file_dashed"
                         ><picture
@@ -3761,6 +3851,8 @@ Below are the icons which have been added so far (original Material Symbols are 
                         >U+10FFF5</code
                     >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</div>
                 </td>
+            </tr>
+            <tr>
                 <td align="center">
                     <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/file_diff"
                         ><picture
@@ -3805,8 +3897,6 @@ Below are the icons which have been added so far (original Material Symbols are 
                         >U+10FFBF</code
                     >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</div>
                 </td>
-            </tr>
-            <tr>
                 <td align="center">
                     <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/fuzzy_search"
                         ><picture
@@ -3851,6 +3941,8 @@ Below are the icons which have been added so far (original Material Symbols are 
                         >U+10FFBE</code
                     >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</div>
                 </td>
+            </tr>
+            <tr>
                 <td align="center">
                     <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/vector_box"
                         ><picture
@@ -3895,8 +3987,6 @@ Below are the icons which have been added so far (original Material Symbols are 
                         >U+10FF89</code
                     >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</div>
                 </td>
-            </tr>
-            <tr>
                 <td align="center">
                     <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/json"
                         ><picture
@@ -3941,6 +4031,8 @@ Below are the icons which have been added so far (original Material Symbols are 
                         >U+10FF83</code
                     >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</div>
                 </td>
+            </tr>
+            <tr>
                 <td align="center">
                     <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/file_3d"
                         ><picture
@@ -3985,8 +4077,6 @@ Below are the icons which have been added so far (original Material Symbols are 
                         >U+10FFFB</code
                     >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</div>
                 </td>
-            </tr>
-            <tr>
                 <td align="center">
                     <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/file_cursor"
                         ><picture
@@ -4031,6 +4121,8 @@ Below are the icons which have been added so far (original Material Symbols are 
                         >U+10FFF8</code
                     >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</div>
                 </td>
+            </tr>
+            <tr>
                 <td align="center">
                     <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/file_settings"
                         ><picture
@@ -4075,8 +4167,6 @@ Below are the icons which have been added so far (original Material Symbols are 
                         >U+10FFA9</code
                     >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</div>
                 </td>
-            </tr>
-            <tr>
                 <td align="center">
                     <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/yaml"
                         ><picture
@@ -4121,6 +4211,8 @@ Below are the icons which have been added so far (original Material Symbols are 
                         >U+10FFBA</code
                     >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</div>
                 </td>
+            </tr>
+            <tr>
                 <td align="center">
                     <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/js_box"
                         ><picture
@@ -4165,8 +4257,6 @@ Below are the icons which have been added so far (original Material Symbols are 
                         >U+10FFEA</code
                     >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</div>
                 </td>
-            </tr>
-            <tr>
                 <td align="center">
                     <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/toml"
                         ><picture
@@ -4211,6 +4301,8 @@ Below are the icons which have been added so far (original Material Symbols are 
                         >U+10FFD5</code
                     >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</div>
                 </td>
+            </tr>
+            <tr>
                 <td align="center">
                     <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/symlink_file"
                         ><picture
@@ -4255,8 +4347,6 @@ Below are the icons which have been added so far (original Material Symbols are 
                         >U+10FFD3</code
                     >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</div>
                 </td>
-            </tr>
-            <tr>
                 <td align="center">
                     <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/hard_link_file"
                         ><picture
@@ -4301,6 +4391,8 @@ Below are the icons which have been added so far (original Material Symbols are 
                         >U+10FFF4</code
                     >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</div>
                 </td>
+            </tr>
+            <tr>
                 <td align="center">
                     <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/folder_documents"
                         ><picture
@@ -4345,8 +4437,6 @@ Below are the icons which have been added so far (original Material Symbols are 
                         >U+10FFF2</code
                     >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</div>
                 </td>
-            </tr>
-            <tr>
                 <td align="center">
                     <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/folder_git"
                         ><picture
@@ -4391,6 +4481,8 @@ Below are the icons which have been added so far (original Material Symbols are 
                         >U+10FFF0</code
                     >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</div>
                 </td>
+            </tr>
+            <tr>
                 <td align="center">
                     <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/folder_lock"
                         ><picture
@@ -4435,8 +4527,6 @@ Below are the icons which have been added so far (original Material Symbols are 
                         >U+10FFEE</code
                     >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</div>
                 </td>
-            </tr>
-            <tr>
                 <td align="center">
                     <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/folder_pictures"
                         ><picture
@@ -4481,6 +4571,8 @@ Below are the icons which have been added so far (original Material Symbols are 
                         >U+10FFEC</code
                     >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</div>
                 </td>
+            </tr>
+            <tr>
                 <td align="center">
                     <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/folder_movies"
                         ><picture
@@ -4525,8 +4617,6 @@ Below are the icons which have been added so far (original Material Symbols are 
                         >U+10FFDF</code
                     >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</div>
                 </td>
-            </tr>
-            <tr>
                 <td align="center">
                     <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/path_posix_rel_copy"
                         ><picture
@@ -4571,6 +4661,8 @@ Below are the icons which have been added so far (original Material Symbols are 
                         >U+10FFB3</code
                     >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</div>
                 </td>
+            </tr>
+            <tr>
                 <td align="center">
                     <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/path_win_abs_copy"
                         ><picture
@@ -4615,8 +4707,6 @@ Below are the icons which have been added so far (original Material Symbols are 
                         >U+10FFDC</code
                     >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</div>
                 </td>
-            </tr>
-            <tr>
                 <td align="center">
                     <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/tex"
                         ><picture
@@ -4661,6 +4751,8 @@ Below are the icons which have been added so far (original Material Symbols are 
                         >U+10FF86</code
                     >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</div>
                 </td>
+            </tr>
+            <tr>
                 <td align="center">
                     <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/code_js"
                         ><picture
@@ -4705,8 +4797,6 @@ Below are the icons which have been added so far (original Material Symbols are 
                         >U+10FF8D</code
                     >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</div>
                 </td>
-            </tr>
-            <tr>
                 <td align="center">
                     <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/code_ts"
                         ><picture
@@ -4751,6 +4841,8 @@ Below are the icons which have been added so far (original Material Symbols are 
                         >U+10FF7E</code
                     >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</div>
                 </td>
+            </tr>
+            <tr>
                 <td align="center">
                     <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/code_css"
                         ><picture
@@ -4795,8 +4887,6 @@ Below are the icons which have been added so far (original Material Symbols are 
                         >U+10FF8E</code
                     >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</div>
                 </td>
-            </tr>
-            <tr>
                 <td align="center">
                     <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/code_c"
                         ><picture
@@ -4841,6 +4931,8 @@ Below are the icons which have been added so far (original Material Symbols are 
                         >U+10FFAA</code
                     >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</div>
                 </td>
+            </tr>
+            <tr>
                 <td align="center">
                     <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/code_csharp"
                         ><picture
@@ -4885,8 +4977,6 @@ Below are the icons which have been added so far (original Material Symbols are 
                         >U+10FFA7</code
                     >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</div>
                 </td>
-            </tr>
-            <tr>
                 <td align="center">
                     <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/code_lua"
                         ><picture
@@ -4931,6 +5021,8 @@ Below are the icons which have been added so far (original Material Symbols are 
                         >U+10FF98</code
                     >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</div>
                 </td>
+            </tr>
+            <tr>
                 <td align="center">
                     <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/code_qml"
                         ><picture
@@ -4975,8 +5067,6 @@ Below are the icons which have been added so far (original Material Symbols are 
                         >U+10FF95</code
                     >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</div>
                 </td>
-            </tr>
-            <tr>
                 <td align="center">
                     <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/code_go"
                         ><picture
@@ -5021,6 +5111,8 @@ Below are the icons which have been added so far (original Material Symbols are 
                         >U+10FF93</code
                     >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</div>
                 </td>
+            </tr>
+            <tr>
                 <td align="center">
                     <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/code_xaml"
                         ><picture
@@ -5065,8 +5157,6 @@ Below are the icons which have been added so far (original Material Symbols are 
                         >U+10FF90</code
                     >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</div>
                 </td>
-            </tr>
-            <tr>
                 <td align="center">
                     <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/code_java_box"
                         ><picture
@@ -5111,6 +5201,8 @@ Below are the icons which have been added so far (original Material Symbols are 
                         >U+10FF8B</code
                     >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</div>
                 </td>
+            </tr>
+            <tr>
                 <td align="center">
                     <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/code_python"
                         ><picture
@@ -5155,8 +5247,6 @@ Below are the icons which have been added so far (original Material Symbols are 
                         >U+10FF88</code
                     >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</div>
                 </td>
-            </tr>
-            <tr>
                 <td align="center">
                     <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/code_r"
                         ><picture
@@ -5201,6 +5291,8 @@ Below are the icons which have been added so far (original Material Symbols are 
                         >U+10FF85</code
                     >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</div>
                 </td>
+            </tr>
+            <tr>
                 <td align="center">
                     <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/code_npm_lock"
                         ><picture
@@ -5245,8 +5337,6 @@ Below are the icons which have been added so far (original Material Symbols are 
                         >U+10FF82</code
                     >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</div>
                 </td>
-            </tr>
-            <tr>
                 <td align="center">
                     <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/code_ahk"
                         ><picture
@@ -5291,6 +5381,8 @@ Below are the icons which have been added so far (original Material Symbols are 
                         >U+10FF7C</code
                     >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</div>
                 </td>
+            </tr>
+            <tr>
                 <td align="center">
                     <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/code_docker"
                         ><picture
@@ -5311,6 +5403,28 @@ Below are the icons which have been added so far (original Material Symbols are 
                     <div><strong>_code_docker</strong></div>
                     <div>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code
                         >U+10FF7B</code
+                    >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</div>
+                </td>
+                <td align="center">
+                    <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/code_scala"
+                        ><picture
+                            ><source media="(prefers-color-scheme: light)" srcset="readme/svgs/code_scala/black-0-48.svg" width="70px" height="70px"></source
+                            ><source media="(prefers-color-scheme: dark)" srcset="readme/svgs/code_scala/white-0-48.svg" width="70px" height="70px"></source
+                            ><img src="readme/svgs/code_scala/black-0-48.svg"" width="70px" height="70px"
+                        ></picture
+                    ></a>
+                    &nbsp;
+                    <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/code_scala"
+                        ><picture
+                            ><source media="(prefers-color-scheme: light)" srcset="readme/svgs/code_scala/black-1-48.svg" width="70px" height="70px"></source
+                            ><source media="(prefers-color-scheme: dark)" srcset="readme/svgs/code_scala/white-1-48.svg" width="70px" height="70px"></source
+                            ><img src="readme/svgs/code_scala/black-1-48.svg" width="70px" height="70px"
+                        ></picture
+                    ></a>
+                    <br>
+                    <div><strong>_code_scala</strong></div>
+                    <div>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code
+                        >U+10FF7A</code
                     >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</div>
                 </td>
                 <td align="center">
@@ -5335,8 +5449,6 @@ Below are the icons which have been added so far (original Material Symbols are 
                         >U+10FFC1</code
                     >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</div>
                 </td>
-            </tr>
-            <tr>
                 <td align="center">
                     <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/size_data_byte"
                         ><picture
@@ -5359,6 +5471,8 @@ Below are the icons which have been added so far (original Material Symbols are 
                         >U+10FFCF</code
                     >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</div>
                 </td>
+            </tr>
+            <tr>
                 <td align="center">
                     <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/size_data_kilobyte"
                         ><picture
@@ -5425,8 +5539,6 @@ Below are the icons which have been added so far (original Material Symbols are 
                         >U+10FFCA</code
                     >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</div>
                 </td>
-            </tr>
-            <tr>
                 <td align="center">
                     <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/size_data_terabyte"
                         ><picture
@@ -5449,6 +5561,8 @@ Below are the icons which have been added so far (original Material Symbols are 
                         >U+10FFC2</code
                     >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</div>
                 </td>
+            </tr>
+            <tr>
                 <td align="center">
                     <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/size_data_petabyte"
                         ><picture
@@ -5515,8 +5629,6 @@ Below are the icons which have been added so far (original Material Symbols are 
                         >U+10FFCE</code
                     >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</div>
                 </td>
-            </tr>
-            <tr>
                 <td align="center">
                     <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/size_data_kibibyte"
                         ><picture
@@ -5539,6 +5651,8 @@ Below are the icons which have been added so far (original Material Symbols are 
                         >U+10FFC9</code
                     >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</div>
                 </td>
+            </tr>
+            <tr>
                 <td align="center">
                     <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/size_data_mebibyte"
                         ><picture
@@ -5605,8 +5719,6 @@ Below are the icons which have been added so far (original Material Symbols are 
                         >U+10FFC3</code
                     >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</div>
                 </td>
-            </tr>
-            <tr>
                 <td align="center">
                     <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/size_data_pebibyte"
                         ><picture
@@ -5629,6 +5741,8 @@ Below are the icons which have been added so far (original Material Symbols are 
                         >U+10FFC5</code
                     >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</div>
                 </td>
+            </tr>
+            <tr>
                 <td align="center">
                     <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/size_data_exbibyte"
                         ><picture
@@ -5695,8 +5809,6 @@ Below are the icons which have been added so far (original Material Symbols are 
                         >U+10FF9F</code
                     >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</div>
                 </td>
-            </tr>
-            <tr>
                 <td align="center">
                     <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/git_unstaged_copied"
                         ><picture
@@ -5719,6 +5831,8 @@ Below are the icons which have been added so far (original Material Symbols are 
                         >U+10FF9E</code
                     >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</div>
                 </td>
+            </tr>
+            <tr>
                 <td align="center">
                     <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/git_unstaged_deleted"
                         ><picture
@@ -5785,8 +5899,6 @@ Below are the icons which have been added so far (original Material Symbols are 
                         >U+10FF9B</code
                     >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</div>
                 </td>
-            </tr>
-            <tr>
                 <td align="center">
                     <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/git_unstaged_typechanged"
                         ><picture
@@ -5809,6 +5921,8 @@ Below are the icons which have been added so far (original Material Symbols are 
                         >U+10FF9A</code
                     >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</div>
                 </td>
+            </tr>
+            <tr>
                 <td align="center">
                     <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/git_staged_added"
                         ><picture
@@ -5875,8 +5989,6 @@ Below are the icons which have been added so far (original Material Symbols are 
                         >U+10FFA3</code
                     >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</div>
                 </td>
-            </tr>
-            <tr>
                 <td align="center">
                     <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/git_staged_modified"
                         ><picture
@@ -5899,6 +6011,8 @@ Below are the icons which have been added so far (original Material Symbols are 
                         >U+10FFA2</code
                     >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</div>
                 </td>
+            </tr>
+            <tr>
                 <td align="center">
                     <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/git_staged_renamed"
                         ><picture
@@ -5941,28 +6055,6 @@ Below are the icons which have been added so far (original Material Symbols are 
                     <div><strong><sub>_git_staged_typechanged</sub></strong></div>
                     <div>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code
                         >U+10FFA0</code
-                    >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</div>
-                </td>
-                <td align="center">
-                    <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/code_scala"
-                        ><picture
-                            ><source media="(prefers-color-scheme: light)" srcset="readme/svgs/code_scala/black-0-48.svg" width="70px" height="70px"></source
-                            ><source media="(prefers-color-scheme: dark)" srcset="readme/svgs/code_scala/white-0-48.svg" width="70px" height="70px"></source
-                            ><img src="readme/svgs/code_scala/black-0-48.svg"" width="70px" height="70px"
-                        ></picture
-                    ></a>
-                    &nbsp;
-                    <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/code_scala"
-                        ><picture
-                            ><source media="(prefers-color-scheme: light)" srcset="readme/svgs/code_scala/black-1-48.svg" width="70px" height="70px"></source
-                            ><source media="(prefers-color-scheme: dark)" srcset="readme/svgs/code_scala/white-1-48.svg" width="70px" height="70px"></source
-                            ><img src="readme/svgs/code_scala/black-1-48.svg" width="70px" height="70px"
-                        ></picture
-                    ></a>
-                    <br>
-                    <div><strong>_code_scala</strong></div>
-                    <div>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code
-                        >U+10FF7A</code
                     >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</div>
                 </td>
             </tr>
