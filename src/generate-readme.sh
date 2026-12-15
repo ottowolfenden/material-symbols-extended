@@ -17,7 +17,7 @@ printf 'generating readme\n'
 $gensvgs && {
     rm -rf readme/svgs
     mkdir -p readme/svgs
-    cp -r svgs/* readme/svgs
+    cp -R svgs/* readme/svgs
 
     gencount=0
     totalcount="$((4 * $(ls svgs | wc -l)))"
