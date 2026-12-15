@@ -2964,6 +2964,28 @@ Below are the icons which have been added so far (original Material Symbols are 
                         >U+10FFA0</code
                     >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</div>
                 </td>
+                <td align="center">
+                    <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/code_scala"
+                        ><picture
+                            ><source media="(prefers-color-scheme: light)" srcset="readme/svgs/code_scala/black-0-24.svg" width="50px" height="50px"></source
+                            ><source media="(prefers-color-scheme: dark)" srcset="readme/svgs/code_scala/white-0-24.svg" width="50px" height="50px"></source
+                            ><img src="readme/svgs/code_scala/black-0-24.svg"" width="50px" height="50px"
+                        ></picture
+                    ></a>
+                    &nbsp;
+                    <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/code_scala"
+                        ><picture
+                            ><source media="(prefers-color-scheme: light)" srcset="readme/svgs/code_scala/black-1-24.svg" width="50px" height="50px"></source
+                            ><source media="(prefers-color-scheme: dark)" srcset="readme/svgs/code_scala/white-1-24.svg" width="50px" height="50px"></source
+                            ><img src="readme/svgs/code_scala/black-1-24.svg" width="50px" height="50px"
+                        ></picture
+                    ></a>
+                    <br>
+                    <div><strong>_code_scala</strong></div>
+                    <div>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code
+                        >U+10FF7A</code
+                    >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</div>
+                </td>
             </tr>
         </table>
     <table><tr><td>Browse the 2000+ original icons included in the fonts at <a href="https://fonts.google.com/icons">Google Fonts</a></td></tr></table>
@@ -5921,6 +5943,28 @@ Below are the icons which have been added so far (original Material Symbols are 
                         >U+10FFA0</code
                     >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</div>
                 </td>
+                <td align="center">
+                    <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/code_scala"
+                        ><picture
+                            ><source media="(prefers-color-scheme: light)" srcset="readme/svgs/code_scala/black-0-48.svg" width="70px" height="70px"></source
+                            ><source media="(prefers-color-scheme: dark)" srcset="readme/svgs/code_scala/white-0-48.svg" width="70px" height="70px"></source
+                            ><img src="readme/svgs/code_scala/black-0-48.svg"" width="70px" height="70px"
+                        ></picture
+                    ></a>
+                    &nbsp;
+                    <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/code_scala"
+                        ><picture
+                            ><source media="(prefers-color-scheme: light)" srcset="readme/svgs/code_scala/black-1-48.svg" width="70px" height="70px"></source
+                            ><source media="(prefers-color-scheme: dark)" srcset="readme/svgs/code_scala/white-1-48.svg" width="70px" height="70px"></source
+                            ><img src="readme/svgs/code_scala/black-1-48.svg" width="70px" height="70px"
+                        ></picture
+                    ></a>
+                    <br>
+                    <div><strong>_code_scala</strong></div>
+                    <div>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code
+                        >U+10FF7A</code
+                    >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</div>
+                </td>
             </tr>
         </table>
     <table><tr><td>Browse the 2000+ original icons included in the fonts at <a href="https://fonts.google.com/icons">Google Fonts</a></td></tr></table>
@@ -5935,7 +5979,6 @@ The following is a list of icons planned to be added, in a rough priority order.
 - programming related logos
     - **_code_graphql**
     - **_code_groovy**
-    - **_code_scala**
     - **_code_svelte**
     - **_code_angular**
     - **_code_eslint**
@@ -6105,7 +6148,7 @@ _code_qml, _code_kotlin, _code_go, _code_php, _code_xaml,
 _code_java, _code_java_box, _code_html, _code_rust, _tex,
 _code_python, _code_asm, _code_r, _protobuf, _code_npm,
 _code_npm_lock, _code_cmake, _code_ahk, _code_ts_config,
-_code_webpack, _code_docker
+_code_webpack, _code_docker, _code_scala
 
 These icons, as well as the rest of the icons in this project are
 not replicas, traced or copied versions; all are original,

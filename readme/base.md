@@ -39,7 +39,6 @@ The following is a list of icons planned to be added, in a rough priority order.
 - programming related logos
     - **_code_graphql**
     - **_code_groovy**
-    - **_code_scala**
     - **_code_svelte**
     - **_code_angular**
     - **_code_eslint**
