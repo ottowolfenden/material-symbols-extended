@@ -4325,6 +4325,7 @@
     "hourglass_check": "U+FFFED",
     "thermometer_alert": "U+FFFFB",
     "format_image_inline_right": "U+FFFFD",
+    "_code_rust_lock": "U+10FF74",
     "_code_angular": "U+10FF75",
     "_code_eslint": "U+10FF76",
     "_code_graphql": "U+10FF77",

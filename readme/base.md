@@ -36,12 +36,9 @@ Below are the icons which have been added so far (original Material Symbols are 
     <summary><h3>&nbsp;Planned Icons</h3>&nbsp;&nbsp;&nbsp;(click to expand/collapse)</summary>
 
 The following is a list of icons planned to be added, in a rough priority order.
-- **_folder_unread** (folder with dot like **notifications_unread**)
-- **_file_unread** (file with dot like **notifications_unread**)
 - programming related logos
     - **_code_groovy**
     - **_code_svelte**
-    - **_code_cargo_lock**
     - **_code_vite**
     - **_code_dart**
     - **_code_fsharp**
