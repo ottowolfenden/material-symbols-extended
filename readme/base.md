@@ -44,7 +44,6 @@ The following is a list of icons planned to be added, in a rough priority order.
     - **_code_fsharp**
     - **_code_zig**
     - **_code_terraform**
-    - **_code_nix**
     - **_code_ocaml**
     - **_code_perl**
 - **_yarn** (for a general yarn icon and to identify .yarnrc, yarn.config.js etc.)

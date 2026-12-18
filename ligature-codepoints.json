@@ -4325,6 +4325,8 @@
     "hourglass_check": "U+FFFED",
     "thermometer_alert": "U+FFFFB",
     "format_image_inline_right": "U+FFFFD",
+    "_code_nix_lock": "U+10FF6C",
+    "_code_nix": "U+10FF6D",
     "_git_box_off": "U+10FF6E",
     "_code_npm_off": "U+10FF6F",
     "_code_eslint_off": "U+10FF70",
