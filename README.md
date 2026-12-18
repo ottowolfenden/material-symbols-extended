@@ -6621,13 +6621,17 @@ The following is a list of icons planned to be added, in a rough priority order.
 - **_yarn** (for a general yarn icon and to identify .yarnrc, yarn.config.js etc.)
 - **_yarn_lock** (to identify yarn.lock)
 - **_vs_code**
-- **_vs_code_ignore**  (**_vs_code** with small eye in bottom right)
+- **_vs_code_off**
 - **_magnet** (U-shaped magnet)
 - **_ethernet** (cross-section of ethernet connector)
-- **_file_location** (draft with location pin)
-- **_folder_location** (folder with location pin)
 - **_command_palette** (magnifying glass with small bolt symbol or bolt with small magnifying glass?)
-- **_folder_unzip**
+- **_folder_unzip** (folder_zip with arrow up)
+- path icons without copy lines
+    - **_path_posix_abs**
+    - **_path_posix_rel**
+    - **_path_posix_home**
+    - **_path_win_abs**
+    - **_path_win_rel**
 
 </details>
 
@@ -6782,14 +6786,14 @@ _code_eslint, _code_angular, _code_rust_lock, _code_bun,
 _code_bun_lock, _code_eslint_off, _code_npm_off,
 _code_docker_off, _git_branch, _git_branch_off,
 _git_branch_changes, _git_branch_conflicts, _folder_git
-_git_branch_staged, _frame_git, _frame__git_off, _git_box,
+_git_branch_staged, _frame_git, _frame_git_off, _git_box,
 _git_unstaged_untracked, _git_unstaged_added,
 _git_unstaged_copied, _git_unstaged_deleted,
 _git_unstaged_modified, _git_unstaged_renamed,
 _git_unstaged_typechanged, _git_staged_added,
 _git_staged_copied, _git_staged_deleted,
 _git_staged_modified, _git_staged_renamed,
-_git_staged_typechanged
+_git_staged_typechanged, _code_nix, _code_nix_lock
 
 These icons, as well as the rest of the icons in this project are
 not replicas, traced or copied versions; all are custom,

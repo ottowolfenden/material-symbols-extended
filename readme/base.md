@@ -49,13 +49,17 @@ The following is a list of icons planned to be added, in a rough priority order.
 - **_yarn** (for a general yarn icon and to identify .yarnrc, yarn.config.js etc.)
 - **_yarn_lock** (to identify yarn.lock)
 - **_vs_code**
-- **_vs_code_ignore**  (**_vs_code** with small eye in bottom right)
+- **_vs_code_off**
 - **_magnet** (U-shaped magnet)
 - **_ethernet** (cross-section of ethernet connector)
-- **_file_location** (draft with location pin)
-- **_folder_location** (folder with location pin)
 - **_command_palette** (magnifying glass with small bolt symbol or bolt with small magnifying glass?)
-- **_folder_unzip**
+- **_folder_unzip** (folder_zip with arrow up)
+- path icons without copy lines
+    - **_path_posix_abs**
+    - **_path_posix_rel**
+    - **_path_posix_home**
+    - **_path_win_abs**
+    - **_path_win_rel**
 
 </details>
 
