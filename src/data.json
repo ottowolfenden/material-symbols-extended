@@ -20,6 +20,7 @@
         "code_eslint_off": "0x10FF70",
         "code_go": "0x10FF94",
         "code_graphql": "0x10FF77",
+        "code_groovy": "0x10FF6B",
         "code_hs": "0x10FF98",
         "code_html": "0x10FF8E",
         "code_java": "0x10FF90",
@@ -293,7 +294,8 @@
         "git_staged_deleted",
         "git_staged_modified",
         "git_staged_renamed",
-        "git_staged_typechanged"
+        "git_staged_typechanged",
+        "code_groovy"
     ],
     "glyphNames": {
         ".": "period",

@@ -37,7 +37,6 @@ Below are the icons which have been added so far (original Material Symbols are 
 
 The following is a list of icons planned to be added, in a rough priority order.
 - programming related logos
-    - **_code_groovy**
     - **_code_svelte**
     - **_code_vite**
     - **_code_dart**
