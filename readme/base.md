@@ -36,6 +36,12 @@ Below are the icons which have been added so far (original Material Symbols are 
     <summary><h3>&nbsp;Planned Icons</h3>&nbsp;&nbsp;&nbsp;(click to expand/collapse)</summary>
 
 The following is a list of icons planned to be added, in a rough priority order.
+- path icons without copy lines
+    - **_path_posix_abs**
+    - **_path_posix_rel**
+    - **_path_posix_home**
+    - **_path_win_abs**
+    - **_path_win_rel**
 - programming related logos
     - **_code_svelte**
     - **_code_vite**
@@ -49,14 +55,7 @@ The following is a list of icons planned to be added, in a rough priority order.
 - **_yarn_lock** (to identify yarn.lock)
 - **_magnet** (U-shaped magnet)
 - **_ethernet** (cross-section of ethernet connector)
-- **_command_palette** (magnifying glass with small bolt symbol or bolt with small magnifying glass?)
 - **_folder_unzip** (folder_zip with arrow up)
-- path icons without copy lines
-    - **_path_posix_abs**
-    - **_path_posix_rel**
-    - **_path_posix_home**
-    - **_path_win_abs**
-    - **_path_win_rel**
 
 </details>
 
