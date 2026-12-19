@@ -47,8 +47,6 @@ The following is a list of icons planned to be added, in a rough priority order.
     - **_code_perl**
 - **_yarn** (for a general yarn icon and to identify .yarnrc, yarn.config.js etc.)
 - **_yarn_lock** (to identify yarn.lock)
-- **_vs_code**
-- **_vs_code_off**
 - **_magnet** (U-shaped magnet)
 - **_ethernet** (cross-section of ethernet connector)
 - **_command_palette** (magnifying glass with small bolt symbol or bolt with small magnifying glass?)
