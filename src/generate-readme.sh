@@ -98,3 +98,7 @@ while IFS= read -r line; do
 
     ! $inside && echo "$line"
 done < readme/base.md > README.md
+
+readmesize="$(($(wc -c < README.md) / 1024))"
+[[ "$readmesize" -lt 450 ]] ||
+    printf1 '\033[33mwarning - README.md size is %d KiB (limit is about 500 KiB)\n' "$readmesize"
