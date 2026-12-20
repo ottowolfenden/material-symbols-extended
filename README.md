@@ -3370,6 +3370,28 @@ Below are the icons which have been added so far (original Material Symbols are 
                         >U+10FFA0</code
                     >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</div>
                 </td>
+                <td align="center">
+                    <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/zip"
+                        ><picture
+                            ><source media="(prefers-color-scheme: light)" srcset="readme/svgs/zip/black-0-24.svg" width="50px" height="50px"></source
+                            ><source media="(prefers-color-scheme: dark)" srcset="readme/svgs/zip/white-0-24.svg" width="50px" height="50px"></source
+                            ><img src="readme/svgs/zip/black-0-24.svg"" width="50px" height="50px"
+                        ></picture
+                    ></a>
+                    &nbsp;
+                    <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/zip"
+                        ><picture
+                            ><source media="(prefers-color-scheme: light)" srcset="readme/svgs/zip/black-1-24.svg" width="50px" height="50px"></source
+                            ><source media="(prefers-color-scheme: dark)" srcset="readme/svgs/zip/white-1-24.svg" width="50px" height="50px"></source
+                            ><img src="readme/svgs/zip/black-1-24.svg" width="50px" height="50px"
+                        ></picture
+                    ></a>
+                    <br>
+                    <div><strong>_zip</strong></div>
+                    <div>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code
+                        >U+10FF68</code
+                    >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</div>
+                </td>
             </tr>
         </table>
     <table><tr><td>Browse the 2000+ original icons included in the fonts at <a href="https://fonts.google.com/icons">Google Fonts</a></td></tr></table>
@@ -6733,6 +6755,28 @@ Below are the icons which have been added so far (original Material Symbols are 
                         >U+10FFA0</code
                     >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</div>
                 </td>
+                <td align="center">
+                    <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/zip"
+                        ><picture
+                            ><source media="(prefers-color-scheme: light)" srcset="readme/svgs/zip/black-0-48.svg" width="70px" height="70px"></source
+                            ><source media="(prefers-color-scheme: dark)" srcset="readme/svgs/zip/white-0-48.svg" width="70px" height="70px"></source
+                            ><img src="readme/svgs/zip/black-0-48.svg"" width="70px" height="70px"
+                        ></picture
+                    ></a>
+                    &nbsp;
+                    <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/zip"
+                        ><picture
+                            ><source media="(prefers-color-scheme: light)" srcset="readme/svgs/zip/black-1-48.svg" width="70px" height="70px"></source
+                            ><source media="(prefers-color-scheme: dark)" srcset="readme/svgs/zip/white-1-48.svg" width="70px" height="70px"></source
+                            ><img src="readme/svgs/zip/black-1-48.svg" width="70px" height="70px"
+                        ></picture
+                    ></a>
+                    <br>
+                    <div><strong>_zip</strong></div>
+                    <div>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code
+                        >U+10FF68</code
+                    >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</div>
+                </td>
             </tr>
         </table>
     <table><tr><td>Browse the 2000+ original icons included in the fonts at <a href="https://fonts.google.com/icons">Google Fonts</a></td></tr></table>
@@ -6744,6 +6788,12 @@ Below are the icons which have been added so far (original Material Symbols are 
     <summary><h3>&nbsp;Planned Icons</h3>&nbsp;&nbsp;&nbsp;(click to expand/collapse)</summary>
 
 The following is a list of icons planned to be added, in a rough priority order.
+- path icons without copy lines
+    - **_path_posix_abs**
+    - **_path_posix_rel**
+    - **_path_posix_home**
+    - **_path_win_abs**
+    - **_path_win_rel**
 - programming related logos
     - **_code_svelte**
     - **_code_vite**
@@ -6757,14 +6807,7 @@ The following is a list of icons planned to be added, in a rough priority order.
 - **_yarn_lock** (to identify yarn.lock)
 - **_magnet** (U-shaped magnet)
 - **_ethernet** (cross-section of ethernet connector)
-- **_command_palette** (magnifying glass with small bolt symbol or bolt with small magnifying glass?)
 - **_folder_unzip** (folder_zip with arrow up)
-- path icons without copy lines
-    - **_path_posix_abs**
-    - **_path_posix_rel**
-    - **_path_posix_home**
-    - **_path_win_abs**
-    - **_path_win_rel**
 
 </details>
 
