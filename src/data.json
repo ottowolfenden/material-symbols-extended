@@ -92,6 +92,8 @@
         "hard_disk_full": "0x10FFEB",
         "hard_link_file": "0x10FFB4",
         "hexadecimal": "0x10FFEA",
+        "incognito": "0x10FF66",
+        "incognito_off": "0x10FF65",
         "js_box": "0x10FFE9",
         "json": "0x10FFE8",
         "keyboard_record": "0x10FFBC",
@@ -157,6 +159,8 @@
         "book_code",
         "spreadsheet",
         "view_tree",
+        "incognito",
+        "incognito_off",
         "rename",
         "keyboard_record",
         "window_code",
@@ -229,6 +233,8 @@
         "path_win_abs_copy",
         "path_win_rel_copy",
         "tex",
+        "zip",
+        "pdf_box",
         "protobuf",
         "code_js",
         "code_js_map",
@@ -301,9 +307,7 @@
         "git_staged_deleted",
         "git_staged_modified",
         "git_staged_renamed",
-        "git_staged_typechanged",
-        "zip",
-        "pdf_box"
+        "git_staged_typechanged"
     ],
     "glyphNames": {
         ".": "period",
