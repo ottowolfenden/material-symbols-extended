@@ -3392,6 +3392,28 @@ Below are the icons which have been added so far (original Material Symbols are 
                         >U+10FF68</code
                     >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</div>
                 </td>
+                <td align="center">
+                    <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/pdf_box"
+                        ><picture
+                            ><source media="(prefers-color-scheme: light)" srcset="readme/svgs/pdf_box/black-0-24.svg" width="50px" height="50px"></source
+                            ><source media="(prefers-color-scheme: dark)" srcset="readme/svgs/pdf_box/white-0-24.svg" width="50px" height="50px"></source
+                            ><img src="readme/svgs/pdf_box/black-0-24.svg"" width="50px" height="50px"
+                        ></picture
+                    ></a>
+                    &nbsp;
+                    <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/pdf_box"
+                        ><picture
+                            ><source media="(prefers-color-scheme: light)" srcset="readme/svgs/pdf_box/black-1-24.svg" width="50px" height="50px"></source
+                            ><source media="(prefers-color-scheme: dark)" srcset="readme/svgs/pdf_box/white-1-24.svg" width="50px" height="50px"></source
+                            ><img src="readme/svgs/pdf_box/black-1-24.svg" width="50px" height="50px"
+                        ></picture
+                    ></a>
+                    <br>
+                    <div><strong>_pdf_box</strong></div>
+                    <div>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code
+                        >U+10FF67</code
+                    >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</div>
+                </td>
             </tr>
         </table>
     <table><tr><td>Browse the 2000+ original icons included in the fonts at <a href="https://fonts.google.com/icons">Google Fonts</a></td></tr></table>
@@ -6777,6 +6799,28 @@ Below are the icons which have been added so far (original Material Symbols are 
                         >U+10FF68</code
                     >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</div>
                 </td>
+                <td align="center">
+                    <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/pdf_box"
+                        ><picture
+                            ><source media="(prefers-color-scheme: light)" srcset="readme/svgs/pdf_box/black-0-48.svg" width="70px" height="70px"></source
+                            ><source media="(prefers-color-scheme: dark)" srcset="readme/svgs/pdf_box/white-0-48.svg" width="70px" height="70px"></source
+                            ><img src="readme/svgs/pdf_box/black-0-48.svg"" width="70px" height="70px"
+                        ></picture
+                    ></a>
+                    &nbsp;
+                    <a href="https://github.com/ottowolfenden/material-symbols-extended/tree/main/svgs/pdf_box"
+                        ><picture
+                            ><source media="(prefers-color-scheme: light)" srcset="readme/svgs/pdf_box/black-1-48.svg" width="70px" height="70px"></source
+                            ><source media="(prefers-color-scheme: dark)" srcset="readme/svgs/pdf_box/white-1-48.svg" width="70px" height="70px"></source
+                            ><img src="readme/svgs/pdf_box/black-1-48.svg" width="70px" height="70px"
+                        ></picture
+                    ></a>
+                    <br>
+                    <div><strong>_pdf_box</strong></div>
+                    <div>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code
+                        >U+10FF67</code
+                    >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</div>
+                </td>
             </tr>
         </table>
     <table><tr><td>Browse the 2000+ original icons included in the fonts at <a href="https://fonts.google.com/icons">Google Fonts</a></td></tr></table>
@@ -6788,6 +6832,7 @@ Below are the icons which have been added so far (original Material Symbols are 
     <summary><h3>&nbsp;Planned Icons</h3>&nbsp;&nbsp;&nbsp;(click to expand/collapse)</summary>
 
 The following is a list of icons planned to be added, in a rough priority order.
+- icons from [Material Design Symbols Extended (Community)](https://www.figma.com/design/arVWIcdlNNZDKlyfg2AT9O/Material-Design-Symbols-Extended--Community-?node-id=2838-310) (redrawn and adding a 48px variant)
 - path icons without copy lines
     - **_path_posix_abs**
     - **_path_posix_rel**

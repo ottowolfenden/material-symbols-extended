@@ -106,6 +106,7 @@
         "path_posix_rel_copy": "0x10FFDE",
         "path_win_abs_copy": "0x10FFDD",
         "path_win_rel_copy": "0x10FFDC",
+        "pdf_box": "0x10FF67",
         "presentation": "0x10FFE4",
         "protobuf": "0x10FF86",
         "rename": "0x10FFBD",
@@ -301,7 +302,8 @@
         "git_staged_modified",
         "git_staged_renamed",
         "git_staged_typechanged",
-        "zip"
+        "zip",
+        "pdf_box"
     ],
     "glyphNames": {
         ".": "period",
