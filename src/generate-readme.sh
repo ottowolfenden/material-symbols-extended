@@ -43,7 +43,7 @@ template=$(<"readme/icon-td.html")
 icons=()
 cols=4
 inside=false
-trindent='            '
+# trindent='            '
 
 mapfile -t icons < <(jq -r '.displayOrder[]' src/data.json)
 eval "$(
@@ -61,7 +61,7 @@ while IFS= read -r line; do
         inside=true
         echo "$line"
         for ((i=0; i<${#icons[@]}; i+=cols)); do
-            printf '%s<tr>\n' "$trindent"
+            printf '<tr>'  # changed from 'printf '%s<tr>\n' "$trindent"' b/c of github readme limit
             for ((j=0; j<cols; j++)); do
                 icon=${icons[i+j]:-}
                  [[ -n "$icon" ]] && {
@@ -78,7 +78,7 @@ while IFS= read -r line; do
                     newtemplate="$template"
                 }
             done
-            printf '%s</tr>\n' "$trindent"
+            printf '</tr>' # changed from 'printf '%s</tr>\n' "$trindent"' b/c of github readme limit
         done
         continue
     }
