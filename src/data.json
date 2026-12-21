@@ -160,6 +160,8 @@
         "vs_code_off": "0x10FF69",
         "window_code": "0x10FFE0",
         "yaml": "0x10FF92",
+        "yarn_ball": "0x10FF5C",
+        "yarn_ball_lock": "0x10FF5B",
         "zip": "0x10FF68"
     },
     "displayOrder": [
@@ -198,6 +200,8 @@
         "git_box_off",
         "language_history",
         "language_search",
+        "yarn_ball",
+        "yarn_ball_lock",
         "move_file",
         "move_folder",
         "file_dashed",

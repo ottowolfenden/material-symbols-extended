@@ -4325,6 +4325,8 @@
     "hourglass_check": "U+FFFED",
     "thermometer_alert": "U+FFFFB",
     "format_image_inline_right": "U+FFFFD",
+    "_yarn_ball_lock": "U+10FF5B",
+    "_yarn_ball": "U+10FF5C",
     "_code_csharp_blazor": "U+10FF5D",
     "_slides_box": "U+10FF5E",
     "_slides": "U+10FF5F",
