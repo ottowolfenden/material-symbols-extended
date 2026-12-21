@@ -52,6 +52,7 @@ The following is a list of icons planned to be added, in a rough priority order.
     - **_code_terraform**
     - **_code_ocaml**
     - **_code_perl**
+- **_linux** (penguin)
 - **_magnet** (U-shaped magnet)
 - **_ethernet** (cross-section of ethernet connector)
 - **_folder_unzip** (folder_zip with arrow up)
