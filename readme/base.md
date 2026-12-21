@@ -37,12 +37,6 @@ Below are the icons which have been added so far (original Material Symbols are 
 
 The following is a list of icons planned to be added, in a rough priority order.
 - icons from [Material Design Symbols Extended (Community)](https://www.figma.com/design/arVWIcdlNNZDKlyfg2AT9O/Material-Design-Symbols-Extended--Community-?node-id=2838-310) (redrawn and adding a 48px variant)
-- path icons without copy lines
-    - **_path_posix_abs**
-    - **_path_posix_rel**
-    - **_path_posix_home**
-    - **_path_win_abs**
-    - **_path_win_rel**
 - programming related logos
     - **_code_svelte**
     - **_code_vite**
