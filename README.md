@@ -426,6 +426,9 @@ The following is a list of icons planned to be added, in a rough priority order.
     - **_sort_by_time_desc** (called **sort_clock_descending** in pictogrammers mdi)
     - **_sort_by_num_asc** (called **sort_numeric_ascending** in pictogrammers mdi)
     - **_sort_by_num_desc** (called **sort_numeric_descending** in pictogrammers mdi)
+    - **_mouse_left_click** (from pictogrammers mdi)
+    - **_mouse_right_click** (from pictogrammers mdi)
+    - **_usb_drive** (from pictogrammers mdi)
 - programming related logos
     - **_code_svelte**
     - **_code_vite**
@@ -436,7 +439,6 @@ The following is a list of icons planned to be added, in a rough priority order.
     - **_code_ocaml**
     - **_code_perl**
     - **_code_kubernetes**
-- **_usb_drive**
 - **_parentheses** (to go with **data_object** (braces) and **data_array** (square brackets))
 - **_parentheses_box** (to go with **_json**)
 - **_array_box** (to go with **_json** and **_parentheses_box**)
