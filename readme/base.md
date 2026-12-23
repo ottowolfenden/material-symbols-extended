@@ -57,6 +57,12 @@ The following is a list of icons planned to be added, in a rough priority order.
     - **_bug_stop** (called **bug_stop** in pictogrammers mdi)
     - **_list_status** (called **list_status** in pictogrammers mdi)
     - **_remote_desktop** (called **remote_desktop** in pictogrammers mdi, could also add one without monitor and just chevrons)
+    - **_sort_by_date_asc** (called **sort_calendar_ascending** in pictogrammers mdi)
+    - **_sort_by_date_desc** (called **sort_calendar_descending** in pictogrammers mdi)
+    - **_sort_by_time_asc** (called **sort_clock_ascending** in pictogrammers mdi)
+    - **_sort_by_time_desc** (called **sort_clock_descending** in pictogrammers mdi)
+    - **_sort_by_num_asc** (called **sort_numeric_ascending** in pictogrammers mdi)
+    - **_sort_by_num_desc** (called **sort_numeric_descending** in pictogrammers mdi)
 - programming related logos
     - **_code_svelte**
     - **_code_vite**
