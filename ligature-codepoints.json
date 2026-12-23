@@ -4325,6 +4325,8 @@
     "hourglass_check": "U+FFFED",
     "thermometer_alert": "U+FFFFB",
     "format_image_inline_right": "U+FFFFD",
+    "_run_debug_large": "U+10FF50",
+    "_play_arrow_large": "U+10FF51",
     "_lesson_settings": "U+10FF52",
     "_lesson": "U+10FF53",
     "_tex_alt": "U+10FF54",
