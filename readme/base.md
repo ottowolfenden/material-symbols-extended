@@ -37,7 +37,19 @@ Below are the icons which have been added so far (original Material Symbols are 
 
 The following is a list of icons planned to be added, in a rough priority order.
 - **library** (books on shelf, similar to **newsstand**)
+- **play_arrow_large** (**play_arrow** scaled up slightly)
+- **run_debug_large** (**run_debug** with **play_arrow_large**)
 - icons from [Material Design Symbols Extended (Community)](https://www.figma.com/design/arVWIcdlNNZDKlyfg2AT9O/Material-Design-Symbols-Extended--Community-?node-id=2838-310) (redrawn and adding a 48px variant)
+    - **_nothing** (called **display_dim** in extended library)
+    - **_circle_play** (called **debug** in extended library)
+    - **_sync_queue** (called **sync_queue** in extended library)
+    - **_plus_minus** (called **plus_minus** in extended library)
+    - **_bug_check** (called **bug_check** in pictogrammers mdi)
+    - **_bug_pause** (called **bug_pause** in pictogrammers mdi)
+    - **_bug_play** (called **bug_play** in pictogrammers mdi)
+    - **_bug_stop** (called **bug_stop** in pictogrammers mdi)
+    - **_list_status** (called **list_status** in pictogrammers mdi)
+    - **_remote_desktop** (called **remote_desktop** in pictogrammers mdi, could also add one without monitor and just chevrons)
 - programming related logos
     - **_code_svelte**
     - **_code_vite**
@@ -47,9 +59,34 @@ The following is a list of icons planned to be added, in a rough priority order.
     - **_code_terraform**
     - **_code_ocaml**
     - **_code_perl**
+    - **_code_kubernetes**
+- more paste icons (in addition to existing **content_paste** and **markdown_paste**)
+    - **paste_formatting** (small paintbrush)
+    - **paste_image** (small image)
+    - **paste_text** (small A or ABC)
+    - **paste_values** (small 123)
+    - **paste_link** (small link icon)
+    - **paste_table** (small 2x2 grid)
+    - **paste_code** (small angle brackets)
+    - **paste_file** (small draft icon from **_folder_documents**)
+    - **paste_special** (star)
+- **content_cut_alt** (**content_cut** without tiny cutout)
+- **_menu_open_rtl** (**menu_open** flipped horizontally)
+- **_sort_by_alpha_desc** (**sort_by_alpha** with A and Z switched)
+- **_flip_vert** (**flip** rotated 90 degrees)
+- **_gradient_horiz** (**gradient** rotated 90 degrees)
+- **_palette_off** (**palette** with off slash)
+- **_parentheses** (to go with **data_object** (braces) and **data array** (square brackets))
+- removable storage media
+    - **_usb_drive**
+    - others (list incomplete)
 - **_linux** (penguin)
 - **_ethernet** (cross-section of ethernet connector)
 - **_folder_unzip** (folder_zip with arrow up)
+- common microsoft office formats
+    - **_file_ms_word** (**draft** with W)
+    - **_file_ms_excel** (landscape **draft** with X)
+    - **_file_ms_powerpoint** (landscape **draft** with P)
 
 </details>
 
