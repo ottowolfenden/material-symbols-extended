@@ -36,6 +36,16 @@ Below are the icons which have been added so far (original Material Symbols are 
     <summary><h3>&nbsp;Planned Icons</h3>&nbsp;&nbsp;&nbsp;(click to expand/collapse)</summary>
 
 The following is a list of icons planned to be added, in a rough priority order.
+- more paste icons (in addition to existing **content_paste** and **markdown_paste**)
+    - **_paste_formatting** (small paintbrush)
+    - **_paste_image** (small image)
+    - **_paste_text** (small A or ABC)
+    - **_paste_values** (small 123)
+    - **_paste_link** (small link icon)
+    - **_paste_table** (small 2x2 grid)
+    - **_paste_code** (small angle brackets)
+    - **_paste_file** (small draft icon from **_folder_documents**)
+    - **_paste_special** (star)
 - icons from [Material Design Symbols Extended (Community)](https://www.figma.com/design/arVWIcdlNNZDKlyfg2AT9O/Material-Design-Symbols-Extended--Community-?node-id=2838-310) (redrawn and adding a 48px variant)
     - **_nothing** (called **display_dim** in extended library)
     - **_circle_play** (called **debug** in extended library)
@@ -57,26 +67,12 @@ The following is a list of icons planned to be added, in a rough priority order.
     - **_code_ocaml**
     - **_code_perl**
     - **_code_kubernetes**
-- more paste icons (in addition to existing **content_paste** and **markdown_paste**)
-    - **paste_formatting** (small paintbrush)
-    - **paste_image** (small image)
-    - **paste_text** (small A or ABC)
-    - **paste_values** (small 123)
-    - **paste_link** (small link icon)
-    - **paste_table** (small 2x2 grid)
-    - **paste_code** (small angle brackets)
-    - **paste_file** (small draft icon from **_folder_documents**)
-    - **paste_special** (star)
-- **content_cut_alt** (**content_cut** without tiny cutout)
-- **_menu_open_rtl** (**menu_open** flipped horizontally)
-- **_sort_by_alpha_desc** (**sort_by_alpha** with A and Z switched)
-- **_flip_vert** (**flip** rotated 90 degrees)
-- **_gradient_horiz** (**gradient** rotated 90 degrees)
-- **_palette_off** (**palette** with off slash)
-- **_parentheses** (to go with **data_object** (braces) and **data array** (square brackets))
 - removable storage media
     - **_usb_drive**
     - others (list incomplete)
+- **_parentheses** (to go with **data_object** (braces) and **data_array** (square brackets))
+- **_parentheses_box** (to go with **_json**)
+- **_array_box** (to go with **_json** and **_parentheses_box**)
 - **_linux** (penguin)
 - **_ethernet** (cross-section of ethernet connector)
 - **_folder_unzip** (folder_zip with arrow up)
