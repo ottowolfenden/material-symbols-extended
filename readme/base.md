@@ -67,9 +67,7 @@ The following is a list of icons planned to be added, in a rough priority order.
     - **_code_ocaml**
     - **_code_perl**
     - **_code_kubernetes**
-- removable storage media
-    - **_usb_drive**
-    - others (list incomplete)
+- **_usb_drive**
 - **_parentheses** (to go with **data_object** (braces) and **data_array** (square brackets))
 - **_parentheses_box** (to go with **_json**)
 - **_array_box** (to go with **_json** and **_parentheses_box**)
