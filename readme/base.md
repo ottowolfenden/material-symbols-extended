@@ -36,7 +36,6 @@ Below are the icons which have been added so far (original Material Symbols are 
     <summary><h3>&nbsp;Planned Icons</h3>&nbsp;&nbsp;&nbsp;(click to expand/collapse)</summary>
 
 The following is a list of icons planned to be added, in a rough priority order.
-- **library** (books on shelf, similar to **newsstand**)
 - **play_arrow_large** (**play_arrow** scaled up slightly)
 - **run_debug_large** (**run_debug** with **play_arrow_large**)
 - icons from [Material Design Symbols Extended (Community)](https://www.figma.com/design/arVWIcdlNNZDKlyfg2AT9O/Material-Design-Symbols-Extended--Community-?node-id=2838-310) (redrawn and adding a 48px variant)
