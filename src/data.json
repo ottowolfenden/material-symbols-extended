@@ -115,9 +115,11 @@
         "object_package": "0x10FF83",
         "open_in_terminal": "0x10FFE5",
         "palette_off": "0x10FF4B",
+        "paste_code": "0x10FF46",
         "paste_formatting": "0x10FF49",
         "paste_formatting_alt": "0x10FF48",
         "paste_image": "0x10FF47",
+        "paste_link": "0x10FF45",
         "path_posix_abs": "0x10FF5A",
         "path_posix_abs_copy": "0x10FFDF",
         "path_posix_home": "0x10FF59",
@@ -367,7 +369,9 @@
         "git_staged_deleted",
         "git_staged_modified",
         "git_staged_renamed",
-        "git_staged_typechanged"
+        "git_staged_typechanged",
+        "paste_code",
+        "paste_link"
     ],
     "glyphNames": {
         ".": "period",

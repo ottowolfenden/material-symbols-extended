@@ -4325,6 +4325,8 @@
     "hourglass_check": "U+FFFED",
     "thermometer_alert": "U+FFFFB",
     "format_image_inline_right": "U+FFFFD",
+    "_paste_link": "U+10FF45",
+    "_paste_code": "U+10FF46",
     "_paste_image": "U+10FF47",
     "_paste_formatting_alt": "U+10FF48",
     "_paste_formatting": "U+10FF49",
