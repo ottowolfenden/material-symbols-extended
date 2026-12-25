@@ -37,7 +37,6 @@ Below are the icons which have been added so far (original Material Symbols are 
 
 The following is a list of icons planned to be added, in a rough priority order.
 - more paste icons (in addition to existing **content_paste** and **markdown_paste**)
-    - **_paste_image** (small image)
     - **_paste_text** (small A or ABC)
     - **_paste_values** (small 123)
     - **_paste_link** (small link icon)
