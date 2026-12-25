@@ -275,6 +275,8 @@
         "paste_formatting",
         "paste_formatting_alt",
         "paste_image",
+        "paste_code",
+        "paste_link",
         "docs",
         "sheets",
         "slides",
@@ -369,9 +371,7 @@
         "git_staged_deleted",
         "git_staged_modified",
         "git_staged_renamed",
-        "git_staged_typechanged",
-        "paste_code",
-        "paste_link"
+        "git_staged_typechanged"
     ],
     "glyphNames": {
         ".": "period",
