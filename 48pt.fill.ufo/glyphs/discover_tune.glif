@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="discover_tune" format="2">
+	<unicode hex="E018"/>
+	<advance width="960"/>
+	<outline>
+		<contour>
+			<point x="520" y="590" type="line"/>
+			<point x="840" y="590" type="line"/>
+			<point x="840" y="650" type="line"/>
+			<point x="710" y="650" type="line"/>
+			<point x="710" y="840" type="line"/>
+			<point x="650" y="840" type="line"/>
+			<point x="650" y="650" type="line"/>
+			<point x="520" y="650" type="line"/>
+		</contour>
+		<contour>
+			<point x="650" y="120" type="line"/>
+			<point x="710" y="120" type="line"/>
+			<point x="710" y="530" type="line"/>
+			<point x="650" y="530" type="line"/>
+		</contour>
+		<contour>
+			<point x="250" y="120" type="line"/>
+			<point x="310" y="120" type="line"/>
+			<point x="310" y="300" type="line"/>
+			<point x="440" y="300" type="line"/>
+			<point x="440" y="360" type="line"/>
+			<point x="120" y="360" type="line"/>
+			<point x="120" y="300" type="line"/>
+			<point x="250" y="300" type="line"/>
+		</contour>
+		<contour>
+			<point x="250" y="420" type="line"/>
+			<point x="310" y="420" type="line"/>
+			<point x="310" y="840" type="line"/>
+			<point x="250" y="840" type="line"/>
+		</contour>
+	</outline>
+</glyph>

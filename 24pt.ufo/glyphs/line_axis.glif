@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="line_axis" format="2">
+	<unicode hex="EA9A"/>
+	<advance width="960"/>
+	<outline>
+		<contour>
+			<point x="140" y="200" type="line"/>
+			<point x="380" y="440" type="line"/>
+			<point x="540" y="280" type="line"/>
+			<point x="666" y="422" type="line"/>
+			<point x="820" y="280" type="line"/>
+			<point x="880" y="340" type="line"/>
+			<point x="722" y="486" type="line"/>
+			<point x="880" y="664" type="line"/>
+			<point x="824" y="720" type="line"/>
+			<point x="664" y="539" type="line"/>
+			<point x="380" y="800" type="line"/>
+			<point x="80" y="500" type="line"/>
+			<point x="140" y="440" type="line"/>
+			<point x="383" y="683" type="line"/>
+			<point x="607" y="476" type="line"/>
+			<point x="540" y="400" type="line"/>
+			<point x="380" y="560" type="line"/>
+			<point x="80" y="260" type="line"/>
+		</contour>
+	</outline>
+</glyph>

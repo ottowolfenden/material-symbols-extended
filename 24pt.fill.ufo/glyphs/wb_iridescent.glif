@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="wb_iridescent" format="2">
+	<unicode hex="E436"/>
+	<unicode hex="EC31"/>
+	<unicode hex="F00D"/>
+	<unicode hex="F07D"/>
+	<advance width="960"/>
+	<outline>
+		<contour>
+			<point x="200" y="358" type="line"/>
+			<point x="760" y="358" type="line"/>
+			<point x="760" y="598" type="line"/>
+			<point x="200" y="598" type="line"/>
+		</contour>
+		<contour>
+			<point x="440" y="760" type="line"/>
+			<point x="520" y="760" type="line"/>
+			<point x="520" y="880" type="line"/>
+			<point x="440" y="880" type="line"/>
+		</contour>
+		<contour>
+			<point x="748" y="648" type="line"/>
+			<point x="820" y="720" type="line"/>
+			<point x="764" y="776" type="line"/>
+			<point x="692" y="704" type="line"/>
+		</contour>
+		<contour>
+			<point x="440" y="80" type="line"/>
+			<point x="520" y="80" type="line"/>
+			<point x="520" y="200" type="line"/>
+			<point x="440" y="200" type="line"/>
+		</contour>
+		<contour>
+			<point x="764" y="180" type="line"/>
+			<point x="820" y="236" type="line"/>
+			<point x="748" y="308" type="line"/>
+			<point x="692" y="252" type="line"/>
+		</contour>
+		<contour>
+			<point x="212" y="648" type="line"/>
+			<point x="268" y="704" type="line"/>
+			<point x="196" y="776" type="line"/>
+			<point x="140" y="720" type="line"/>
+		</contour>
+		<contour>
+			<point x="196" y="180" type="line"/>
+			<point x="268" y="252" type="line"/>
+			<point x="212" y="308" type="line"/>
+			<point x="140" y="236" type="line"/>
+		</contour>
+		<contour>
+			<point x="280" y="438" type="line"/>
+			<point x="280" y="518" type="line"/>
+			<point x="680" y="518" type="line"/>
+			<point x="680" y="438" type="line"/>
+		</contour>
+		<contour>
+			<point x="280" y="438" type="line"/>
+			<point x="680" y="438" type="line"/>
+			<point x="680" y="518" type="line"/>
+			<point x="280" y="518" type="line"/>
+		</contour>
+	</outline>
+</glyph>

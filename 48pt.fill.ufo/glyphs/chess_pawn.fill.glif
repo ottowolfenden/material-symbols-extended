@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="chess_pawn.fill" format="2">
+	<advance width="960"/>
+	<outline>
+		<contour>
+			<point x="160" y="80" type="line"/>
+			<point x="800" y="80" type="line"/>
+			<point x="800" y="269" type="line"/>
+			<point x="700" y="338"/>
+			<point x="620" y="477"/>
+			<point x="605" y="530" type="qcurve"/>
+			<point x="717" y="530" type="line"/>
+			<point x="717" y="590" type="line"/>
+			<point x="612" y="590" type="line"/>
+			<point x="632" y="613"/>
+			<point x="655" y="672"/>
+			<point x="655" y="705" type="qcurve"/>
+			<point x="655" y="778"/>
+			<point x="552" y="880"/>
+			<point x="480" y="880" type="qcurve"/>
+			<point x="407" y="880"/>
+			<point x="305" y="778"/>
+			<point x="305" y="705" type="qcurve"/>
+			<point x="305" y="672"/>
+			<point x="328" y="613"/>
+			<point x="348" y="590" type="qcurve"/>
+			<point x="243" y="590" type="line"/>
+			<point x="243" y="530" type="line"/>
+			<point x="355" y="530" type="line"/>
+			<point x="340" y="477"/>
+			<point x="258" y="338"/>
+			<point x="160" y="269" type="qcurve"/>
+		</contour>
+	</outline>
+</glyph>

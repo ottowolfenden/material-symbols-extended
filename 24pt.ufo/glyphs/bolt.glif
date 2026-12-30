@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="bolt" format="2">
+	<unicode hex="EA0B"/>
+	<advance width="960"/>
+	<outline>
+		<contour>
+			<point x="422" y="232" type="line"/>
+			<point x="452" y="440" type="line"/>
+			<point x="313" y="440" type="line"/>
+			<point x="498" y="707" type="line"/>
+			<point x="469" y="480" type="line"/>
+			<point x="629" y="480" type="line"/>
+		</contour>
+		<contour>
+			<point x="320" y="80" type="line"/>
+			<point x="400" y="80" type="line"/>
+			<point x="800" y="560" type="line"/>
+			<point x="560" y="560" type="line"/>
+			<point x="600" y="880" type="line"/>
+			<point x="520" y="880" type="line"/>
+			<point x="160" y="360" type="line"/>
+			<point x="360" y="360" type="line"/>
+		</contour>
+		<contour>
+			<point x="471" y="470" type="line"/>
+			<point x="471" y="470" type="line"/>
+			<point x="471" y="470" type="line"/>
+			<point x="471" y="470" type="line"/>
+			<point x="471" y="470" type="line"/>
+			<point x="471" y="470" type="line"/>
+		</contour>
+	</outline>
+</glyph>

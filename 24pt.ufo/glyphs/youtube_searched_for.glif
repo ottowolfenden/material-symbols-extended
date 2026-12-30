@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="youtube_searched_for" format="2">
+	<unicode hex="E8FA"/>
+	<advance width="960"/>
+	<outline>
+		<contour>
+			<point x="822" y="142" type="line"/>
+			<point x="878" y="198" type="line"/>
+			<point x="648" y="428" type="line"/>
+			<point x="674" y="458"/>
+			<point x="700" y="538"/>
+			<point x="700" y="580" type="qcurve"/>
+			<point x="700" y="689"/>
+			<point x="549" y="840"/>
+			<point x="440" y="840" type="qcurve"/>
+			<point x="336" y="840"/>
+			<point x="188" y="699"/>
+			<point x="182" y="596" type="qcurve"/>
+			<point x="128" y="648" type="line"/>
+			<point x="72" y="592" type="line"/>
+			<point x="220" y="444" type="line"/>
+			<point x="368" y="592" type="line"/>
+			<point x="312" y="648" type="line"/>
+			<point x="262" y="598" type="line"/>
+			<point x="270" y="667"/>
+			<point x="371" y="760"/>
+			<point x="440" y="760" type="qcurve"/>
+			<point x="515" y="760"/>
+			<point x="620" y="655"/>
+			<point x="620" y="505"/>
+			<point x="515" y="400"/>
+			<point x="440" y="400" type="qcurve"/>
+			<point x="414" y="400"/>
+			<point x="368" y="414"/>
+			<point x="348" y="426" type="qcurve"/>
+			<point x="290" y="368" type="line"/>
+			<point x="322" y="345"/>
+			<point x="398" y="320"/>
+			<point x="440" y="320" type="qcurve"/>
+			<point x="482" y="320"/>
+			<point x="560" y="346"/>
+			<point x="592" y="372" type="qcurve"/>
+		</contour>
+	</outline>
+</glyph>

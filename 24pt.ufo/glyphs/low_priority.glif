@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="low_priority" format="2">
+	<unicode hex="E16D"/>
+	<advance width="960"/>
+	<outline>
+		<contour>
+			<point x="160" y="501" type="qcurve"/>
+			<point x="160" y="576"/>
+			<point x="265" y="680"/>
+			<point x="340" y="680" type="qcurve"/>
+			<point x="480" y="680" type="line"/>
+			<point x="480" y="760" type="line"/>
+			<point x="340" y="760" type="line"/>
+			<point x="231" y="760"/>
+			<point x="80" y="609"/>
+			<point x="80" y="500" type="qcurve"/>
+			<point x="80" y="396"/>
+			<point x="223" y="246"/>
+			<point x="328" y="240" type="qcurve"/>
+			<point x="328" y="240" type="line"/>
+			<point x="264" y="176" type="line"/>
+			<point x="320" y="120" type="line"/>
+			<point x="480" y="280" type="line"/>
+			<point x="320" y="440" type="line"/>
+			<point x="264" y="384" type="line"/>
+			<point x="326" y="322" type="line"/>
+			<point x="326" y="322" type="line"/>
+			<point x="255" y="328"/>
+			<point x="160" y="430"/>
+		</contour>
+		<contour>
+			<point x="560" y="240" type="line"/>
+			<point x="880" y="240" type="line"/>
+			<point x="880" y="320" type="line"/>
+			<point x="560" y="320" type="line"/>
+		</contour>
+		<contour>
+			<point x="560" y="460" type="line"/>
+			<point x="880" y="460" type="line"/>
+			<point x="880" y="540" type="line"/>
+			<point x="560" y="540" type="line"/>
+		</contour>
+		<contour>
+			<point x="560" y="680" type="line"/>
+			<point x="880" y="680" type="line"/>
+			<point x="880" y="760" type="line"/>
+			<point x="560" y="760" type="line"/>
+		</contour>
+	</outline>
+</glyph>

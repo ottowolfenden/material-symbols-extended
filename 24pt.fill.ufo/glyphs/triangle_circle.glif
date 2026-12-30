@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="triangle_circle" format="2">
+	<unicode hex="EEC6"/>
+	<advance width="960"/>
+	<outline>
+		<contour>
+			<point x="240" y="340" type="line"/>
+			<point x="480" y="740" type="line"/>
+			<point x="720" y="340" type="line"/>
+		</contour>
+		<contour>
+			<point x="381" y="420" type="line"/>
+			<point x="578" y="420" type="line"/>
+			<point x="480" y="584" type="line"/>
+		</contour>
+		<contour>
+			<point x="397" y="80"/>
+			<point x="563" y="80"/>
+			<point x="709" y="143"/>
+			<point x="817" y="251"/>
+			<point x="880" y="397"/>
+			<point x="880" y="563"/>
+			<point x="817" y="709"/>
+			<point x="709" y="817"/>
+			<point x="563" y="880"/>
+			<point x="397" y="880"/>
+			<point x="251" y="817"/>
+			<point x="143" y="709"/>
+			<point x="80" y="563"/>
+			<point x="80" y="397"/>
+			<point x="143" y="251"/>
+			<point x="251" y="143"/>
+		</contour>
+		<contour>
+			<point x="480" y="160" type="qcurve"/>
+			<point x="347" y="160"/>
+			<point x="160" y="347"/>
+			<point x="160" y="480" type="qcurve"/>
+			<point x="160" y="613"/>
+			<point x="347" y="800"/>
+			<point x="480" y="800" type="qcurve"/>
+			<point x="613" y="800"/>
+			<point x="800" y="613"/>
+			<point x="800" y="480" type="qcurve"/>
+			<point x="800" y="347"/>
+			<point x="613" y="160"/>
+		</contour>
+		<contour>
+			<point x="480" y="160" type="qcurve"/>
+			<point x="613" y="160"/>
+			<point x="800" y="347"/>
+			<point x="800" y="480" type="qcurve"/>
+			<point x="800" y="613"/>
+			<point x="613" y="800"/>
+			<point x="480" y="800" type="qcurve"/>
+			<point x="347" y="800"/>
+			<point x="160" y="613"/>
+			<point x="160" y="480" type="qcurve"/>
+			<point x="160" y="347"/>
+			<point x="347" y="160"/>
+		</contour>
+	</outline>
+</glyph>

@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="corporate_fare" format="2">
+	<unicode hex="F1D0"/>
+	<advance width="960"/>
+	<outline>
+		<contour>
+			<point x="80" y="120" type="line"/>
+			<point x="880" y="120" type="line"/>
+			<point x="880" y="680" type="line"/>
+			<point x="480" y="680" type="line"/>
+			<point x="480" y="840" type="line"/>
+			<point x="80" y="840" type="line"/>
+		</contour>
+		<contour>
+			<point x="160" y="200" type="line"/>
+			<point x="160" y="280" type="line"/>
+			<point x="400" y="280" type="line"/>
+			<point x="400" y="200" type="line"/>
+		</contour>
+		<contour>
+			<point x="160" y="360" type="line"/>
+			<point x="160" y="440" type="line"/>
+			<point x="400" y="440" type="line"/>
+			<point x="400" y="360" type="line"/>
+		</contour>
+		<contour>
+			<point x="160" y="520" type="line"/>
+			<point x="160" y="600" type="line"/>
+			<point x="400" y="600" type="line"/>
+			<point x="400" y="520" type="line"/>
+		</contour>
+		<contour>
+			<point x="160" y="680" type="line"/>
+			<point x="160" y="760" type="line"/>
+			<point x="400" y="760" type="line"/>
+			<point x="400" y="680" type="line"/>
+		</contour>
+		<contour>
+			<point x="480" y="200" type="line"/>
+			<point x="480" y="600" type="line"/>
+			<point x="800" y="600" type="line"/>
+			<point x="800" y="200" type="line"/>
+		</contour>
+		<contour>
+			<point x="560" y="440" type="line"/>
+			<point x="720" y="440" type="line"/>
+			<point x="720" y="520" type="line"/>
+			<point x="560" y="520" type="line"/>
+		</contour>
+		<contour>
+			<point x="560" y="280" type="line"/>
+			<point x="720" y="280" type="line"/>
+			<point x="720" y="360" type="line"/>
+			<point x="560" y="360" type="line"/>
+		</contour>
+	</outline>
+</glyph>

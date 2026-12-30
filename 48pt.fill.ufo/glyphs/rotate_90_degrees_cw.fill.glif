@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="rotate_90_degrees_cw.fill" format="2">
+	<advance width="960"/>
+	<outline>
+		<contour>
+			<point x="436" y="80" type="qcurve"/>
+			<point x="499" y="80"/>
+			<point x="621" y="117"/>
+			<point x="668" y="157" type="qcurve"/>
+			<point x="626" y="201" type="line"/>
+			<point x="584" y="168"/>
+			<point x="490" y="140"/>
+			<point x="436" y="140" type="qcurve"/>
+			<point x="314" y="140"/>
+			<point x="140" y="314"/>
+			<point x="140" y="436" type="qcurve"/>
+			<point x="140" y="558"/>
+			<point x="314" y="732"/>
+			<point x="436" y="732" type="qcurve"/>
+			<point x="478" y="732" type="line"/>
+			<point x="394" y="648" type="line"/>
+			<point x="438" y="604" type="line"/>
+			<point x="596" y="762" type="line"/>
+			<point x="438" y="920" type="line"/>
+			<point x="394" y="876" type="line"/>
+			<point x="478" y="792" type="line"/>
+			<point x="436" y="792" type="line"/>
+			<point x="290" y="792"/>
+			<point x="80" y="582"/>
+			<point x="80" y="436" type="qcurve"/>
+			<point x="80" y="363"/>
+			<point x="137" y="234"/>
+			<point x="234" y="137"/>
+			<point x="363" y="80"/>
+		</contour>
+		<contour>
+			<point x="698" y="220" type="line"/>
+			<point x="920" y="442" type="line"/>
+			<point x="698" y="664" type="line"/>
+			<point x="476" y="442" type="line"/>
+		</contour>
+	</outline>
+</glyph>

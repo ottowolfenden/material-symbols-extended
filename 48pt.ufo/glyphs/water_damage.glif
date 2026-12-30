@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="water_damage" format="2">
+	<unicode hex="F203"/>
+	<advance width="960"/>
+	<outline>
+		<contour>
+			<point x="261" y="220" type="line"/>
+			<point x="261" y="597" type="line"/>
+			<point x="480" y="765" type="line"/>
+			<point x="699" y="597" type="line"/>
+			<point x="699" y="220" type="line"/>
+		</contour>
+		<contour>
+			<point x="201" y="160" type="line"/>
+			<point x="759" y="160" type="line"/>
+			<point x="759" y="552" type="line"/>
+			<point x="884" y="456" type="line"/>
+			<point x="920" y="504" type="line"/>
+			<point x="480" y="841" type="line"/>
+			<point x="40" y="504" type="line"/>
+			<point x="76" y="456" type="line"/>
+			<point x="201" y="552" type="line"/>
+		</contour>
+		<contour>
+			<point x="509" y="330"/>
+			<point x="451" y="330"/>
+			<point x="410" y="371"/>
+			<point x="410" y="400" type="qcurve"/>
+			<point x="410" y="426"/>
+			<point x="430" y="466"/>
+			<point x="480" y="538" type="qcurve"/>
+			<point x="530" y="466"/>
+			<point x="550" y="426"/>
+			<point x="550" y="400" type="qcurve"/>
+			<point x="550" y="371"/>
+		</contour>
+		<contour>
+			<point x="480" y="400" type="line"/>
+			<point x="480" y="400" type="line"/>
+			<point x="480" y="400" type="line"/>
+			<point x="480" y="400" type="line"/>
+			<point x="480" y="400" type="line"/>
+		</contour>
+	</outline>
+</glyph>

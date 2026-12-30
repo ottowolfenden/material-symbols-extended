@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="table_view.fill" format="2">
+	<advance width="960"/>
+	<outline>
+		<contour>
+			<point x="320" y="80" type="line"/>
+			<point x="287" y="80"/>
+			<point x="240" y="127"/>
+			<point x="240" y="160" type="qcurve"/>
+			<point x="240" y="240" type="line"/>
+			<point x="520" y="240" type="line"/>
+			<point x="520" y="80" type="line"/>
+		</contour>
+		<contour>
+			<point x="600" y="80" type="line"/>
+			<point x="600" y="240" type="line"/>
+			<point x="880" y="240" type="line"/>
+			<point x="880" y="160" type="line"/>
+			<point x="880" y="127"/>
+			<point x="833" y="80"/>
+			<point x="800" y="80" type="qcurve"/>
+		</contour>
+		<contour>
+			<point x="80" y="240" type="line"/>
+			<point x="160" y="240" type="line"/>
+			<point x="160" y="800" type="line"/>
+			<point x="160" y="800"/>
+			<point x="160" y="800"/>
+			<point x="160" y="800" type="qcurve"/>
+			<point x="720" y="800" type="line"/>
+			<point x="720" y="880" type="line"/>
+			<point x="160" y="880" type="line"/>
+			<point x="127" y="880"/>
+			<point x="80" y="833"/>
+			<point x="80" y="800" type="qcurve"/>
+		</contour>
+		<contour>
+			<point x="240" y="320" type="line"/>
+			<point x="240" y="480" type="line"/>
+			<point x="520" y="480" type="line"/>
+			<point x="520" y="320" type="line"/>
+		</contour>
+		<contour>
+			<point x="600" y="320" type="line"/>
+			<point x="600" y="480" type="line"/>
+			<point x="880" y="480" type="line"/>
+			<point x="880" y="320" type="line"/>
+		</contour>
+		<contour>
+			<point x="240" y="560" type="line"/>
+			<point x="240" y="640" type="line"/>
+			<point x="240" y="673"/>
+			<point x="287" y="720"/>
+			<point x="320" y="720" type="qcurve"/>
+			<point x="800" y="720" type="line"/>
+			<point x="833" y="720"/>
+			<point x="880" y="673"/>
+			<point x="880" y="640" type="qcurve"/>
+			<point x="880" y="560" type="line"/>
+		</contour>
+	</outline>
+</glyph>

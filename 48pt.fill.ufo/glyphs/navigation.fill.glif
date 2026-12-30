@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="navigation.fill" format="2">
+	<advance width="960"/>
+	<outline>
+		<contour>
+			<point x="190" y="120" type="line"/>
+			<point x="480" y="252" type="line"/>
+			<point x="770" y="120" type="line"/>
+			<point x="800" y="150" type="line"/>
+			<point x="480" y="880" type="line"/>
+			<point x="160" y="150" type="line"/>
+		</contour>
+	</outline>
+</glyph>

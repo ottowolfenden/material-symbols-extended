@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="road" format="2">
+	<unicode hex="F472"/>
+	<advance width="960"/>
+	<outline>
+		<contour>
+			<point x="160" y="160" type="line"/>
+			<point x="240" y="160" type="line"/>
+			<point x="240" y="800" type="line"/>
+			<point x="160" y="800" type="line"/>
+		</contour>
+		<contour>
+			<point x="440" y="160" type="line"/>
+			<point x="520" y="160" type="line"/>
+			<point x="520" y="320" type="line"/>
+			<point x="440" y="320" type="line"/>
+		</contour>
+		<contour>
+			<point x="720" y="160" type="line"/>
+			<point x="800" y="160" type="line"/>
+			<point x="800" y="800" type="line"/>
+			<point x="720" y="800" type="line"/>
+		</contour>
+		<contour>
+			<point x="440" y="400" type="line"/>
+			<point x="520" y="400" type="line"/>
+			<point x="520" y="560" type="line"/>
+			<point x="440" y="560" type="line"/>
+		</contour>
+		<contour>
+			<point x="440" y="640" type="line"/>
+			<point x="520" y="640" type="line"/>
+			<point x="520" y="800" type="line"/>
+			<point x="440" y="800" type="line"/>
+		</contour>
+	</outline>
+</glyph>

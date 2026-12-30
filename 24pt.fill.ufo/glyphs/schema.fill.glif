@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="schema.fill" format="2">
+	<advance width="960"/>
+	<outline>
+		<contour>
+			<point x="160" y="40" type="line"/>
+			<point x="440" y="40" type="line"/>
+			<point x="440" y="280" type="line"/>
+			<point x="340" y="280" type="line"/>
+			<point x="340" y="360" type="line"/>
+			<point x="440" y="360" type="line"/>
+			<point x="440" y="440" type="line"/>
+			<point x="560" y="440" type="line"/>
+			<point x="560" y="360" type="line"/>
+			<point x="840" y="360" type="line"/>
+			<point x="840" y="600" type="line"/>
+			<point x="560" y="600" type="line"/>
+			<point x="560" y="520" type="line"/>
+			<point x="440" y="520" type="line"/>
+			<point x="440" y="600" type="line"/>
+			<point x="340" y="600" type="line"/>
+			<point x="340" y="680" type="line"/>
+			<point x="440" y="680" type="line"/>
+			<point x="440" y="920" type="line"/>
+			<point x="160" y="920" type="line"/>
+			<point x="160" y="680" type="line"/>
+			<point x="260" y="680" type="line"/>
+			<point x="260" y="600" type="line"/>
+			<point x="160" y="600" type="line"/>
+			<point x="160" y="360" type="line"/>
+			<point x="260" y="360" type="line"/>
+			<point x="260" y="280" type="line"/>
+			<point x="160" y="280" type="line"/>
+		</contour>
+	</outline>
+</glyph>

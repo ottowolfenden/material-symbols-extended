@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="hard_drive" format="2">
+	<unicode hex="F80E"/>
+	<advance width="960"/>
+	<outline>
+		<contour>
+			<point x="140" y="510" type="line"/>
+			<point x="140" y="510"/>
+			<point x="140" y="510"/>
+			<point x="140" y="510" type="qcurve"/>
+			<point x="140" y="510" type="line"/>
+			<point x="820" y="510" type="line"/>
+			<point x="820" y="510" type="line"/>
+			<point x="820" y="510"/>
+			<point x="820" y="510"/>
+			<point x="820" y="510" type="qcurve"/>
+		</contour>
+		<contour>
+			<point x="701" y="330"/>
+			<point x="659" y="330"/>
+			<point x="630" y="359"/>
+			<point x="630" y="401"/>
+			<point x="659" y="430"/>
+			<point x="701" y="430"/>
+			<point x="730" y="401"/>
+			<point x="730" y="359"/>
+		</contour>
+		<contour>
+			<point x="880" y="570" type="line"/>
+			<point x="738" y="742" type="line"/>
+			<point x="730" y="751"/>
+			<point x="707" y="760"/>
+			<point x="695" y="760" type="qcurve"/>
+			<point x="265" y="760" type="line"/>
+			<point x="253" y="760"/>
+			<point x="230" y="751"/>
+			<point x="222" y="742" type="qcurve"/>
+			<point x="80" y="570" type="line"/>
+			<point x="165" y="570" type="line"/>
+			<point x="165" y="570" type="line"/>
+			<point x="795" y="570" type="line"/>
+			<point x="795" y="570" type="line"/>
+		</contour>
+		<contour>
+			<point x="140" y="200" type="qcurve"/>
+			<point x="820" y="200" type="line"/>
+			<point x="845" y="200"/>
+			<point x="880" y="235"/>
+			<point x="880" y="260" type="qcurve"/>
+			<point x="880" y="510" type="line"/>
+			<point x="80" y="510" type="line"/>
+			<point x="80" y="260" type="line"/>
+			<point x="80" y="235"/>
+			<point x="115" y="200"/>
+		</contour>
+	</outline>
+</glyph>

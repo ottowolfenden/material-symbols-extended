@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="add_diamond.fill" format="2">
+	<advance width="960"/>
+	<outline>
+		<contour>
+			<point x="450" y="323" type="line"/>
+			<point x="450" y="449" type="line"/>
+			<point x="324" y="449" type="line"/>
+			<point x="324" y="509" type="line"/>
+			<point x="450" y="509" type="line"/>
+			<point x="450" y="636" type="line"/>
+			<point x="510" y="636" type="line"/>
+			<point x="510" y="509" type="line"/>
+			<point x="637" y="509" type="line"/>
+			<point x="637" y="449" type="line"/>
+			<point x="510" y="449" type="line"/>
+			<point x="510" y="323" type="line"/>
+		</contour>
+		<contour>
+			<point x="480" y="80" type="qcurve"/>
+			<point x="492" y="80"/>
+			<point x="514" y="89"/>
+			<point x="522" y="97" type="qcurve"/>
+			<point x="863" y="437" type="line"/>
+			<point x="872" y="446"/>
+			<point x="880" y="468"/>
+			<point x="880" y="479" type="qcurve"/>
+			<point x="880" y="490"/>
+			<point x="872" y="513"/>
+			<point x="863" y="521" type="qcurve"/>
+			<point x="522" y="862" type="line"/>
+			<point x="514" y="871"/>
+			<point x="492" y="879"/>
+			<point x="480" y="879" type="qcurve"/>
+			<point x="469" y="879"/>
+			<point x="447" y="871"/>
+			<point x="438" y="862" type="qcurve"/>
+			<point x="98" y="521" type="line"/>
+			<point x="90" y="513"/>
+			<point x="81" y="490"/>
+			<point x="81" y="479" type="qcurve"/>
+			<point x="81" y="468"/>
+			<point x="90" y="446"/>
+			<point x="98" y="437" type="qcurve"/>
+			<point x="438" y="97" type="line"/>
+			<point x="447" y="89"/>
+			<point x="469" y="80"/>
+		</contour>
+	</outline>
+</glyph>

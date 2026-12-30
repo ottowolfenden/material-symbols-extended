@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="h_plus_mobiledata" format="2">
+	<unicode hex="F019"/>
+	<advance width="960"/>
+	<outline>
+		<contour>
+			<point x="160" y="280" type="line"/>
+			<point x="220" y="280" type="line"/>
+			<point x="220" y="450" type="line"/>
+			<point x="492" y="450" type="line"/>
+			<point x="492" y="280" type="line"/>
+			<point x="552" y="280" type="line"/>
+			<point x="552" y="680" type="line"/>
+			<point x="492" y="680" type="line"/>
+			<point x="492" y="510" type="line"/>
+			<point x="220" y="510" type="line"/>
+			<point x="220" y="680" type="line"/>
+			<point x="160" y="680" type="line"/>
+		</contour>
+		<contour>
+			<point x="735" y="365" type="line"/>
+			<point x="795" y="365" type="line"/>
+			<point x="795" y="450" type="line"/>
+			<point x="880" y="450" type="line"/>
+			<point x="880" y="510" type="line"/>
+			<point x="795" y="510" type="line"/>
+			<point x="795" y="595" type="line"/>
+			<point x="735" y="595" type="line"/>
+			<point x="735" y="510" type="line"/>
+			<point x="650" y="510" type="line"/>
+			<point x="650" y="450" type="line"/>
+			<point x="735" y="450" type="line"/>
+		</contour>
+	</outline>
+</glyph>

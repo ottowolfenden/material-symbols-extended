@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="map_pin_heart.fill" format="2">
+	<advance width="960"/>
+	<outline>
+		<contour>
+			<point x="480" y="388" type="qcurve"/>
+			<point x="423" y="439"/>
+			<point x="365" y="499"/>
+			<point x="348" y="519" type="qcurve"/>
+			<point x="332" y="539"/>
+			<point x="320" y="571"/>
+			<point x="320" y="592" type="qcurve"/>
+			<point x="320" y="628"/>
+			<point x="372" y="680"/>
+			<point x="408" y="680" type="qcurve"/>
+			<point x="430" y="680"/>
+			<point x="468" y="663"/>
+			<point x="480" y="648" type="qcurve"/>
+			<point x="492" y="663"/>
+			<point x="531" y="680"/>
+			<point x="552" y="680" type="qcurve"/>
+			<point x="588" y="680"/>
+			<point x="640" y="628"/>
+			<point x="640" y="592" type="qcurve"/>
+			<point x="640" y="572"/>
+			<point x="627" y="538"/>
+			<point x="611" y="518" type="qcurve"/>
+			<point x="594" y="498"/>
+			<point x="534" y="438"/>
+		</contour>
+		<contour>
+			<point x="480" y="80" type="qcurve"/>
+			<point x="641" y="217"/>
+			<point x="800" y="452"/>
+			<point x="800" y="552" type="qcurve"/>
+			<point x="800" y="702"/>
+			<point x="607" y="880"/>
+			<point x="480" y="880" type="qcurve"/>
+			<point x="353" y="880"/>
+			<point x="160" y="702"/>
+			<point x="160" y="552" type="qcurve"/>
+			<point x="160" y="452"/>
+			<point x="319" y="217"/>
+		</contour>
+	</outline>
+</glyph>

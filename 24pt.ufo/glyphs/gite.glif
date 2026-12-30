@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="gite" format="2">
+	<unicode hex="E58B"/>
+	<advance width="960"/>
+	<outline>
+		<contour>
+			<point x="80" y="200" type="line"/>
+			<point x="880" y="200" type="line"/>
+			<point x="880" y="560" type="line"/>
+			<point x="720" y="720" type="line"/>
+			<point x="360" y="720" type="line"/>
+			<point x="360" y="800" type="line"/>
+			<point x="280" y="800" type="line"/>
+			<point x="280" y="720" type="line"/>
+			<point x="240" y="720" type="line"/>
+			<point x="80" y="560" type="line"/>
+		</contour>
+		<contour>
+			<point x="640" y="280" type="line"/>
+			<point x="640" y="527" type="line"/>
+			<point x="720" y="607" type="line"/>
+			<point x="800" y="527" type="line"/>
+			<point x="800" y="280" type="line"/>
+		</contour>
+		<contour>
+			<point x="160" y="280" type="line"/>
+			<point x="160" y="480" type="line"/>
+			<point x="560" y="480" type="line"/>
+			<point x="560" y="280" type="line"/>
+		</contour>
+	</outline>
+</glyph>

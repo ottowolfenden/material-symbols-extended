@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="nest_multi_room" format="2">
+	<unicode hex="F8C2"/>
+	<advance width="960"/>
+	<outline>
+		<contour>
+			<point x="160" y="120" type="line"/>
+			<point x="800" y="120" type="line"/>
+			<point x="800" y="600" type="line"/>
+			<point x="480" y="840" type="line"/>
+			<point x="160" y="600" type="line"/>
+		</contour>
+		<contour>
+			<point x="240" y="200" type="line"/>
+			<point x="240" y="320" type="line"/>
+			<point x="520" y="320" type="line"/>
+			<point x="520" y="200" type="line"/>
+		</contour>
+		<contour>
+			<point x="600" y="200" type="line"/>
+			<point x="600" y="320" type="line"/>
+			<point x="720" y="320" type="line"/>
+			<point x="720" y="200" type="line"/>
+		</contour>
+		<contour>
+			<point x="240" y="400" type="line"/>
+			<point x="240" y="519" type="line"/>
+			<point x="360" y="519" type="line"/>
+			<point x="360" y="400" type="line"/>
+		</contour>
+		<contour>
+			<point x="440" y="400" type="line"/>
+			<point x="440" y="519" type="line"/>
+			<point x="720" y="519" type="line"/>
+			<point x="720" y="400" type="line"/>
+		</contour>
+		<contour>
+			<point x="292" y="599" type="line"/>
+			<point x="480" y="740" type="line"/>
+			<point x="668" y="599" type="line"/>
+		</contour>
+	</outline>
+</glyph>

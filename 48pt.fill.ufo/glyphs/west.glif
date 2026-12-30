@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="west" format="2">
+	<unicode hex="F1E6"/>
+	<advance width="960"/>
+	<outline>
+		<contour>
+			<point x="360" y="200" type="line"/>
+			<point x="402" y="242" type="line"/>
+			<point x="194" y="450" type="line"/>
+			<point x="880" y="450" type="line"/>
+			<point x="880" y="510" type="line"/>
+			<point x="194" y="510" type="line"/>
+			<point x="402" y="718" type="line"/>
+			<point x="360" y="760" type="line"/>
+			<point x="80" y="480" type="line"/>
+		</contour>
+	</outline>
+</glyph>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="signal_cellular_null" format="2">
+	<unicode hex="E1CF"/>
+	<advance width="960"/>
+	<outline>
+		<contour>
+			<point x="80" y="80" type="line"/>
+			<point x="880" y="80" type="line"/>
+			<point x="880" y="880" type="line"/>
+		</contour>
+		<contour>
+			<point x="224" y="140" type="line"/>
+			<point x="820" y="736" type="line"/>
+			<point x="820" y="140" type="line"/>
+		</contour>
+	</outline>
+</glyph>

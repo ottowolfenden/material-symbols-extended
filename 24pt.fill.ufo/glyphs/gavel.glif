@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="gavel" format="2">
+	<unicode hex="E90E"/>
+	<advance width="960"/>
+	<outline>
+		<contour>
+			<point x="160" y="120" type="line"/>
+			<point x="640" y="120" type="line"/>
+			<point x="640" y="200" type="line"/>
+			<point x="160" y="200" type="line"/>
+		</contour>
+		<contour>
+			<point x="386" y="314" type="line"/>
+			<point x="472" y="400" type="line"/>
+			<point x="244" y="626" type="line"/>
+			<point x="160" y="540" type="line"/>
+		</contour>
+		<contour>
+			<point x="640" y="568" type="line"/>
+			<point x="726" y="654" type="line"/>
+			<point x="500" y="880" type="line"/>
+			<point x="414" y="796" type="line"/>
+		</contour>
+		<contour>
+			<point x="824" y="160" type="line"/>
+			<point x="880" y="216" type="line"/>
+			<point x="358" y="738" type="line"/>
+			<point x="302" y="682" type="line"/>
+		</contour>
+	</outline>
+</glyph>

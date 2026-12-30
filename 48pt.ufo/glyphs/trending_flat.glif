@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="trending_flat" format="2">
+	<unicode hex="E8E4"/>
+	<advance width="960"/>
+	<outline>
+		<contour>
+			<point x="702" y="301" type="line"/>
+			<point x="880" y="479" type="line"/>
+			<point x="702" y="657" type="line"/>
+			<point x="660" y="615" type="line"/>
+			<point x="766" y="509" type="line"/>
+			<point x="120" y="509" type="line"/>
+			<point x="120" y="449" type="line"/>
+			<point x="765" y="449" type="line"/>
+			<point x="659" y="343" type="line"/>
+		</contour>
+	</outline>
+</glyph>

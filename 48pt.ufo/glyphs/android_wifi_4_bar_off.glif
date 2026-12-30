@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="android_wifi_4_bar_off" format="2">
+	<unicode hex="EF13"/>
+	<advance width="960"/>
+	<outline>
+		<contour>
+			<point x="57" y="554" type="line"/>
+			<point x="80" y="575"/>
+			<point x="127" y="611"/>
+			<point x="153" y="627" type="qcurve"/>
+			<point x="231" y="573" type="line"/>
+			<point x="200" y="557"/>
+			<point x="144" y="517"/>
+			<point x="118" y="493" type="qcurve"/>
+			<point x="175" y="436" type="line"/>
+			<point x="204" y="463"/>
+			<point x="271" y="505"/>
+			<point x="307" y="520" type="qcurve"/>
+			<point x="394" y="459" type="line"/>
+			<point x="349" y="448"/>
+			<point x="270" y="407"/>
+			<point x="235" y="376" type="qcurve"/>
+			<point x="292" y="319" type="line"/>
+			<point x="331" y="353"/>
+			<point x="428" y="388"/>
+			<point x="480" y="388" type="qcurve"/>
+			<point x="484" y="388"/>
+			<point x="492" y="388"/>
+			<point x="496" y="388" type="qcurve"/>
+			<point x="823" y="160" type="line"/>
+			<point x="868" y="225" type="line"/>
+			<point x="78" y="777" type="line"/>
+			<point x="32" y="712" type="line"/>
+			<point x="82" y="677" type="line"/>
+			<point x="60" y="662"/>
+			<point x="20" y="629"/>
+			<point x="0" y="611" type="qcurve"/>
+		</contour>
+		<contour>
+			<point x="450" y="160"/>
+			<point x="510" y="160"/>
+			<point x="552" y="202"/>
+			<point x="552" y="262"/>
+			<point x="510" y="303"/>
+			<point x="480" y="303" type="qcurve"/>
+			<point x="451" y="303"/>
+			<point x="408" y="261"/>
+			<point x="408" y="232" type="qcurve"/>
+			<point x="408" y="202"/>
+		</contour>
+		<contour>
+			<point x="360" y="708" type="line"/>
+			<point x="389" y="714"/>
+			<point x="449" y="720"/>
+			<point x="480" y="720" type="qcurve"/>
+			<point x="598" y="720"/>
+			<point x="816" y="635"/>
+			<point x="903" y="554" type="qcurve"/>
+			<point x="960" y="611" type="line"/>
+			<point x="862" y="703"/>
+			<point x="614" y="800"/>
+			<point x="480" y="800" type="qcurve"/>
+			<point x="426" y="800"/>
+			<point x="322" y="784"/>
+			<point x="271" y="768" type="qcurve"/>
+		</contour>
+		<contour>
+			<point x="771" y="420" type="line"/>
+			<point x="843" y="494" type="line"/>
+			<point x="768" y="563"/>
+			<point x="582" y="635"/>
+			<point x="481" y="635" type="qcurve"/>
+			<point x="476" y="635"/>
+			<point x="467" y="635"/>
+			<point x="462" y="635" type="qcurve"/>
+		</contour>
+	</outline>
+</glyph>

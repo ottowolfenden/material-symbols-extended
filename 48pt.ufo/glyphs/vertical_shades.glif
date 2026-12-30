@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="vertical_shades" format="2">
+	<unicode hex="EC0E"/>
+	<advance width="960"/>
+	<outline>
+		<contour>
+			<point x="80" y="120" type="line"/>
+			<point x="880" y="120" type="line"/>
+			<point x="880" y="180" type="line"/>
+			<point x="800" y="180" type="line"/>
+			<point x="800" y="840" type="line"/>
+			<point x="160" y="840" type="line"/>
+			<point x="160" y="180" type="line"/>
+			<point x="80" y="180" type="line"/>
+		</contour>
+		<contour>
+			<point x="220" y="180" type="line"/>
+			<point x="220" y="780" type="line"/>
+			<point x="325" y="780" type="line"/>
+			<point x="325" y="180" type="line"/>
+		</contour>
+		<contour>
+			<point x="385" y="180" type="line"/>
+			<point x="385" y="780" type="line"/>
+			<point x="575" y="780" type="line"/>
+			<point x="575" y="180" type="line"/>
+		</contour>
+		<contour>
+			<point x="635" y="180" type="line"/>
+			<point x="635" y="780" type="line"/>
+			<point x="740" y="780" type="line"/>
+			<point x="740" y="180" type="line"/>
+		</contour>
+		<contour>
+			<point x="220" y="180" type="line"/>
+			<point x="220" y="180" type="line"/>
+			<point x="220" y="780" type="line"/>
+			<point x="220" y="780" type="line"/>
+		</contour>
+		<contour>
+			<point x="740" y="180" type="line"/>
+			<point x="740" y="180" type="line"/>
+			<point x="740" y="780" type="line"/>
+			<point x="740" y="780" type="line"/>
+		</contour>
+	</outline>
+</glyph>

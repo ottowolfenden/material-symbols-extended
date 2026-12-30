@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="crossword.fill" format="2">
+	<advance width="960"/>
+	<outline>
+		<contour>
+			<point x="360" y="80" type="line"/>
+			<point x="600" y="80" type="line"/>
+			<point x="600" y="320" type="line"/>
+			<point x="360" y="320" type="line"/>
+		</contour>
+		<contour>
+			<point x="80" y="360" type="line"/>
+			<point x="320" y="360" type="line"/>
+			<point x="320" y="600" type="line"/>
+			<point x="80" y="600" type="line"/>
+		</contour>
+		<contour>
+			<point x="360" y="360" type="line"/>
+			<point x="600" y="360" type="line"/>
+			<point x="600" y="600" type="line"/>
+			<point x="360" y="600" type="line"/>
+		</contour>
+		<contour>
+			<point x="640" y="360" type="line"/>
+			<point x="880" y="360" type="line"/>
+			<point x="880" y="600" type="line"/>
+			<point x="640" y="600" type="line"/>
+		</contour>
+		<contour>
+			<point x="640" y="640" type="line"/>
+			<point x="880" y="640" type="line"/>
+			<point x="880" y="880" type="line"/>
+			<point x="640" y="880" type="line"/>
+		</contour>
+	</outline>
+</glyph>

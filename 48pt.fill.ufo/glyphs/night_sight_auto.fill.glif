@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="night_sight_auto.fill" format="2">
+	<advance width="960"/>
+	<outline>
+		<contour>
+			<point x="440" y="130" type="qcurve"/>
+			<point x="549" y="130"/>
+			<point x="718" y="266"/>
+			<point x="742" y="372" type="qcurve"/>
+			<point x="718" y="361"/>
+			<point x="666" y="350"/>
+			<point x="640" y="350" type="qcurve"/>
+			<point x="536" y="350"/>
+			<point x="390" y="496"/>
+			<point x="390" y="600" type="qcurve"/>
+			<point x="390" y="641"/>
+			<point x="414" y="718"/>
+			<point x="440" y="750" type="qcurve"/>
+			<point x="440" y="750"/>
+			<point x="440" y="750"/>
+			<point x="440" y="750" type="qcurve"/>
+			<point x="311" y="750"/>
+			<point x="130" y="569"/>
+			<point x="130" y="440" type="qcurve"/>
+			<point x="130" y="311"/>
+			<point x="311" y="130"/>
+		</contour>
+		<contour>
+			<point x="558" y="524" type="line"/>
+			<point x="630" y="524" type="line"/>
+			<point x="658" y="604" type="line"/>
+			<point x="788" y="604" type="line"/>
+			<point x="816" y="524" type="line"/>
+			<point x="888" y="524" type="line"/>
+			<point x="762" y="880" type="line"/>
+			<point x="684" y="880" type="line"/>
+		</contour>
+		<contour>
+			<point x="674" y="654" type="line"/>
+			<point x="723" y="809" type="line"/>
+			<point x="772" y="654" type="line"/>
+		</contour>
+	</outline>
+</glyph>

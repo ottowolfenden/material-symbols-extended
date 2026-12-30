@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="accessibility_new" format="2">
+	<unicode hex="E92C"/>
+	<advance width="960"/>
+	<outline>
+		<contour>
+			<point x="450" y="734"/>
+			<point x="510" y="734"/>
+			<point x="553" y="777"/>
+			<point x="553" y="837"/>
+			<point x="510" y="880"/>
+			<point x="450" y="880"/>
+			<point x="407" y="837"/>
+			<point x="407" y="777"/>
+		</contour>
+		<contour>
+			<point x="373" y="80" type="line"/>
+			<point x="433" y="80" type="line"/>
+			<point x="433" y="340" type="line"/>
+			<point x="527" y="340" type="line"/>
+			<point x="527" y="80" type="line"/>
+			<point x="587" y="80" type="line"/>
+			<point x="587" y="613" type="line"/>
+			<point x="655" y="618"/>
+			<point x="782" y="636"/>
+			<point x="840" y="650" type="qcurve"/>
+			<point x="825" y="710" type="line"/>
+			<point x="740" y="690"/>
+			<point x="572" y="673"/>
+			<point x="388" y="673"/>
+			<point x="220" y="690"/>
+			<point x="135" y="710" type="qcurve"/>
+			<point x="120" y="650" type="line"/>
+			<point x="178" y="636"/>
+			<point x="305" y="618"/>
+			<point x="373" y="613" type="qcurve"/>
+		</contour>
+	</outline>
+</glyph>

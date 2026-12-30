@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="bookmarks.fill" format="2">
+	<advance width="960"/>
+	<outline>
+		<contour>
+			<point x="160" y="80" type="line"/>
+			<point x="400" y="200" type="line"/>
+			<point x="640" y="80" type="line"/>
+			<point x="640" y="640" type="line"/>
+			<point x="640" y="673"/>
+			<point x="593" y="720"/>
+			<point x="560" y="720" type="qcurve"/>
+			<point x="240" y="720" type="line"/>
+			<point x="207" y="720"/>
+			<point x="160" y="673"/>
+			<point x="160" y="640" type="qcurve"/>
+		</contour>
+		<contour>
+			<point x="720" y="240" type="line"/>
+			<point x="800" y="240" type="line"/>
+			<point x="800" y="800" type="line"/>
+			<point x="800" y="833"/>
+			<point x="753" y="880"/>
+			<point x="720" y="880" type="qcurve"/>
+			<point x="280" y="880" type="line"/>
+			<point x="280" y="800" type="line"/>
+			<point x="720" y="800" type="line"/>
+			<point x="720" y="800"/>
+			<point x="720" y="800"/>
+			<point x="720" y="800" type="qcurve"/>
+		</contour>
+	</outline>
+</glyph>

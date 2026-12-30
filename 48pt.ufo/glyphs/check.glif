@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="check" format="2">
+	<unicode hex="E5CA"/>
+	<unicode hex="E668"/>
+	<advance width="960"/>
+	<outline>
+		<contour>
+			<point x="378" y="246" type="line"/>
+			<point x="805" y="673" type="line"/>
+			<point x="762" y="716" type="line"/>
+			<point x="378" y="332" type="line"/>
+			<point x="197" y="513" type="line"/>
+			<point x="154" y="470" type="line"/>
+		</contour>
+	</outline>
+</glyph>

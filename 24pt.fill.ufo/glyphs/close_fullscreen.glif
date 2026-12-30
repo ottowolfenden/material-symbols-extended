@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="close_fullscreen" format="2">
+	<unicode hex="F1CF"/>
+	<advance width="960"/>
+	<outline>
+		<contour>
+			<point x="136" y="80" type="line"/>
+			<point x="400" y="344" type="line"/>
+			<point x="400" y="160" type="line"/>
+			<point x="480" y="160" type="line"/>
+			<point x="480" y="480" type="line"/>
+			<point x="160" y="480" type="line"/>
+			<point x="160" y="400" type="line"/>
+			<point x="344" y="400" type="line"/>
+			<point x="80" y="136" type="line"/>
+		</contour>
+		<contour>
+			<point x="480" y="480" type="line"/>
+			<point x="800" y="480" type="line"/>
+			<point x="800" y="560" type="line"/>
+			<point x="616" y="560" type="line"/>
+			<point x="880" y="824" type="line"/>
+			<point x="824" y="880" type="line"/>
+			<point x="560" y="616" type="line"/>
+			<point x="560" y="800" type="line"/>
+			<point x="480" y="800" type="line"/>
+		</contour>
+	</outline>
+</glyph>

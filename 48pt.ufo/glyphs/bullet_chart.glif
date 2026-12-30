@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="bullet_chart" format="2">
+	<unicode hex="FFEC7"/>
+	<advance width="960"/>
+	<outline>
+		<contour>
+			<point x="80" y="202" type="line"/>
+			<point x="450" y="202" type="line"/>
+			<point x="450" y="120" type="line"/>
+			<point x="510" y="120" type="line"/>
+			<point x="510" y="202" type="line"/>
+			<point x="880" y="202" type="line"/>
+			<point x="880" y="758" type="line"/>
+			<point x="510" y="758" type="line"/>
+			<point x="510" y="840" type="line"/>
+			<point x="450" y="840" type="line"/>
+			<point x="450" y="758" type="line"/>
+			<point x="80" y="758" type="line"/>
+		</contour>
+		<contour>
+			<point x="140" y="262" type="line"/>
+			<point x="140" y="367" type="line"/>
+			<point x="450" y="367" type="line"/>
+			<point x="450" y="262" type="line"/>
+		</contour>
+		<contour>
+			<point x="140" y="592" type="line"/>
+			<point x="140" y="698" type="line"/>
+			<point x="450" y="698" type="line"/>
+			<point x="450" y="592" type="line"/>
+		</contour>
+		<contour>
+			<point x="140" y="427" type="line"/>
+			<point x="140" y="532" type="line"/>
+			<point x="573" y="532" type="line"/>
+			<point x="573" y="427" type="line"/>
+		</contour>
+		<contour>
+			<point x="510" y="262" type="line"/>
+			<point x="510" y="367" type="line"/>
+			<point x="633" y="367" type="line"/>
+			<point x="633" y="592" type="line"/>
+			<point x="510" y="592" type="line"/>
+			<point x="510" y="698" type="line"/>
+			<point x="820" y="698" type="line"/>
+			<point x="820" y="262" type="line"/>
+		</contour>
+		<contour>
+			<point x="140" y="427" type="line"/>
+			<point x="140" y="532" type="line"/>
+			<point x="140" y="532" type="line"/>
+			<point x="140" y="427" type="line"/>
+		</contour>
+	</outline>
+</glyph>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="emergency" format="2">
+	<unicode hex="E1EB"/>
+	<advance width="960"/>
+	<outline>
+		<contour>
+			<point x="426" y="136" type="line"/>
+			<point x="534" y="136" type="line"/>
+			<point x="534" y="386" type="line"/>
+			<point x="750" y="261" type="line"/>
+			<point x="805" y="354" type="line"/>
+			<point x="588" y="480" type="line"/>
+			<point x="804" y="605" type="line"/>
+			<point x="750" y="698" type="line"/>
+			<point x="534" y="573" type="line"/>
+			<point x="534" y="824" type="line"/>
+			<point x="426" y="824" type="line"/>
+			<point x="426" y="573" type="line"/>
+			<point x="210" y="698" type="line"/>
+			<point x="156" y="605" type="line"/>
+			<point x="372" y="480" type="line"/>
+			<point x="155" y="354" type="line"/>
+			<point x="210" y="261" type="line"/>
+			<point x="426" y="386" type="line"/>
+		</contour>
+	</outline>
+</glyph>

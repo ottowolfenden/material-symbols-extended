@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="settings_backup_restore" format="2">
+	<unicode hex="E8BA"/>
+	<advance width="960"/>
+	<outline>
+		<contour>
+			<point x="480" y="405" type="qcurve"/>
+			<point x="511" y="405"/>
+			<point x="555" y="449"/>
+			<point x="555" y="511"/>
+			<point x="511" y="555"/>
+			<point x="480" y="555" type="qcurve"/>
+			<point x="449" y="555"/>
+			<point x="405" y="511"/>
+			<point x="405" y="449"/>
+			<point x="449" y="405"/>
+		</contour>
+		<contour>
+			<point x="480" y="120" type="qcurve"/>
+			<point x="555" y="120"/>
+			<point x="686" y="177"/>
+			<point x="783" y="274"/>
+			<point x="840" y="405"/>
+			<point x="840" y="555"/>
+			<point x="783" y="686"/>
+			<point x="686" y="783"/>
+			<point x="555" y="840"/>
+			<point x="480" y="840" type="qcurve"/>
+			<point x="399" y="840"/>
+			<point x="255" y="771"/>
+			<point x="202" y="709" type="qcurve"/>
+			<point x="202" y="815" type="line"/>
+			<point x="142" y="815" type="line"/>
+			<point x="142" y="607" type="line"/>
+			<point x="350" y="607" type="line"/>
+			<point x="350" y="667" type="line"/>
+			<point x="246" y="667" type="line"/>
+			<point x="291" y="719"/>
+			<point x="411" y="780"/>
+			<point x="480" y="780" type="qcurve"/>
+			<point x="605" y="780"/>
+			<point x="780" y="605"/>
+			<point x="780" y="480" type="qcurve"/>
+			<point x="780" y="355"/>
+			<point x="605" y="180"/>
+			<point x="480" y="180" type="qcurve"/>
+			<point x="355" y="180"/>
+			<point x="180" y="356"/>
+			<point x="180" y="481" type="qcurve"/>
+			<point x="120" y="481" type="line"/>
+			<point x="120" y="331"/>
+			<point x="330" y="120"/>
+		</contour>
+	</outline>
+</glyph>

@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="physical_therapy.fill" format="2">
+	<advance width="960"/>
+	<outline>
+		<contour>
+			<point x="650" y="300" type="line"/>
+			<point x="650" y="101" type="line"/>
+			<point x="650" y="93"/>
+			<point x="643" y="80"/>
+			<point x="637" y="76" type="qcurve"/>
+			<point x="631" y="72"/>
+			<point x="617" y="70"/>
+			<point x="609" y="73" type="qcurve"/>
+			<point x="353" y="174" type="line"/>
+			<point x="327" y="184"/>
+			<point x="308" y="226"/>
+			<point x="312" y="247" type="qcurve"/>
+			<point x="316" y="268"/>
+			<point x="349" y="300"/>
+			<point x="375" y="300" type="qcurve"/>
+		</contour>
+		<contour>
+			<point x="466" y="880"/>
+			<point x="334" y="880"/>
+			<point x="240" y="786"/>
+			<point x="240" y="654"/>
+			<point x="334" y="560"/>
+			<point x="466" y="560"/>
+			<point x="560" y="654"/>
+			<point x="560" y="786"/>
+		</contour>
+		<contour>
+			<point x="769" y="520" type="qcurve"/>
+			<point x="320" y="520" type="line"/>
+			<point x="237" y="520"/>
+			<point x="120" y="403"/>
+			<point x="120" y="320" type="qcurve"/>
+			<point x="120" y="160" type="line"/>
+			<point x="277" y="160" type="line"/>
+			<point x="277" y="160" type="line"/>
+			<point x="264" y="177"/>
+			<point x="250" y="215"/>
+			<point x="250" y="235" type="qcurve"/>
+			<point x="250" y="287"/>
+			<point x="323" y="360"/>
+			<point x="375" y="360" type="qcurve"/>
+			<point x="710" y="360" type="line"/>
+			<point x="791" y="383" type="line"/>
+			<point x="813" y="389"/>
+			<point x="840" y="425"/>
+			<point x="840" y="448" type="qcurve"/>
+			<point x="840" y="478"/>
+			<point x="798" y="520"/>
+		</contour>
+	</outline>
+</glyph>

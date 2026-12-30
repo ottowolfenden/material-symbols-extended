@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="widgets.fill" format="2">
+	<advance width="960"/>
+	<outline>
+		<contour>
+			<point x="679" y="466" type="line"/>
+			<point x="892" y="679" type="line"/>
+			<point x="679" y="892" type="line"/>
+			<point x="466" y="679" type="line"/>
+		</contour>
+		<contour>
+			<point x="120" y="538" type="line"/>
+			<point x="421" y="538" type="line"/>
+			<point x="421" y="839" type="line"/>
+			<point x="120" y="839" type="line"/>
+		</contour>
+		<contour>
+			<point x="538" y="120" type="line"/>
+			<point x="839" y="120" type="line"/>
+			<point x="839" y="421" type="line"/>
+			<point x="538" y="421" type="line"/>
+		</contour>
+		<contour>
+			<point x="120" y="120" type="line"/>
+			<point x="421" y="120" type="line"/>
+			<point x="421" y="421" type="line"/>
+			<point x="120" y="421" type="line"/>
+		</contour>
+	</outline>
+</glyph>

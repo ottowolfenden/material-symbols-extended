@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="crop_21_9.fill" format="2">
+	<advance width="960"/>
+	<outline>
+		<contour>
+			<point x="140" y="280" type="qcurve"/>
+			<point x="820" y="280" type="line"/>
+			<point x="844" y="280"/>
+			<point x="880" y="316"/>
+			<point x="880" y="340" type="qcurve"/>
+			<point x="880" y="620" type="line"/>
+			<point x="880" y="644"/>
+			<point x="844" y="680"/>
+			<point x="820" y="680" type="qcurve"/>
+			<point x="140" y="680" type="line"/>
+			<point x="116" y="680"/>
+			<point x="80" y="644"/>
+			<point x="80" y="620" type="qcurve"/>
+			<point x="80" y="340" type="line"/>
+			<point x="80" y="316"/>
+			<point x="116" y="280"/>
+		</contour>
+	</outline>
+</glyph>

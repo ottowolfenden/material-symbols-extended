@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="pause_presentation.fill" format="2">
+	<advance width="960"/>
+	<outline>
+		<contour>
+			<point x="360" y="320" type="line"/>
+			<point x="360" y="640" type="line"/>
+			<point x="440" y="640" type="line"/>
+			<point x="440" y="320" type="line"/>
+		</contour>
+		<contour>
+			<point x="520" y="320" type="line"/>
+			<point x="520" y="640" type="line"/>
+			<point x="600" y="640" type="line"/>
+			<point x="600" y="320" type="line"/>
+		</contour>
+		<contour>
+			<point x="160" y="160" type="qcurve"/>
+			<point x="800" y="160" type="line"/>
+			<point x="833" y="160"/>
+			<point x="880" y="207"/>
+			<point x="880" y="240" type="qcurve"/>
+			<point x="880" y="720" type="line"/>
+			<point x="880" y="753"/>
+			<point x="833" y="800"/>
+			<point x="800" y="800" type="qcurve"/>
+			<point x="160" y="800" type="line"/>
+			<point x="127" y="800"/>
+			<point x="80" y="753"/>
+			<point x="80" y="720" type="qcurve"/>
+			<point x="80" y="240" type="line"/>
+			<point x="80" y="207"/>
+			<point x="127" y="160"/>
+		</contour>
+	</outline>
+</glyph>

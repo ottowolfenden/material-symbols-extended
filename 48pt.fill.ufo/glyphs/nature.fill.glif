@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="nature.fill" format="2">
+	<advance width="960"/>
+	<outline>
+		<contour>
+			<point x="230" y="80" type="line"/>
+			<point x="740" y="80" type="line"/>
+			<point x="740" y="140" type="line"/>
+			<point x="510" y="140" type="line"/>
+			<point x="510" y="320" type="line"/>
+			<point x="600" y="320" type="line"/>
+			<point x="683" y="320"/>
+			<point x="800" y="437"/>
+			<point x="800" y="520" type="qcurve"/>
+			<point x="800" y="580"/>
+			<point x="734" y="681"/>
+			<point x="678" y="704" type="qcurve"/>
+			<point x="669" y="779"/>
+			<point x="556" y="880"/>
+			<point x="404" y="880"/>
+			<point x="291" y="779"/>
+			<point x="282" y="704" type="qcurve"/>
+			<point x="226" y="681"/>
+			<point x="160" y="580"/>
+			<point x="160" y="520" type="qcurve"/>
+			<point x="160" y="437"/>
+			<point x="277" y="320"/>
+			<point x="360" y="320" type="qcurve"/>
+			<point x="450" y="320" type="line"/>
+			<point x="450" y="140" type="line"/>
+			<point x="230" y="140" type="line"/>
+		</contour>
+	</outline>
+</glyph>

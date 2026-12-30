@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="tour.fill" format="2">
+	<advance width="960"/>
+	<outline>
+		<contour>
+			<point x="200" y="80" type="line"/>
+			<point x="280" y="80" type="line"/>
+			<point x="280" y="400" type="line"/>
+			<point x="840" y="400" type="line"/>
+			<point x="760" y="600" type="line"/>
+			<point x="840" y="800" type="line"/>
+			<point x="280" y="800" type="line"/>
+			<point x="280" y="880" type="line"/>
+			<point x="200" y="880" type="line"/>
+		</contour>
+		<contour>
+			<point x="533" y="520"/>
+			<point x="467" y="520"/>
+			<point x="420" y="567"/>
+			<point x="420" y="633"/>
+			<point x="467" y="680"/>
+			<point x="533" y="680"/>
+			<point x="580" y="633"/>
+			<point x="580" y="567"/>
+		</contour>
+	</outline>
+</glyph>

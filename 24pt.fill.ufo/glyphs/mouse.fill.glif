@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="mouse.fill" format="2">
+	<advance width="960"/>
+	<outline>
+		<contour>
+			<point x="480" y="80" type="qcurve"/>
+			<point x="597" y="80"/>
+			<point x="760" y="243"/>
+			<point x="760" y="360" type="qcurve"/>
+			<point x="760" y="520" type="line"/>
+			<point x="200" y="520" type="line"/>
+			<point x="200" y="360" type="line"/>
+			<point x="200" y="243"/>
+			<point x="363" y="80"/>
+		</contour>
+		<contour>
+			<point x="200" y="600" type="qcurve"/>
+			<point x="440" y="600" type="line"/>
+			<point x="440" y="877" type="line"/>
+			<point x="336" y="862"/>
+			<point x="200" y="705"/>
+		</contour>
+		<contour>
+			<point x="520" y="600" type="line"/>
+			<point x="760" y="600" type="line"/>
+			<point x="760" y="705"/>
+			<point x="624" y="862"/>
+			<point x="520" y="877" type="qcurve"/>
+		</contour>
+	</outline>
+</glyph>

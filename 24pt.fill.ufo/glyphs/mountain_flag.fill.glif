@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="mountain_flag.fill" format="2">
+	<advance width="960"/>
+	<outline>
+		<contour>
+			<point x="281" y="487" type="line"/>
+			<point x="403" y="406" type="line"/>
+			<point x="480" y="445" type="line"/>
+			<point x="557" y="406" type="line"/>
+			<point x="677" y="486" type="line"/>
+			<point x="642" y="556" type="line"/>
+			<point x="631" y="576"/>
+			<point x="594" y="600"/>
+			<point x="571" y="600" type="qcurve"/>
+			<point x="520" y="600" type="line"/>
+			<point x="520" y="720" type="line"/>
+			<point x="720" y="720" type="line"/>
+			<point x="680" y="800" type="line"/>
+			<point x="720" y="880" type="line"/>
+			<point x="440" y="880" type="line"/>
+			<point x="440" y="600" type="line"/>
+			<point x="386" y="600" type="line"/>
+			<point x="363" y="600"/>
+			<point x="324" y="576"/>
+			<point x="314" y="555" type="qcurve"/>
+		</contour>
+		<contour>
+			<point x="80" y="80" type="line"/>
+			<point x="880" y="80" type="line"/>
+			<point x="713" y="413" type="line"/>
+			<point x="563" y="314" type="line"/>
+			<point x="480" y="355" type="line"/>
+			<point x="397" y="314" type="line"/>
+			<point x="245" y="415" type="line"/>
+		</contour>
+	</outline>
+</glyph>

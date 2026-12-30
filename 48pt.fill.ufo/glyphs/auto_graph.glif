@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="auto_graph" format="2">
+	<unicode hex="E4FB"/>
+	<advance width="960"/>
+	<outline>
+		<contour>
+			<point x="330" y="648" type="line"/>
+			<point x="367" y="727" type="line"/>
+			<point x="446" y="764" type="line"/>
+			<point x="367" y="801" type="line"/>
+			<point x="330" y="880" type="line"/>
+			<point x="293" y="801" type="line"/>
+			<point x="214" y="764" type="line"/>
+			<point x="293" y="727" type="line"/>
+		</contour>
+		<contour>
+			<point x="600" y="527" type="line"/>
+			<point x="631" y="593" type="line"/>
+			<point x="697" y="624" type="line"/>
+			<point x="631" y="655" type="line"/>
+			<point x="600" y="721" type="line"/>
+			<point x="569" y="655" type="line"/>
+			<point x="503" y="624" type="line"/>
+			<point x="569" y="593" type="line"/>
+		</contour>
+		<contour>
+			<point x="137" y="447" type="line"/>
+			<point x="168" y="513" type="line"/>
+			<point x="234" y="544" type="line"/>
+			<point x="168" y="575" type="line"/>
+			<point x="137" y="641" type="line"/>
+			<point x="106" y="575" type="line"/>
+			<point x="40" y="544" type="line"/>
+			<point x="106" y="513" type="line"/>
+		</contour>
+		<contour>
+			<point x="166" y="140" type="line"/>
+			<point x="420" y="394" type="line"/>
+			<point x="580" y="235" type="line"/>
+			<point x="920" y="618" type="line"/>
+			<point x="878" y="659" type="line"/>
+			<point x="580" y="325" type="line"/>
+			<point x="420" y="486" type="line"/>
+			<point x="120" y="186" type="line"/>
+		</contour>
+	</outline>
+</glyph>

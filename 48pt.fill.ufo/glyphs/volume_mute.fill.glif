@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="volume_mute.fill" format="2">
+	<advance width="960"/>
+	<outline>
+		<contour>
+			<point x="280" y="360" type="line"/>
+			<point x="440" y="360" type="line"/>
+			<point x="640" y="160" type="line"/>
+			<point x="640" y="800" type="line"/>
+			<point x="440" y="600" type="line"/>
+			<point x="280" y="600" type="line"/>
+		</contour>
+	</outline>
+</glyph>

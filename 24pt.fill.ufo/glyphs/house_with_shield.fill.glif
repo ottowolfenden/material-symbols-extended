@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="house_with_shield.fill" format="2">
+	<advance width="960"/>
+	<outline>
+		<contour>
+			<point x="480" y="240" type="qcurve"/>
+			<point x="411" y="257"/>
+			<point x="320" y="382"/>
+			<point x="320" y="458" type="qcurve"/>
+			<point x="320" y="560" type="line"/>
+			<point x="480" y="640" type="line"/>
+			<point x="640" y="560" type="line"/>
+			<point x="640" y="458" type="line"/>
+			<point x="640" y="382"/>
+			<point x="549" y="257"/>
+		</contour>
+		<contour>
+			<point x="160" y="120" type="line"/>
+			<point x="800" y="120" type="line"/>
+			<point x="800" y="600" type="line"/>
+			<point x="480" y="840" type="line"/>
+			<point x="160" y="600" type="line"/>
+		</contour>
+	</outline>
+</glyph>

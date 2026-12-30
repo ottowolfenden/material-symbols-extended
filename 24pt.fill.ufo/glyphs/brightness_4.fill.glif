@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="brightness_4.fill" format="2">
+	<advance width="960"/>
+	<outline>
+		<contour>
+			<point x="492" y="280" type="qcurve"/>
+			<point x="470" y="280"/>
+			<point x="428" y="289"/>
+			<point x="408" y="298" type="qcurve"/>
+			<point x="462" y="323"/>
+			<point x="525" y="421"/>
+			<point x="525" y="539"/>
+			<point x="462" y="637"/>
+			<point x="408" y="662" type="qcurve"/>
+			<point x="428" y="671"/>
+			<point x="470" y="680"/>
+			<point x="492" y="680" type="qcurve"/>
+			<point x="575" y="680"/>
+			<point x="692" y="563"/>
+			<point x="692" y="397"/>
+			<point x="575" y="280"/>
+		</contour>
+		<contour>
+			<point x="480" y="28" type="line"/>
+			<point x="614" y="160" type="line"/>
+			<point x="800" y="160" type="line"/>
+			<point x="800" y="346" type="line"/>
+			<point x="932" y="480" type="line"/>
+			<point x="800" y="614" type="line"/>
+			<point x="800" y="800" type="line"/>
+			<point x="614" y="800" type="line"/>
+			<point x="480" y="932" type="line"/>
+			<point x="346" y="800" type="line"/>
+			<point x="160" y="800" type="line"/>
+			<point x="160" y="614" type="line"/>
+			<point x="28" y="480" type="line"/>
+			<point x="160" y="346" type="line"/>
+			<point x="160" y="160" type="line"/>
+			<point x="346" y="160" type="line"/>
+		</contour>
+	</outline>
+</glyph>

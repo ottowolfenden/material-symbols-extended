@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="signal_cellular_alt_off" format="2">
+	<unicode hex="FFF8A"/>
+	<advance width="960"/>
+	<outline>
+		<contour>
+			<point x="813" y="61" type="line"/>
+			<point x="856" y="104" type="line"/>
+			<point x="104" y="856" type="line"/>
+			<point x="61" y="813" type="line"/>
+			<point x="450" y="424" type="line"/>
+			<point x="450" y="160" type="line"/>
+			<point x="550" y="160" type="line"/>
+			<point x="550" y="324" type="line"/>
+		</contour>
+		<contour>
+			<point x="800" y="246" type="line"/>
+			<point x="800" y="800" type="line"/>
+			<point x="700" y="800" type="line"/>
+			<point x="700" y="346" type="line"/>
+		</contour>
+		<contour>
+			<point x="200" y="160" type="line"/>
+			<point x="300" y="160" type="line"/>
+			<point x="300" y="400" type="line"/>
+			<point x="200" y="400" type="line"/>
+		</contour>
+	</outline>
+</glyph>

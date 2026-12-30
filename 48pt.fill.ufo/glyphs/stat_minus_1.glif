@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="stat_minus_1" format="2">
+	<unicode hex="E69B"/>
+	<advance width="960"/>
+	<outline>
+		<contour>
+			<point x="480" y="357" type="line"/>
+			<point x="720" y="597" type="line"/>
+			<point x="678" y="639" type="line"/>
+			<point x="480" y="441" type="line"/>
+			<point x="282" y="639" type="line"/>
+			<point x="240" y="597" type="line"/>
+		</contour>
+	</outline>
+</glyph>

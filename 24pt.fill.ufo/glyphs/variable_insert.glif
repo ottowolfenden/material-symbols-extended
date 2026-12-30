@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="variable_insert" format="2">
+	<unicode hex="F51D"/>
+	<advance width="960"/>
+	<outline>
+		<contour>
+			<point x="120" y="280" type="line"/>
+			<point x="560" y="280" type="line"/>
+			<point x="560" y="360" type="line"/>
+			<point x="200" y="360" type="line"/>
+			<point x="200" y="600" type="line"/>
+			<point x="760" y="600" type="line"/>
+			<point x="760" y="520" type="line"/>
+			<point x="840" y="520" type="line"/>
+			<point x="840" y="680" type="line"/>
+			<point x="120" y="680" type="line"/>
+		</contour>
+		<contour>
+			<point x="200" y="360" type="line"/>
+			<point x="560" y="360" type="line"/>
+			<point x="560" y="520" type="line"/>
+			<point x="760" y="520" type="line"/>
+			<point x="760" y="600" type="line"/>
+			<point x="200" y="600" type="line"/>
+		</contour>
+		<contour>
+			<point x="864" y="160" type="line"/>
+			<point x="920" y="216" type="line"/>
+			<point x="776" y="360" type="line"/>
+			<point x="900" y="360" type="line"/>
+			<point x="900" y="440" type="line"/>
+			<point x="640" y="440" type="line"/>
+			<point x="640" y="180" type="line"/>
+			<point x="720" y="180" type="line"/>
+			<point x="720" y="303" type="line"/>
+		</contour>
+	</outline>
+</glyph>

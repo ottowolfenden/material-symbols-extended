@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="swipe_right_alt" format="2">
+	<unicode hex="EB56"/>
+	<advance width="960"/>
+	<outline>
+		<contour>
+			<point x="360" y="280" type="qcurve"/>
+			<point x="442" y="280"/>
+			<point x="545" y="381"/>
+			<point x="559" y="450" type="qcurve"/>
+			<point x="766" y="450" type="line"/>
+			<point x="677" y="361" type="line"/>
+			<point x="719" y="319" type="line"/>
+			<point x="880" y="480" type="line"/>
+			<point x="719" y="641" type="line"/>
+			<point x="677" y="599" type="line"/>
+			<point x="766" y="510" type="line"/>
+			<point x="559" y="510" type="line"/>
+			<point x="545" y="579"/>
+			<point x="442" y="680"/>
+			<point x="360" y="680" type="qcurve"/>
+			<point x="277" y="680"/>
+			<point x="160" y="563"/>
+			<point x="160" y="397"/>
+			<point x="277" y="280"/>
+		</contour>
+		<contour>
+			<point x="418" y="340"/>
+			<point x="302" y="340"/>
+			<point x="220" y="422"/>
+			<point x="220" y="538"/>
+			<point x="302" y="620"/>
+			<point x="418" y="620"/>
+			<point x="500" y="538"/>
+			<point x="500" y="422"/>
+		</contour>
+		<contour>
+			<point x="360" y="480"/>
+			<point x="360" y="480"/>
+			<point x="360" y="480"/>
+			<point x="360" y="480"/>
+			<point x="360" y="480"/>
+			<point x="360" y="480"/>
+			<point x="360" y="480"/>
+			<point x="360" y="480"/>
+		</contour>
+	</outline>
+</glyph>

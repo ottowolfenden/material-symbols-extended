@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="bullet_chart" format="2">
+	<unicode hex="FFEC7"/>
+	<advance width="960"/>
+	<outline>
+		<contour>
+			<point x="80" y="200" type="line"/>
+			<point x="440" y="200" type="line"/>
+			<point x="440" y="120" type="line"/>
+			<point x="520" y="120" type="line"/>
+			<point x="520" y="200" type="line"/>
+			<point x="880" y="200" type="line"/>
+			<point x="880" y="760" type="line"/>
+			<point x="520" y="760" type="line"/>
+			<point x="520" y="840" type="line"/>
+			<point x="440" y="840" type="line"/>
+			<point x="440" y="760" type="line"/>
+			<point x="80" y="760" type="line"/>
+		</contour>
+		<contour>
+			<point x="160" y="280" type="line"/>
+			<point x="160" y="360" type="line"/>
+			<point x="440" y="360" type="line"/>
+			<point x="440" y="280" type="line"/>
+		</contour>
+		<contour>
+			<point x="160" y="600" type="line"/>
+			<point x="160" y="680" type="line"/>
+			<point x="440" y="680" type="line"/>
+			<point x="440" y="600" type="line"/>
+		</contour>
+		<contour>
+			<point x="160" y="440" type="line"/>
+			<point x="160" y="520" type="line"/>
+			<point x="560" y="520" type="line"/>
+			<point x="560" y="440" type="line"/>
+		</contour>
+		<contour>
+			<point x="520" y="280" type="line"/>
+			<point x="520" y="360" type="line"/>
+			<point x="640" y="360" type="line"/>
+			<point x="640" y="600" type="line"/>
+			<point x="520" y="600" type="line"/>
+			<point x="520" y="680" type="line"/>
+			<point x="800" y="680" type="line"/>
+			<point x="800" y="280" type="line"/>
+		</contour>
+		<contour>
+			<point x="560" y="440" type="line"/>
+			<point x="560" y="520" type="line"/>
+			<point x="160" y="520" type="line"/>
+			<point x="160" y="440" type="line"/>
+		</contour>
+	</outline>
+</glyph>

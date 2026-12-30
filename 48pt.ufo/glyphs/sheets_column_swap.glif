@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="sheets_column_swap" format="2">
+	<unicode hex="FFE9D"/>
+	<advance width="960"/>
+	<outline>
+		<contour>
+			<point x="160" y="615" type="line"/>
+			<point x="447" y="615" type="line"/>
+			<point x="447" y="840" type="line"/>
+			<point x="160" y="840" type="line"/>
+		</contour>
+		<contour>
+			<point x="220" y="675" type="line"/>
+			<point x="220" y="780" type="line"/>
+			<point x="387" y="780" type="line"/>
+			<point x="387" y="675" type="line"/>
+		</contour>
+		<contour>
+			<point x="512" y="120" type="line"/>
+			<point x="800" y="120" type="line"/>
+			<point x="800" y="510" type="line"/>
+			<point x="512" y="510" type="line"/>
+		</contour>
+		<contour>
+			<point x="572" y="180" type="line"/>
+			<point x="572" y="286" type="line"/>
+			<point x="740" y="286" type="line"/>
+			<point x="740" y="180" type="line"/>
+		</contour>
+		<contour>
+			<point x="572" y="346" type="line"/>
+			<point x="572" y="450" type="line"/>
+			<point x="740" y="450" type="line"/>
+			<point x="740" y="346" type="line"/>
+		</contour>
+		<contour>
+			<point x="595" y="615" type="line"/>
+			<point x="800" y="615" type="line"/>
+			<point x="800" y="820" type="line"/>
+			<point x="740" y="820" type="line"/>
+			<point x="740" y="718" type="line"/>
+			<point x="621" y="836" type="line"/>
+			<point x="579" y="794" type="line"/>
+			<point x="697" y="675" type="line"/>
+			<point x="595" y="675" type="line"/>
+		</contour>
+		<contour>
+			<point x="338" y="229" type="line"/>
+			<point x="381" y="272" type="line"/>
+			<point x="262" y="390" type="line"/>
+			<point x="365" y="390" type="line"/>
+			<point x="365" y="450" type="line"/>
+			<point x="160" y="450" type="line"/>
+			<point x="160" y="245" type="line"/>
+			<point x="220" y="245" type="line"/>
+			<point x="220" y="348" type="line"/>
+		</contour>
+	</outline>
+</glyph>

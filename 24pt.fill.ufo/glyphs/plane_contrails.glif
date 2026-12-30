@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="plane_contrails" format="2">
+	<unicode hex="F2AC"/>
+	<advance width="960"/>
+	<outline>
+		<contour>
+			<point x="377" y="80" type="line"/>
+			<point x="560" y="264" type="line"/>
+			<point x="504" y="320" type="line"/>
+			<point x="320" y="137" type="line"/>
+		</contour>
+		<contour>
+			<point x="576" y="80" type="line"/>
+			<point x="740" y="244" type="line"/>
+			<point x="683" y="300" type="line"/>
+			<point x="520" y="137" type="line"/>
+		</contour>
+		<contour>
+			<point x="137" y="520" type="line"/>
+			<point x="300" y="683" type="line"/>
+			<point x="244" y="740" type="line"/>
+			<point x="80" y="576" type="line"/>
+		</contour>
+		<contour>
+			<point x="137" y="320" type="line"/>
+			<point x="320" y="504" type="line"/>
+			<point x="264" y="560" type="line"/>
+			<point x="80" y="377" type="line"/>
+		</contour>
+		<contour>
+			<point x="760" y="341" type="line"/>
+			<point x="816" y="401" type="line"/>
+			<point x="771" y="688" type="line"/>
+			<point x="862" y="778" type="line"/>
+			<point x="871" y="787"/>
+			<point x="880" y="810"/>
+			<point x="880" y="821" type="qcurve"/>
+			<point x="880" y="832"/>
+			<point x="871" y="854"/>
+			<point x="862" y="862" type="qcurve"/>
+			<point x="853" y="871"/>
+			<point x="831" y="880"/>
+			<point x="820" y="880" type="qcurve"/>
+			<point x="809" y="880"/>
+			<point x="787" y="871"/>
+			<point x="778" y="862" type="qcurve"/>
+			<point x="687" y="772" type="line"/>
+			<point x="400" y="817" type="line"/>
+			<point x="340" y="760" type="line"/>
+			<point x="579" y="665" type="line"/>
+			<point x="501" y="587" type="line"/>
+			<point x="407" y="606" type="line"/>
+			<point x="360" y="558" type="line"/>
+			<point x="487" y="488" type="line"/>
+			<point x="558" y="360" type="line"/>
+			<point x="605" y="408" type="line"/>
+			<point x="586" y="502" type="line"/>
+			<point x="664" y="580" type="line"/>
+		</contour>
+	</outline>
+</glyph>

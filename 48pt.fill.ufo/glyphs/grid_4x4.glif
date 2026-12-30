@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="grid_4x4" format="2">
+	<unicode hex="F016"/>
+	<advance width="960"/>
+	<outline>
+		<contour>
+			<point x="215" y="80" type="line"/>
+			<point x="275" y="80" type="line"/>
+			<point x="275" y="215" type="line"/>
+			<point x="450" y="215" type="line"/>
+			<point x="450" y="80" type="line"/>
+			<point x="510" y="80" type="line"/>
+			<point x="510" y="215" type="line"/>
+			<point x="685" y="215" type="line"/>
+			<point x="685" y="80" type="line"/>
+			<point x="745" y="80" type="line"/>
+			<point x="745" y="215" type="line"/>
+			<point x="880" y="215" type="line"/>
+			<point x="880" y="275" type="line"/>
+			<point x="745" y="275" type="line"/>
+			<point x="745" y="450" type="line"/>
+			<point x="880" y="450" type="line"/>
+			<point x="880" y="510" type="line"/>
+			<point x="745" y="510" type="line"/>
+			<point x="745" y="685" type="line"/>
+			<point x="880" y="685" type="line"/>
+			<point x="880" y="745" type="line"/>
+			<point x="745" y="745" type="line"/>
+			<point x="745" y="880" type="line"/>
+			<point x="685" y="880" type="line"/>
+			<point x="685" y="745" type="line"/>
+			<point x="510" y="745" type="line"/>
+			<point x="510" y="880" type="line"/>
+			<point x="450" y="880" type="line"/>
+			<point x="450" y="745" type="line"/>
+			<point x="275" y="745" type="line"/>
+			<point x="275" y="880" type="line"/>
+			<point x="215" y="880" type="line"/>
+			<point x="215" y="745" type="line"/>
+			<point x="80" y="745" type="line"/>
+			<point x="80" y="685" type="line"/>
+			<point x="215" y="685" type="line"/>
+			<point x="215" y="510" type="line"/>
+			<point x="80" y="510" type="line"/>
+			<point x="80" y="450" type="line"/>
+			<point x="215" y="450" type="line"/>
+			<point x="215" y="275" type="line"/>
+			<point x="80" y="275" type="line"/>
+			<point x="80" y="215" type="line"/>
+			<point x="215" y="215" type="line"/>
+		</contour>
+		<contour>
+			<point x="275" y="275" type="line"/>
+			<point x="275" y="450" type="line"/>
+			<point x="450" y="450" type="line"/>
+			<point x="450" y="275" type="line"/>
+		</contour>
+		<contour>
+			<point x="510" y="275" type="line"/>
+			<point x="510" y="450" type="line"/>
+			<point x="685" y="450" type="line"/>
+			<point x="685" y="275" type="line"/>
+		</contour>
+		<contour>
+			<point x="275" y="510" type="line"/>
+			<point x="275" y="685" type="line"/>
+			<point x="450" y="685" type="line"/>
+			<point x="450" y="510" type="line"/>
+		</contour>
+		<contour>
+			<point x="510" y="510" type="line"/>
+			<point x="510" y="685" type="line"/>
+			<point x="685" y="685" type="line"/>
+			<point x="685" y="510" type="line"/>
+		</contour>
+	</outline>
+</glyph>

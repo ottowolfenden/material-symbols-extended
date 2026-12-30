@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="chevron_left" format="2">
+	<unicode hex="E408"/>
+	<unicode hex="E5CB"/>
+	<advance width="960"/>
+	<outline>
+		<contour>
+			<point x="561" y="240" type="line"/>
+			<point x="604" y="283" type="line"/>
+			<point x="406" y="481" type="line"/>
+			<point x="604" y="679" type="line"/>
+			<point x="561" y="722" type="line"/>
+			<point x="320" y="481" type="line"/>
+		</contour>
+	</outline>
+</glyph>

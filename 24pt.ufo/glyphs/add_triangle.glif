@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="add_triangle" format="2">
+	<unicode hex="F48E"/>
+	<advance width="960"/>
+	<outline>
+		<contour>
+			<point x="40" y="160" type="line"/>
+			<point x="920" y="160" type="line"/>
+			<point x="480" y="920" type="line"/>
+		</contour>
+		<contour>
+			<point x="179" y="240" type="line"/>
+			<point x="480" y="760" type="line"/>
+			<point x="781" y="240" type="line"/>
+		</contour>
+		<contour>
+			<point x="440" y="300" type="line"/>
+			<point x="440" y="380" type="line"/>
+			<point x="360" y="380" type="line"/>
+			<point x="360" y="460" type="line"/>
+			<point x="440" y="460" type="line"/>
+			<point x="440" y="540" type="line"/>
+			<point x="520" y="540" type="line"/>
+			<point x="520" y="460" type="line"/>
+			<point x="600" y="460" type="line"/>
+			<point x="600" y="380" type="line"/>
+			<point x="520" y="380" type="line"/>
+			<point x="520" y="300" type="line"/>
+		</contour>
+		<contour>
+			<point x="480" y="420" type="line"/>
+			<point x="480" y="420" type="line"/>
+			<point x="480" y="420" type="line"/>
+		</contour>
+	</outline>
+</glyph>

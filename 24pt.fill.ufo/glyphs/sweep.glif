@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="sweep" format="2">
+	<unicode hex="E6AC"/>
+	<advance width="960"/>
+	<outline>
+		<contour>
+			<point x="400" y="240" type="line"/>
+			<point x="640" y="240" type="line"/>
+			<point x="640" y="320" type="line"/>
+			<point x="400" y="320" type="line"/>
+		</contour>
+		<contour>
+			<point x="242" y="240" type="line"/>
+			<point x="666" y="664" type="line"/>
+			<point x="609" y="721" type="line"/>
+			<point x="242" y="354" type="line"/>
+			<point x="71" y="525" type="line"/>
+			<point x="14" y="468" type="line"/>
+		</contour>
+		<contour>
+			<point x="560" y="400" type="line"/>
+			<point x="800" y="400" type="line"/>
+			<point x="800" y="480" type="line"/>
+			<point x="560" y="480" type="line"/>
+		</contour>
+		<contour>
+			<point x="720" y="560" type="line"/>
+			<point x="960" y="560" type="line"/>
+			<point x="960" y="640" type="line"/>
+			<point x="720" y="640" type="line"/>
+		</contour>
+	</outline>
+</glyph>

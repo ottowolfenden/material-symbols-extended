@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="zoom_in_map" format="2">
+	<unicode hex="EB2D"/>
+	<advance width="960"/>
+	<outline>
+		<contour>
+			<point x="143" y="100" type="line"/>
+			<point x="290" y="247" type="line"/>
+			<point x="290" y="120" type="line"/>
+			<point x="350" y="120" type="line"/>
+			<point x="350" y="350" type="line"/>
+			<point x="120" y="350" type="line"/>
+			<point x="120" y="290" type="line"/>
+			<point x="247" y="290" type="line"/>
+			<point x="100" y="143" type="line"/>
+		</contour>
+		<contour>
+			<point x="817" y="100" type="line"/>
+			<point x="860" y="143" type="line"/>
+			<point x="713" y="290" type="line"/>
+			<point x="840" y="290" type="line"/>
+			<point x="840" y="350" type="line"/>
+			<point x="610" y="350" type="line"/>
+			<point x="610" y="120" type="line"/>
+			<point x="670" y="120" type="line"/>
+			<point x="670" y="247" type="line"/>
+		</contour>
+		<contour>
+			<point x="120" y="610" type="line"/>
+			<point x="350" y="610" type="line"/>
+			<point x="350" y="840" type="line"/>
+			<point x="290" y="840" type="line"/>
+			<point x="290" y="713" type="line"/>
+			<point x="143" y="860" type="line"/>
+			<point x="100" y="817" type="line"/>
+			<point x="247" y="670" type="line"/>
+			<point x="120" y="670" type="line"/>
+		</contour>
+		<contour>
+			<point x="610" y="610" type="line"/>
+			<point x="840" y="610" type="line"/>
+			<point x="840" y="670" type="line"/>
+			<point x="713" y="670" type="line"/>
+			<point x="861" y="818" type="line"/>
+			<point x="818" y="861" type="line"/>
+			<point x="670" y="713" type="line"/>
+			<point x="670" y="840" type="line"/>
+			<point x="610" y="840" type="line"/>
+		</contour>
+	</outline>
+</glyph>

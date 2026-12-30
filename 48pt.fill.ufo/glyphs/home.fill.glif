@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="home.fill" format="2">
+	<advance width="960"/>
+	<outline>
+		<contour>
+			<point x="160" y="120" type="line"/>
+			<point x="400" y="120" type="line"/>
+			<point x="400" y="400" type="line"/>
+			<point x="560" y="400" type="line"/>
+			<point x="560" y="120" type="line"/>
+			<point x="800" y="120" type="line"/>
+			<point x="800" y="600" type="line"/>
+			<point x="480" y="840" type="line"/>
+			<point x="160" y="600" type="line"/>
+		</contour>
+	</outline>
+</glyph>

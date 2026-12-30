@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="equalizer" format="2">
+	<unicode hex="E01D"/>
+	<advance width="960"/>
+	<outline>
+		<contour>
+			<point x="160" y="160" type="line"/>
+			<point x="300" y="160" type="line"/>
+			<point x="300" y="480" type="line"/>
+			<point x="160" y="480" type="line"/>
+		</contour>
+		<contour>
+			<point x="410" y="160" type="line"/>
+			<point x="550" y="160" type="line"/>
+			<point x="550" y="800" type="line"/>
+			<point x="410" y="800" type="line"/>
+		</contour>
+		<contour>
+			<point x="660" y="160" type="line"/>
+			<point x="800" y="160" type="line"/>
+			<point x="800" y="600" type="line"/>
+			<point x="660" y="600" type="line"/>
+		</contour>
+	</outline>
+</glyph>

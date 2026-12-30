@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="select_check_box" format="2">
+	<unicode hex="F1FE"/>
+	<advance width="960"/>
+	<outline>
+		<contour>
+			<point x="200" y="120" type="qcurve"/>
+			<point x="760" y="120" type="line"/>
+			<point x="793" y="120"/>
+			<point x="840" y="167"/>
+			<point x="840" y="200" type="qcurve"/>
+			<point x="840" y="546" type="line"/>
+			<point x="760" y="466" type="line"/>
+			<point x="760" y="200" type="line"/>
+			<point x="760" y="200"/>
+			<point x="760" y="200"/>
+			<point x="760" y="200" type="qcurve"/>
+			<point x="200" y="200" type="line"/>
+			<point x="200" y="200"/>
+			<point x="200" y="200"/>
+			<point x="200" y="200" type="qcurve"/>
+			<point x="200" y="760" type="line"/>
+			<point x="200" y="760"/>
+			<point x="200" y="760"/>
+			<point x="200" y="760" type="qcurve"/>
+			<point x="715" y="760" type="line"/>
+			<point x="715" y="760"/>
+			<point x="715" y="760"/>
+			<point x="715" y="760" type="qcurve"/>
+			<point x="789" y="834" type="line"/>
+			<point x="782" y="837"/>
+			<point x="768" y="840"/>
+			<point x="760" y="840" type="qcurve"/>
+			<point x="200" y="840" type="line"/>
+			<point x="167" y="840"/>
+			<point x="120" y="793"/>
+			<point x="120" y="760" type="qcurve"/>
+			<point x="120" y="200" type="line"/>
+			<point x="120" y="167"/>
+			<point x="167" y="120"/>
+		</contour>
+		<contour>
+			<point x="461" y="280" type="line"/>
+			<point x="885" y="704" type="line"/>
+			<point x="828" y="759" type="line"/>
+			<point x="461" y="392" type="line"/>
+			<point x="291" y="562" type="line"/>
+			<point x="235" y="506" type="line"/>
+		</contour>
+	</outline>
+</glyph>

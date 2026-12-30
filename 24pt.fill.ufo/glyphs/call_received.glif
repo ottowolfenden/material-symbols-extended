@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="call_received" format="2">
+	<unicode hex="E0B5"/>
+	<advance width="960"/>
+	<outline>
+		<contour>
+			<point x="200" y="200" type="line"/>
+			<point x="600" y="200" type="line"/>
+			<point x="600" y="280" type="line"/>
+			<point x="336" y="280" type="line"/>
+			<point x="800" y="744" type="line"/>
+			<point x="744" y="800" type="line"/>
+			<point x="280" y="336" type="line"/>
+			<point x="280" y="600" type="line"/>
+			<point x="200" y="600" type="line"/>
+		</contour>
+	</outline>
+</glyph>

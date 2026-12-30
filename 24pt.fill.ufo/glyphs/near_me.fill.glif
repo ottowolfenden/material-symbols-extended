@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="near_me.fill" format="2">
+	<advance width="960"/>
+	<outline>
+		<contour>
+			<point x="516" y="120" type="line"/>
+			<point x="572" y="120" type="line"/>
+			<point x="840" y="840" type="line"/>
+			<point x="120" y="572" type="line"/>
+			<point x="120" y="516" type="line"/>
+			<point x="402" y="402" type="line"/>
+		</contour>
+	</outline>
+</glyph>

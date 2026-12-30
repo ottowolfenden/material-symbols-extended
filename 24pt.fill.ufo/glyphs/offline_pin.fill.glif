@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="offline_pin.fill" format="2">
+	<advance width="960"/>
+	<outline>
+		<contour>
+			<point x="320" y="280" type="line"/>
+			<point x="320" y="360" type="line"/>
+			<point x="640" y="360" type="line"/>
+			<point x="640" y="280" type="line"/>
+		</contour>
+		<contour>
+			<point x="438" y="400" type="line"/>
+			<point x="296" y="542" type="line"/>
+			<point x="352" y="598" type="line"/>
+			<point x="438" y="512" type="line"/>
+			<point x="607" y="681" type="line"/>
+			<point x="664" y="626" type="line"/>
+		</contour>
+		<contour>
+			<point x="480" y="80" type="qcurve"/>
+			<point x="563" y="80"/>
+			<point x="709" y="143"/>
+			<point x="817" y="251"/>
+			<point x="880" y="397"/>
+			<point x="880" y="480" type="qcurve"/>
+			<point x="880" y="563"/>
+			<point x="817" y="709"/>
+			<point x="709" y="817"/>
+			<point x="563" y="880"/>
+			<point x="480" y="880" type="qcurve"/>
+			<point x="397" y="880"/>
+			<point x="251" y="817"/>
+			<point x="143" y="709"/>
+			<point x="80" y="563"/>
+			<point x="80" y="480" type="qcurve"/>
+			<point x="80" y="397"/>
+			<point x="143" y="251"/>
+			<point x="251" y="143"/>
+			<point x="397" y="80"/>
+		</contour>
+	</outline>
+</glyph>

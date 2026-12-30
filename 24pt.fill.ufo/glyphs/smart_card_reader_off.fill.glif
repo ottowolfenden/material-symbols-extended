@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="smart_card_reader_off.fill" format="2">
+	<advance width="960"/>
+	<outline>
+		<contour>
+			<point x="819" y="80" type="line"/>
+			<point x="876" y="137" type="line"/>
+			<point x="84" y="928" type="line"/>
+			<point x="28" y="872" type="line"/>
+			<point x="200" y="700" type="line"/>
+			<point x="200" y="392" type="line"/>
+			<point x="507" y="392" type="line"/>
+			<point x="567" y="332" type="line"/>
+			<point x="160" y="332" type="line"/>
+			<point x="127" y="332"/>
+			<point x="80" y="285"/>
+			<point x="80" y="252" type="qcurve"/>
+			<point x="80" y="132" type="line"/>
+			<point x="767" y="132" type="line"/>
+		</contour>
+		<contour>
+			<point x="280" y="932" type="line"/>
+			<point x="262" y="932"/>
+			<point x="231" y="918"/>
+			<point x="220" y="905" type="qcurve"/>
+			<point x="485" y="639" type="line"/>
+			<point x="493" y="662"/>
+			<point x="534" y="692"/>
+			<point x="560" y="692" type="qcurve"/>
+			<point x="593" y="692"/>
+			<point x="640" y="646"/>
+			<point x="640" y="613" type="qcurve"/>
+			<point x="640" y="587"/>
+			<point x="610" y="546"/>
+			<point x="587" y="538" type="qcurve"/>
+			<point x="732" y="392" type="line"/>
+			<point x="760" y="392" type="line"/>
+			<point x="760" y="852" type="line"/>
+			<point x="760" y="885"/>
+			<point x="713" y="932"/>
+			<point x="680" y="932" type="qcurve"/>
+		</contour>
+		<contour>
+			<point x="320" y="450" type="line"/>
+			<point x="320" y="580" type="line"/>
+			<point x="410" y="490" type="line"/>
+			<point x="397" y="471"/>
+			<point x="363" y="450"/>
+			<point x="343" y="450" type="qcurve"/>
+		</contour>
+	</outline>
+</glyph>

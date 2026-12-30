@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="android_cell_dual_5_bar" format="2">
+	<unicode hex="EF0A"/>
+	<advance width="960"/>
+	<outline>
+		<contour>
+			<point x="40" y="400" type="line"/>
+			<point x="160" y="400" type="line"/>
+			<point x="160" y="580" type="line"/>
+			<point x="40" y="580" type="line"/>
+		</contour>
+		<contour>
+			<point x="230" y="400" type="line"/>
+			<point x="350" y="400" type="line"/>
+			<point x="350" y="640" type="line"/>
+			<point x="230" y="640" type="line"/>
+		</contour>
+		<contour>
+			<point x="420" y="400" type="line"/>
+			<point x="540" y="400" type="line"/>
+			<point x="540" y="680" type="line"/>
+			<point x="420" y="680" type="line"/>
+		</contour>
+		<contour>
+			<point x="610" y="400" type="line"/>
+			<point x="730" y="400" type="line"/>
+			<point x="730" y="720" type="line"/>
+			<point x="610" y="720" type="line"/>
+		</contour>
+		<contour>
+			<point x="800" y="400" type="line"/>
+			<point x="920" y="400" type="line"/>
+			<point x="920" y="800" type="line"/>
+			<point x="800" y="800" type="line"/>
+		</contour>
+		<contour>
+			<point x="40" y="160" type="line"/>
+			<point x="160" y="160" type="line"/>
+			<point x="160" y="320" type="line"/>
+			<point x="40" y="320" type="line"/>
+		</contour>
+		<contour>
+			<point x="230" y="160" type="line"/>
+			<point x="350" y="160" type="line"/>
+			<point x="350" y="320" type="line"/>
+			<point x="230" y="320" type="line"/>
+		</contour>
+		<contour>
+			<point x="420" y="160" type="line"/>
+			<point x="540" y="160" type="line"/>
+			<point x="540" y="320" type="line"/>
+			<point x="420" y="320" type="line"/>
+		</contour>
+		<contour>
+			<point x="610" y="160" type="line"/>
+			<point x="730" y="160" type="line"/>
+			<point x="730" y="320" type="line"/>
+			<point x="610" y="320" type="line"/>
+		</contour>
+		<contour>
+			<point x="800" y="160" type="line"/>
+			<point x="920" y="160" type="line"/>
+			<point x="920" y="320" type="line"/>
+			<point x="800" y="320" type="line"/>
+		</contour>
+	</outline>
+</glyph>

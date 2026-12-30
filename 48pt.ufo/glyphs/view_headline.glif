@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="view_headline" format="2">
+	<unicode hex="E8EE"/>
+	<advance width="960"/>
+	<outline>
+		<contour>
+			<point x="160" y="372" type="line"/>
+			<point x="800" y="372" type="line"/>
+			<point x="800" y="432" type="line"/>
+			<point x="160" y="432" type="line"/>
+		</contour>
+		<contour>
+			<point x="160" y="212" type="line"/>
+			<point x="800" y="212" type="line"/>
+			<point x="800" y="272" type="line"/>
+			<point x="160" y="272" type="line"/>
+		</contour>
+		<contour>
+			<point x="160" y="528" type="line"/>
+			<point x="800" y="528" type="line"/>
+			<point x="800" y="588" type="line"/>
+			<point x="160" y="588" type="line"/>
+		</contour>
+		<contour>
+			<point x="160" y="688" type="line"/>
+			<point x="800" y="688" type="line"/>
+			<point x="800" y="748" type="line"/>
+			<point x="160" y="748" type="line"/>
+		</contour>
+	</outline>
+</glyph>

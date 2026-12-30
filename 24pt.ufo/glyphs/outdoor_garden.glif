@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="outdoor_garden" format="2">
+	<unicode hex="E205"/>
+	<advance width="960"/>
+	<outline>
+		<contour>
+			<point x="80" y="120" type="line"/>
+			<point x="880" y="120" type="line"/>
+			<point x="880" y="720" type="line"/>
+			<point x="720" y="840" type="line"/>
+			<point x="600" y="750" type="line"/>
+			<point x="480" y="840" type="line"/>
+			<point x="360" y="750" type="line"/>
+			<point x="240" y="840" type="line"/>
+			<point x="80" y="720" type="line"/>
+		</contour>
+		<contour>
+			<point x="160" y="200" type="line"/>
+			<point x="160" y="680" type="line"/>
+			<point x="240" y="740" type="line"/>
+			<point x="320" y="680" type="line"/>
+			<point x="320" y="200" type="line"/>
+		</contour>
+		<contour>
+			<point x="400" y="200" type="line"/>
+			<point x="400" y="680" type="line"/>
+			<point x="480" y="740" type="line"/>
+			<point x="560" y="680" type="line"/>
+			<point x="560" y="200" type="line"/>
+		</contour>
+		<contour>
+			<point x="640" y="200" type="line"/>
+			<point x="640" y="680" type="line"/>
+			<point x="720" y="740" type="line"/>
+			<point x="800" y="680" type="line"/>
+			<point x="800" y="200" type="line"/>
+		</contour>
+	</outline>
+</glyph>

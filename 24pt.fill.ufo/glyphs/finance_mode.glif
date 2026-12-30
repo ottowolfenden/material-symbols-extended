@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="finance_mode" format="2">
+	<unicode hex="EF92"/>
+	<advance width="960"/>
+	<outline>
+		<contour>
+			<point x="320" y="414" type="line"/>
+			<point x="380" y="470" type="line"/>
+			<point x="440" y="414" type="line"/>
+			<point x="440" y="720" type="line"/>
+			<point x="320" y="720" type="line"/>
+		</contour>
+		<contour>
+			<point x="520" y="354" type="line"/>
+			<point x="640" y="474" type="line"/>
+			<point x="640" y="880" type="line"/>
+			<point x="520" y="880" type="line"/>
+		</contour>
+		<contour>
+			<point x="120" y="216" type="line"/>
+			<point x="240" y="336" type="line"/>
+			<point x="240" y="560" type="line"/>
+			<point x="120" y="560" type="line"/>
+		</contour>
+		<contour>
+			<point x="120" y="118" type="line"/>
+			<point x="232" y="118" type="line"/>
+			<point x="382" y="268" type="line"/>
+			<point x="524" y="146" type="line"/>
+			<point x="800" y="422" type="line"/>
+			<point x="800" y="358" type="line"/>
+			<point x="880" y="358" type="line"/>
+			<point x="880" y="558" type="line"/>
+			<point x="680" y="558" type="line"/>
+			<point x="680" y="478" type="line"/>
+			<point x="744" y="478" type="line"/>
+			<point x="520" y="254" type="line"/>
+			<point x="378" y="376" type="line"/>
+		</contour>
+	</outline>
+</glyph>

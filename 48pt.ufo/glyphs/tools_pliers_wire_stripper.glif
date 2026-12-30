@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="tools_pliers_wire_stripper" format="2">
+	<unicode hex="E2AA"/>
+	<advance width="960"/>
+	<outline>
+		<contour>
+			<point x="281" y="42" type="qcurve"/>
+			<point x="316" y="53"/>
+			<point x="363" y="122"/>
+			<point x="363" y="161" type="qcurve"/>
+			<point x="363" y="188"/>
+			<point x="346" y="248"/>
+			<point x="346" y="286" type="qcurve"/>
+			<point x="346" y="345"/>
+			<point x="409" y="462"/>
+			<point x="480" y="500" type="qcurve"/>
+			<point x="552" y="462"/>
+			<point x="614" y="345"/>
+			<point x="614" y="287" type="qcurve"/>
+			<point x="614" y="247"/>
+			<point x="597" y="188"/>
+			<point x="598" y="160" type="qcurve"/>
+			<point x="599" y="122"/>
+			<point x="644" y="56"/>
+			<point x="679" y="42" type="qcurve"/>
+			<point x="696" y="82"/>
+			<point x="714" y="195"/>
+			<point x="714" y="257" type="qcurve"/>
+			<point x="714" y="342"/>
+			<point x="678" y="473"/>
+			<point x="640" y="520" type="qcurve"/>
+			<point x="640" y="720" type="line"/>
+			<point x="520" y="920" type="line"/>
+			<point x="440" y="920" type="line"/>
+			<point x="320" y="720" type="line"/>
+			<point x="320" y="520" type="line"/>
+			<point x="283" y="473"/>
+			<point x="246" y="340"/>
+			<point x="246" y="252" type="qcurve"/>
+			<point x="247" y="188"/>
+			<point x="264" y="79"/>
+		</contour>
+		<contour>
+			<point x="463" y="640"/>
+			<point x="497" y="640"/>
+			<point x="520" y="663"/>
+			<point x="520" y="680" type="qcurve"/>
+			<point x="520" y="691"/>
+			<point x="510" y="709"/>
+			<point x="500" y="714" type="qcurve"/>
+			<point x="500" y="837" type="line"/>
+			<point x="580" y="704" type="line"/>
+			<point x="580" y="580" type="line"/>
+			<point x="380" y="580" type="line"/>
+			<point x="380" y="704" type="line"/>
+			<point x="460" y="837" type="line"/>
+			<point x="460" y="714" type="line"/>
+			<point x="451" y="709"/>
+			<point x="440" y="691"/>
+			<point x="440" y="680" type="qcurve"/>
+			<point x="440" y="663"/>
+		</contour>
+		<contour>
+			<point x="500" y="837" type="line"/>
+			<point x="500" y="837" type="line"/>
+			<point x="500" y="837" type="line"/>
+			<point x="460" y="837" type="line"/>
+			<point x="460" y="837" type="line"/>
+			<point x="460" y="837" type="line"/>
+		</contour>
+		<contour>
+			<point x="460" y="837" type="line"/>
+			<point x="500" y="837" type="line"/>
+			<point x="500" y="837" type="line"/>
+			<point x="460" y="837" type="line"/>
+		</contour>
+	</outline>
+</glyph>

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="spellcheck" format="2">
+	<unicode hex="E8CE"/>
+	<advance width="960"/>
+	<outline>
+		<contour>
+			<point x="563" y="80" type="line"/>
+			<point x="845" y="362" type="line"/>
+			<point x="803" y="404" type="line"/>
+			<point x="563" y="164" type="line"/>
+			<point x="446" y="281" type="line"/>
+			<point x="404" y="239" type="line"/>
+		</contour>
+		<contour>
+			<point x="120" y="312" type="line"/>
+			<point x="184" y="312" type="line"/>
+			<point x="238" y="454" type="line"/>
+			<point x="465" y="454" type="line"/>
+			<point x="519" y="312" type="line"/>
+			<point x="586" y="312" type="line"/>
+			<point x="386" y="839" type="line"/>
+			<point x="320" y="839" type="line"/>
+		</contour>
+		<contour>
+			<point x="257" y="512" type="line"/>
+			<point x="349" y="766" type="line"/>
+			<point x="354" y="766" type="line"/>
+			<point x="446" y="512" type="line"/>
+		</contour>
+	</outline>
+</glyph>

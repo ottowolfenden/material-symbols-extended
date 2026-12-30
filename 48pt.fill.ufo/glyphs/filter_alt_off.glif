@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="filter_alt_off" format="2">
+	<unicode hex="EB32"/>
+	<advance width="960"/>
+	<outline>
+		<contour>
+			<point x="580" y="465" type="line"/>
+			<point x="799" y="745" type="line"/>
+			<point x="813" y="762"/>
+			<point x="793" y="800"/>
+			<point x="772" y="800" type="qcurve"/>
+			<point x="245" y="800" type="line"/>
+			<point x="305" y="740" type="line"/>
+			<point x="720" y="740" type="line"/>
+			<point x="537" y="508" type="line"/>
+		</contour>
+		<contour>
+			<point x="813" y="61" type="line"/>
+			<point x="856" y="104" type="line"/>
+			<point x="104" y="856" type="line"/>
+			<point x="61" y="813" type="line"/>
+			<point x="400" y="474" type="line"/>
+			<point x="400" y="200" type="line"/>
+			<point x="400" y="183"/>
+			<point x="423" y="160"/>
+			<point x="440" y="160" type="qcurve"/>
+			<point x="520" y="160" type="line"/>
+			<point x="537" y="160"/>
+			<point x="560" y="183"/>
+			<point x="560" y="200" type="qcurve"/>
+			<point x="560" y="314" type="line"/>
+		</contour>
+		<contour>
+			<point x="305" y="740" type="line"/>
+			<point x="537" y="508" type="line"/>
+			<point x="720" y="740" type="line"/>
+		</contour>
+	</outline>
+</glyph>

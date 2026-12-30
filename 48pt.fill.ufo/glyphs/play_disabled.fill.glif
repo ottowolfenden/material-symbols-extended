@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="play_disabled.fill" format="2">
+	<advance width="960"/>
+	<outline>
+		<contour>
+			<point x="635" y="396" type="line"/>
+			<point x="772" y="483" type="line"/>
+			<point x="332" y="763" type="line"/>
+			<point x="332" y="692" type="line"/>
+		</contour>
+		<contour>
+			<point x="793" y="69" type="line"/>
+			<point x="836" y="111" type="line"/>
+			<point x="112" y="835" type="line"/>
+			<point x="70" y="793" type="line"/>
+			<point x="332" y="530" type="line"/>
+			<point x="332" y="203" type="line"/>
+			<point x="532" y="330" type="line"/>
+		</contour>
+	</outline>
+</glyph>

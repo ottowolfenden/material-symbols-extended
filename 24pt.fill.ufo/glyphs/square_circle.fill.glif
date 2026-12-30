@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="square_circle.fill" format="2">
+	<advance width="960"/>
+	<outline>
+		<contour>
+			<point x="397" y="80"/>
+			<point x="563" y="80"/>
+			<point x="709" y="143"/>
+			<point x="817" y="251"/>
+			<point x="880" y="397"/>
+			<point x="880" y="563"/>
+			<point x="817" y="709"/>
+			<point x="709" y="817"/>
+			<point x="563" y="880"/>
+			<point x="397" y="880"/>
+			<point x="251" y="817"/>
+			<point x="143" y="709"/>
+			<point x="80" y="563"/>
+			<point x="80" y="397"/>
+			<point x="143" y="251"/>
+			<point x="251" y="143"/>
+		</contour>
+		<contour>
+			<point x="300" y="300" type="line"/>
+			<point x="300" y="660" type="line"/>
+			<point x="660" y="660" type="line"/>
+			<point x="660" y="300" type="line"/>
+		</contour>
+		<contour>
+			<point x="380" y="380" type="line"/>
+			<point x="580" y="380" type="line"/>
+			<point x="580" y="580" type="line"/>
+			<point x="380" y="580" type="line"/>
+		</contour>
+	</outline>
+</glyph>

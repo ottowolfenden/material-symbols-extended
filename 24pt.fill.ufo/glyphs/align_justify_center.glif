@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="align_justify_center" format="2">
+	<unicode hex="F792"/>
+	<advance width="960"/>
+	<outline>
+		<contour>
+			<point x="440" y="80" type="line"/>
+			<point x="520" y="80" type="line"/>
+			<point x="520" y="880" type="line"/>
+			<point x="440" y="880" type="line"/>
+		</contour>
+		<contour>
+			<point x="600" y="280" type="line"/>
+			<point x="720" y="280" type="line"/>
+			<point x="720" y="680" type="line"/>
+			<point x="600" y="680" type="line"/>
+		</contour>
+		<contour>
+			<point x="240" y="280" type="line"/>
+			<point x="360" y="280" type="line"/>
+			<point x="360" y="680" type="line"/>
+			<point x="240" y="680" type="line"/>
+		</contour>
+	</outline>
+</glyph>

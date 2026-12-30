@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="tools_phillips.fill" format="2">
+	<advance width="960"/>
+	<outline>
+		<contour>
+			<point x="280" y="120" type="line"/>
+			<point x="680" y="120" type="line"/>
+			<point x="680" y="200" type="line"/>
+			<point x="280" y="200" type="line"/>
+		</contour>
+		<contour>
+			<point x="280" y="240" type="line"/>
+			<point x="680" y="240" type="line"/>
+			<point x="680" y="640" type="line"/>
+			<point x="530" y="840" type="line"/>
+			<point x="430" y="840" type="line"/>
+			<point x="280" y="640" type="line"/>
+		</contour>
+		<contour>
+			<point x="360" y="520" type="line"/>
+			<point x="360" y="613" type="line"/>
+			<point x="440" y="720" type="line"/>
+			<point x="440" y="600" type="line"/>
+		</contour>
+		<contour>
+			<point x="600" y="520" type="line"/>
+			<point x="520" y="600" type="line"/>
+			<point x="520" y="720" type="line"/>
+			<point x="600" y="613" type="line"/>
+		</contour>
+	</outline>
+</glyph>

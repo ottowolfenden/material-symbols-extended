@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="bookmark_check" format="2">
+	<unicode hex="F457"/>
+	<advance width="960"/>
+	<outline>
+		<contour>
+			<point x="438" y="400" type="line"/>
+			<point x="324" y="513" type="line"/>
+			<point x="381" y="570" type="line"/>
+			<point x="438" y="513" type="line"/>
+			<point x="579" y="654" type="line"/>
+			<point x="636" y="598" type="line"/>
+		</contour>
+		<contour>
+			<point x="200" y="120" type="line"/>
+			<point x="480" y="240" type="line"/>
+			<point x="760" y="120" type="line"/>
+			<point x="760" y="760" type="line"/>
+			<point x="760" y="793"/>
+			<point x="713" y="840"/>
+			<point x="680" y="840" type="qcurve"/>
+			<point x="280" y="840" type="line"/>
+			<point x="247" y="840"/>
+			<point x="200" y="793"/>
+			<point x="200" y="760" type="qcurve"/>
+		</contour>
+		<contour>
+			<point x="280" y="242" type="line"/>
+			<point x="280" y="760" type="line"/>
+			<point x="280" y="760"/>
+			<point x="280" y="760"/>
+			<point x="280" y="760" type="qcurve"/>
+			<point x="680" y="760" type="line"/>
+			<point x="680" y="760"/>
+			<point x="680" y="760"/>
+			<point x="680" y="760" type="qcurve"/>
+			<point x="680" y="242" type="line"/>
+			<point x="480" y="328" type="line"/>
+		</contour>
+		<contour>
+			<point x="280" y="242" type="line"/>
+			<point x="480" y="328" type="line"/>
+			<point x="680" y="242" type="line"/>
+			<point x="680" y="760" type="line"/>
+			<point x="680" y="760"/>
+			<point x="680" y="760"/>
+			<point x="680" y="760" type="qcurve"/>
+			<point x="280" y="760" type="line"/>
+			<point x="280" y="760"/>
+			<point x="280" y="760"/>
+			<point x="280" y="760" type="qcurve"/>
+		</contour>
+	</outline>
+</glyph>

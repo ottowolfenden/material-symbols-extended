@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="forest.fill" format="2">
+	<advance width="960"/>
+	<outline>
+		<contour>
+			<point x="520" y="80" type="line"/>
+			<point x="680" y="80" type="line"/>
+			<point x="680" y="200" type="line"/>
+			<point x="520" y="200" type="line"/>
+		</contour>
+		<contour>
+			<point x="280" y="80" type="line"/>
+			<point x="440" y="80" type="line"/>
+			<point x="440" y="240" type="line"/>
+			<point x="721" y="240" type="line"/>
+			<point x="566" y="480" type="line"/>
+			<point x="640" y="480" type="line"/>
+			<point x="360" y="880" type="line"/>
+			<point x="80" y="480" type="line"/>
+			<point x="154" y="480" type="line"/>
+			<point x="0" y="240" type="line"/>
+			<point x="280" y="240" type="line"/>
+		</contour>
+		<contour>
+			<point x="770" y="240" type="line"/>
+			<point x="960" y="240" type="line"/>
+			<point x="806" y="480" type="line"/>
+			<point x="880" y="480" type="line"/>
+			<point x="600" y="880" type="line"/>
+			<point x="505" y="743" type="line"/>
+			<point x="717" y="440" type="line"/>
+			<point x="640" y="440" type="line"/>
+		</contour>
+	</outline>
+</glyph>

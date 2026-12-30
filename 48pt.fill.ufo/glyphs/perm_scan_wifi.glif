@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="perm_scan_wifi" format="2">
+	<unicode hex="E8A9"/>
+	<advance width="960"/>
+	<outline>
+		<contour>
+			<point x="480" y="120" type="line"/>
+			<point x="960" y="600" type="line"/>
+			<point x="861" y="694"/>
+			<point x="617" y="800"/>
+			<point x="343" y="800"/>
+			<point x="99" y="694"/>
+			<point x="0" y="600" type="qcurve"/>
+		</contour>
+		<contour>
+			<point x="480" y="202" type="line"/>
+			<point x="88" y="594" type="line"/>
+			<point x="175" y="662"/>
+			<point x="370" y="740"/>
+			<point x="480" y="740" type="qcurve"/>
+			<point x="590" y="740"/>
+			<point x="785" y="662"/>
+			<point x="872" y="594" type="qcurve"/>
+		</contour>
+		<contour>
+			<point x="450" y="345" type="line"/>
+			<point x="450" y="565" type="line"/>
+			<point x="510" y="565" type="line"/>
+			<point x="510" y="345" type="line"/>
+		</contour>
+		<contour>
+			<point x="492" y="615"/>
+			<point x="468" y="615"/>
+			<point x="450" y="633"/>
+			<point x="450" y="657"/>
+			<point x="468" y="675"/>
+			<point x="492" y="675"/>
+			<point x="510" y="657"/>
+			<point x="510" y="633"/>
+		</contour>
+		<contour>
+			<point x="480" y="202" type="line"/>
+			<point x="872" y="594" type="line"/>
+			<point x="785" y="662"/>
+			<point x="590" y="740"/>
+			<point x="480" y="740" type="qcurve"/>
+			<point x="370" y="740"/>
+			<point x="175" y="662"/>
+			<point x="88" y="594" type="qcurve"/>
+		</contour>
+	</outline>
+</glyph>

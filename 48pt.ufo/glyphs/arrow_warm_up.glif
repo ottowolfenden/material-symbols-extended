@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="arrow_warm_up" format="2">
+	<unicode hex="F4B5"/>
+	<advance width="960"/>
+	<outline>
+		<contour>
+			<point x="450" y="766" type="line"/>
+			<point x="450" y="460" type="line"/>
+			<point x="510" y="460" type="line"/>
+			<point x="510" y="766" type="line"/>
+			<point x="718" y="558" type="line"/>
+			<point x="760" y="600" type="line"/>
+			<point x="480" y="880" type="line"/>
+			<point x="200" y="600" type="line"/>
+			<point x="242" y="558" type="line"/>
+		</contour>
+		<contour>
+			<point x="450" y="260" type="line"/>
+			<point x="510" y="260" type="line"/>
+			<point x="510" y="400" type="line"/>
+			<point x="450" y="400" type="line"/>
+		</contour>
+		<contour>
+			<point x="450" y="80" type="line"/>
+			<point x="510" y="80" type="line"/>
+			<point x="510" y="200" type="line"/>
+			<point x="450" y="200" type="line"/>
+		</contour>
+	</outline>
+</glyph>

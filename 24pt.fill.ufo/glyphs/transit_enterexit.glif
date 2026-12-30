@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="transit_enterexit" format="2">
+	<unicode hex="E579"/>
+	<advance width="960"/>
+	<outline>
+		<contour>
+			<point x="240" y="240" type="line"/>
+			<point x="640" y="240" type="line"/>
+			<point x="640" y="360" type="line"/>
+			<point x="446" y="360" type="line"/>
+			<point x="720" y="634" type="line"/>
+			<point x="632" y="722" type="line"/>
+			<point x="360" y="450" type="line"/>
+			<point x="360" y="640" type="line"/>
+			<point x="240" y="640" type="line"/>
+		</contour>
+	</outline>
+</glyph>

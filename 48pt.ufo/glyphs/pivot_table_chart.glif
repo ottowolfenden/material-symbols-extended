@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="pivot_table_chart" format="2">
+	<unicode hex="E9CE"/>
+	<advance width="960"/>
+	<outline>
+		<contour>
+			<point x="380" y="640" type="line"/>
+			<point x="840" y="640" type="line"/>
+			<point x="840" y="780" type="line"/>
+			<point x="840" y="804"/>
+			<point x="804" y="840"/>
+			<point x="780" y="840" type="qcurve"/>
+			<point x="380" y="840" type="line"/>
+		</contour>
+		<contour>
+			<point x="180" y="120" type="qcurve"/>
+			<point x="320" y="120" type="line"/>
+			<point x="320" y="580" type="line"/>
+			<point x="120" y="580" type="line"/>
+			<point x="120" y="180" type="line"/>
+			<point x="120" y="156"/>
+			<point x="156" y="120"/>
+		</contour>
+		<contour>
+			<point x="120" y="640" type="line"/>
+			<point x="320" y="640" type="line"/>
+			<point x="320" y="840" type="line"/>
+			<point x="180" y="840" type="line"/>
+			<point x="156" y="840"/>
+			<point x="120" y="804"/>
+			<point x="120" y="780" type="qcurve"/>
+		</contour>
+		<contour>
+			<point x="515" y="80" type="line"/>
+			<point x="558" y="123" type="line"/>
+			<point x="477" y="204" type="line"/>
+			<point x="599" y="204" type="line"/>
+			<point x="664" y="204"/>
+			<point x="756" y="295"/>
+			<point x="756" y="361" type="qcurve"/>
+			<point x="756" y="483" type="line"/>
+			<point x="837" y="402" type="line"/>
+			<point x="880" y="445" type="line"/>
+			<point x="726" y="599" type="line"/>
+			<point x="572" y="445" type="line"/>
+			<point x="615" y="402" type="line"/>
+			<point x="696" y="483" type="line"/>
+			<point x="696" y="361" type="line"/>
+			<point x="696" y="319"/>
+			<point x="641" y="264"/>
+			<point x="599" y="264" type="qcurve"/>
+			<point x="477" y="264" type="line"/>
+			<point x="558" y="345" type="line"/>
+			<point x="515" y="388" type="line"/>
+			<point x="361" y="234" type="line"/>
+		</contour>
+	</outline>
+</glyph>

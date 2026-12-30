@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="timer_2" format="2">
+	<unicode hex="F2AE"/>
+	<advance width="960"/>
+	<outline>
+		<contour>
+			<point x="330" y="200" type="line"/>
+			<point x="670" y="200" type="line"/>
+			<point x="670" y="280" type="line"/>
+			<point x="410" y="280" type="line"/>
+			<point x="410" y="440" type="line"/>
+			<point x="410" y="440"/>
+			<point x="410" y="440"/>
+			<point x="410" y="440" type="qcurve"/>
+			<point x="580" y="440" type="line"/>
+			<point x="616" y="440"/>
+			<point x="670" y="494"/>
+			<point x="670" y="530" type="qcurve"/>
+			<point x="670" y="670" type="line"/>
+			<point x="670" y="706"/>
+			<point x="616" y="760"/>
+			<point x="580" y="760" type="qcurve"/>
+			<point x="330" y="760" type="line"/>
+			<point x="330" y="680" type="line"/>
+			<point x="590" y="680" type="line"/>
+			<point x="590" y="680"/>
+			<point x="590" y="680"/>
+			<point x="590" y="680" type="qcurve"/>
+			<point x="590" y="520" type="line"/>
+			<point x="590" y="520"/>
+			<point x="590" y="520"/>
+			<point x="590" y="520" type="qcurve"/>
+			<point x="420" y="520" type="line"/>
+			<point x="384" y="520"/>
+			<point x="330" y="466"/>
+			<point x="330" y="430" type="qcurve"/>
+		</contour>
+	</outline>
+</glyph>

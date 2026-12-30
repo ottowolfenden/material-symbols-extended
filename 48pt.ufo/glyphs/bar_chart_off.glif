@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="bar_chart_off" format="2">
+	<unicode hex="F411"/>
+	<advance width="960"/>
+	<outline>
+		<contour>
+			<point x="160" y="160" type="line"/>
+			<point x="300" y="160" type="line"/>
+			<point x="300" y="600" type="line"/>
+			<point x="160" y="600" type="line"/>
+		</contour>
+		<contour>
+			<point x="410" y="160" type="line"/>
+			<point x="550" y="160" type="line"/>
+			<point x="550" y="410" type="line"/>
+			<point x="410" y="550" type="line"/>
+		</contour>
+		<contour>
+			<point x="550" y="496" type="line"/>
+			<point x="550" y="800" type="line"/>
+			<point x="410" y="800" type="line"/>
+			<point x="410" y="636" type="line"/>
+		</contour>
+		<contour>
+			<point x="800" y="246" type="line"/>
+			<point x="800" y="440" type="line"/>
+			<point x="660" y="440" type="line"/>
+			<point x="660" y="386" type="line"/>
+		</contour>
+		<contour>
+			<point x="813" y="61" type="line"/>
+			<point x="856" y="104" type="line"/>
+			<point x="104" y="856" type="line"/>
+			<point x="61" y="813" type="line"/>
+		</contour>
+	</outline>
+</glyph>

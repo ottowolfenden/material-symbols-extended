@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="upgrade" format="2">
+	<unicode hex="F0FB"/>
+	<advance width="960"/>
+	<outline>
+		<contour>
+			<point x="280" y="160" type="line"/>
+			<point x="680" y="160" type="line"/>
+			<point x="680" y="220" type="line"/>
+			<point x="280" y="220" type="line"/>
+		</contour>
+		<contour>
+			<point x="450" y="330" type="line"/>
+			<point x="510" y="330" type="line"/>
+			<point x="510" y="686" type="line"/>
+			<point x="631" y="565" type="line"/>
+			<point x="673" y="607" type="line"/>
+			<point x="480" y="800" type="line"/>
+			<point x="287" y="607" type="line"/>
+			<point x="329" y="565" type="line"/>
+			<point x="450" y="686" type="line"/>
+		</contour>
+	</outline>
+</glyph>

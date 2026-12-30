@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="nightlife" format="2">
+	<unicode hex="EA62"/>
+	<advance width="960"/>
+	<outline>
+		<contour>
+			<point x="177" y="160" type="line"/>
+			<point x="405" y="160" type="line"/>
+			<point x="405" y="220" type="line"/>
+			<point x="321" y="220" type="line"/>
+			<point x="321" y="424" type="line"/>
+			<point x="542" y="760" type="line"/>
+			<point x="40" y="760" type="line"/>
+			<point x="261" y="424" type="line"/>
+			<point x="261" y="220" type="line"/>
+			<point x="177" y="220" type="line"/>
+		</contour>
+		<contour>
+			<point x="200" y="614" type="line"/>
+			<point x="145" y="700" type="line"/>
+			<point x="437" y="700" type="line"/>
+			<point x="382" y="614" type="line"/>
+		</contour>
+		<contour>
+			<point x="585" y="160"/>
+			<point x="685" y="160"/>
+			<point x="750" y="225"/>
+			<point x="750" y="275" type="qcurve"/>
+			<point x="750" y="661" type="line"/>
+			<point x="880" y="661" type="line"/>
+			<point x="880" y="760" type="line"/>
+			<point x="690" y="760" type="line"/>
+			<point x="690" y="379" type="line"/>
+			<point x="677" y="384"/>
+			<point x="650" y="390"/>
+			<point x="635" y="390" type="qcurve"/>
+			<point x="585" y="390"/>
+			<point x="520" y="325"/>
+			<point x="520" y="225"/>
+		</contour>
+	</outline>
+</glyph>

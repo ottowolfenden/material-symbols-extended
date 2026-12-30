@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="measuring_tape" format="2">
+	<unicode hex="F6AF"/>
+	<advance width="960"/>
+	<outline>
+		<contour>
+			<point x="200" y="160" type="line"/>
+			<point x="540" y="160" type="line"/>
+			<point x="682" y="160"/>
+			<point x="880" y="358"/>
+			<point x="880" y="642"/>
+			<point x="682" y="840"/>
+			<point x="398" y="840"/>
+			<point x="200" y="642"/>
+			<point x="200" y="500" type="qcurve"/>
+		</contour>
+		<contour>
+			<point x="280" y="240" type="line"/>
+			<point x="280" y="500" type="line"/>
+			<point x="280" y="608"/>
+			<point x="432" y="760"/>
+			<point x="648" y="760"/>
+			<point x="800" y="608"/>
+			<point x="800" y="392"/>
+			<point x="648" y="240"/>
+			<point x="540" y="240" type="qcurve"/>
+		</contour>
+		<contour>
+			<point x="598" y="360"/>
+			<point x="482" y="360"/>
+			<point x="400" y="442"/>
+			<point x="400" y="558"/>
+			<point x="482" y="640"/>
+			<point x="598" y="640"/>
+			<point x="680" y="558"/>
+			<point x="680" y="442"/>
+		</contour>
+		<contour>
+			<point x="515" y="440"/>
+			<point x="565" y="440"/>
+			<point x="600" y="475"/>
+			<point x="600" y="525"/>
+			<point x="565" y="560"/>
+			<point x="515" y="560"/>
+			<point x="480" y="525"/>
+			<point x="480" y="475"/>
+		</contour>
+		<contour>
+			<point x="80" y="160" type="line"/>
+			<point x="160" y="160" type="line"/>
+			<point x="160" y="360" type="line"/>
+			<point x="80" y="360" type="line"/>
+		</contour>
+		<contour>
+			<point x="540" y="500" type="line"/>
+			<point x="540" y="500" type="line"/>
+			<point x="540" y="500"/>
+			<point x="540" y="500"/>
+			<point x="540" y="500"/>
+			<point x="540" y="500"/>
+			<point x="540" y="500"/>
+			<point x="540" y="500"/>
+			<point x="540" y="500" type="qcurve"/>
+		</contour>
+	</outline>
+</glyph>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="format_text_clip" format="2">
+	<unicode hex="F82A"/>
+	<advance width="960"/>
+	<outline>
+		<contour>
+			<point x="160" y="160" type="line"/>
+			<point x="240" y="160" type="line"/>
+			<point x="240" y="800" type="line"/>
+			<point x="160" y="800" type="line"/>
+		</contour>
+		<contour>
+			<point x="720" y="160" type="line"/>
+			<point x="800" y="160" type="line"/>
+			<point x="800" y="800" type="line"/>
+			<point x="720" y="800" type="line"/>
+			<point x="720" y="520" type="line"/>
+			<point x="320" y="520" type="line"/>
+			<point x="320" y="440" type="line"/>
+			<point x="720" y="440" type="line"/>
+		</contour>
+	</outline>
+</glyph>

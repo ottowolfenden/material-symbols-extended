@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="arrow_back_ios" format="2">
+	<unicode hex="E5E0"/>
+	<advance width="960"/>
+	<outline>
+		<contour>
+			<point x="400" y="80" type="line"/>
+			<point x="471" y="151" type="line"/>
+			<point x="142" y="480" type="line"/>
+			<point x="471" y="809" type="line"/>
+			<point x="400" y="880" type="line"/>
+			<point x="0" y="480" type="line"/>
+		</contour>
+	</outline>
+</glyph>

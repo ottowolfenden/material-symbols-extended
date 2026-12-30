@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="sports_baseball.fill" format="2">
+	<advance width="960"/>
+	<outline>
+		<contour>
+			<point x="171" y="223" type="qcurve"/>
+			<point x="232" y="269"/>
+			<point x="300" y="405"/>
+			<point x="300" y="480" type="qcurve"/>
+			<point x="300" y="556"/>
+			<point x="232" y="692"/>
+			<point x="171" y="738" type="qcurve"/>
+			<point x="126" y="682"/>
+			<point x="80" y="550"/>
+			<point x="80" y="480" type="qcurve"/>
+			<point x="80" y="411"/>
+			<point x="126" y="279"/>
+		</contour>
+		<contour>
+			<point x="408" y="80"/>
+			<point x="552" y="80"/>
+			<point x="690" y="129"/>
+			<point x="744" y="179" type="qcurve"/>
+			<point x="675" y="235"/>
+			<point x="599" y="392"/>
+			<point x="599" y="480" type="qcurve"/>
+			<point x="599" y="568"/>
+			<point x="675" y="726"/>
+			<point x="744" y="781" type="qcurve"/>
+			<point x="690" y="831"/>
+			<point x="552" y="880"/>
+			<point x="408" y="880"/>
+			<point x="270" y="831"/>
+			<point x="216" y="781" type="qcurve"/>
+			<point x="285" y="726"/>
+			<point x="361" y="568"/>
+			<point x="361" y="480" type="qcurve"/>
+			<point x="361" y="392"/>
+			<point x="285" y="235"/>
+			<point x="216" y="179" type="qcurve"/>
+			<point x="270" y="129"/>
+		</contour>
+		<contour>
+			<point x="789" y="223" type="qcurve"/>
+			<point x="834" y="279"/>
+			<point x="880" y="411"/>
+			<point x="880" y="480" type="qcurve"/>
+			<point x="880" y="550"/>
+			<point x="834" y="682"/>
+			<point x="789" y="738" type="qcurve"/>
+			<point x="728" y="692"/>
+			<point x="661" y="556"/>
+			<point x="661" y="480" type="qcurve"/>
+			<point x="661" y="405"/>
+			<point x="728" y="269"/>
+		</contour>
+	</outline>
+</glyph>

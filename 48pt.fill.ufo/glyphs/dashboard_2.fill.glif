@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="dashboard_2.fill" format="2">
+	<advance width="960"/>
+	<outline>
+		<contour>
+			<point x="570" y="160" type="line"/>
+			<point x="880" y="160" type="line"/>
+			<point x="880" y="450" type="line"/>
+			<point x="570" y="450" type="line"/>
+		</contour>
+		<contour>
+			<point x="450" y="510" type="line"/>
+			<point x="880" y="510" type="line"/>
+			<point x="880" y="800" type="line"/>
+			<point x="450" y="800" type="line"/>
+		</contour>
+		<contour>
+			<point x="80" y="160" type="line"/>
+			<point x="510" y="160" type="line"/>
+			<point x="510" y="450" type="line"/>
+			<point x="80" y="450" type="line"/>
+		</contour>
+		<contour>
+			<point x="80" y="510" type="line"/>
+			<point x="390" y="510" type="line"/>
+			<point x="390" y="800" type="line"/>
+			<point x="80" y="800" type="line"/>
+		</contour>
+	</outline>
+</glyph>

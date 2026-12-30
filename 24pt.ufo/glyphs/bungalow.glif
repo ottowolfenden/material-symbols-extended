@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="bungalow" format="2">
+	<unicode hex="E591"/>
+	<advance width="960"/>
+	<outline>
+		<contour>
+			<point x="280" y="120" type="line"/>
+			<point x="680" y="120" type="line"/>
+			<point x="680" y="368" type="line"/>
+			<point x="724" y="298" type="line"/>
+			<point x="792" y="340" type="line"/>
+			<point x="480" y="840" type="line"/>
+			<point x="168" y="340" type="line"/>
+			<point x="236" y="298" type="line"/>
+			<point x="280" y="368" type="line"/>
+		</contour>
+		<contour>
+			<point x="360" y="200" type="line"/>
+			<point x="360" y="496" type="line"/>
+			<point x="480" y="688" type="line"/>
+			<point x="600" y="496" type="line"/>
+			<point x="600" y="200" type="line"/>
+			<point x="520" y="200" type="line"/>
+			<point x="520" y="320" type="line"/>
+			<point x="440" y="320" type="line"/>
+			<point x="440" y="200" type="line"/>
+		</contour>
+		<contour>
+			<point x="440" y="400" type="line"/>
+			<point x="520" y="400" type="line"/>
+			<point x="520" y="480" type="line"/>
+			<point x="440" y="480" type="line"/>
+		</contour>
+		<contour>
+			<point x="360" y="200" type="line"/>
+			<point x="360" y="200" type="line"/>
+			<point x="480" y="200" type="line"/>
+			<point x="600" y="200" type="line"/>
+			<point x="600" y="200" type="line"/>
+			<point x="520" y="200" type="line"/>
+			<point x="520" y="200" type="line"/>
+			<point x="440" y="200" type="line"/>
+			<point x="440" y="200" type="line"/>
+		</contour>
+	</outline>
+</glyph>

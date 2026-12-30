@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="fast_rewind.fill" format="2">
+	<advance width="960"/>
+	<outline>
+		<contour>
+			<point x="860" y="240" type="line"/>
+			<point x="860" y="720" type="line"/>
+			<point x="500" y="480" type="line"/>
+		</contour>
+		<contour>
+			<point x="460" y="240" type="line"/>
+			<point x="460" y="720" type="line"/>
+			<point x="100" y="480" type="line"/>
+		</contour>
+	</outline>
+</glyph>

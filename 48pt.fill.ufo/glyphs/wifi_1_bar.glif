@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="wifi_1_bar" format="2">
+	<unicode hex="E4CA"/>
+	<advance width="960"/>
+	<outline>
+		<contour>
+			<point x="444" y="127"/>
+			<point x="516" y="127"/>
+			<point x="570" y="181"/>
+			<point x="570" y="253"/>
+			<point x="516" y="307"/>
+			<point x="444" y="307"/>
+			<point x="390" y="253"/>
+			<point x="390" y="181"/>
+		</contour>
+	</outline>
+</glyph>

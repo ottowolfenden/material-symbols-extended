@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="android_cell_4_bar" format="2">
+	<unicode hex="EF06"/>
+	<advance width="960"/>
+	<outline>
+		<contour>
+			<point x="60" y="160" type="line"/>
+			<point x="180" y="160" type="line"/>
+			<point x="180" y="480" type="line"/>
+			<point x="60" y="480" type="line"/>
+		</contour>
+		<contour>
+			<point x="300" y="160" type="line"/>
+			<point x="420" y="160" type="line"/>
+			<point x="420" y="580" type="line"/>
+			<point x="300" y="580" type="line"/>
+		</contour>
+		<contour>
+			<point x="540" y="160" type="line"/>
+			<point x="660" y="160" type="line"/>
+			<point x="660" y="680" type="line"/>
+			<point x="540" y="680" type="line"/>
+		</contour>
+		<contour>
+			<point x="780" y="160" type="line"/>
+			<point x="900" y="160" type="line"/>
+			<point x="900" y="800" type="line"/>
+			<point x="780" y="800" type="line"/>
+		</contour>
+	</outline>
+</glyph>

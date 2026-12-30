@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="sports_score" format="2">
+	<unicode hex="F06E"/>
+	<advance width="960"/>
+	<outline>
+		<contour>
+			<point x="390" y="740" type="line"/>
+			<point x="390" y="800" type="line"/>
+			<point x="450" y="800" type="line"/>
+			<point x="450" y="740" type="line"/>
+		</contour>
+		<contour>
+			<point x="510" y="740" type="line"/>
+			<point x="570" y="740" type="line"/>
+			<point x="570" y="800" type="line"/>
+			<point x="510" y="800" type="line"/>
+		</contour>
+		<contour>
+			<point x="390" y="500" type="line"/>
+			<point x="450" y="500" type="line"/>
+			<point x="450" y="560" type="line"/>
+			<point x="390" y="560" type="line"/>
+		</contour>
+		<contour>
+			<point x="630" y="620" type="line"/>
+			<point x="690" y="620" type="line"/>
+			<point x="690" y="680" type="line"/>
+			<point x="630" y="680" type="line"/>
+		</contour>
+		<contour>
+			<point x="630" y="500" type="line"/>
+			<point x="690" y="500" type="line"/>
+			<point x="690" y="560" type="line"/>
+			<point x="630" y="560" type="line"/>
+		</contour>
+		<contour>
+			<point x="510" y="500" type="line"/>
+			<point x="570" y="500" type="line"/>
+			<point x="570" y="560" type="line"/>
+			<point x="510" y="560" type="line"/>
+		</contour>
+		<contour>
+			<point x="630" y="740" type="line"/>
+			<point x="690" y="740" type="line"/>
+			<point x="690" y="800" type="line"/>
+			<point x="630" y="800" type="line"/>
+		</contour>
+		<contour>
+			<point x="450" y="680" type="line"/>
+			<point x="510" y="680" type="line"/>
+			<point x="510" y="740" type="line"/>
+			<point x="450" y="740" type="line"/>
+		</contour>
+		<contour>
+			<point x="270" y="160" type="line"/>
+			<point x="330" y="160" type="line"/>
+			<point x="330" y="560" type="line"/>
+			<point x="390" y="560" type="line"/>
+			<point x="390" y="620" type="line"/>
+			<point x="330" y="620" type="line"/>
+			<point x="330" y="680" type="line"/>
+			<point x="390" y="680" type="line"/>
+			<point x="390" y="740" type="line"/>
+			<point x="330" y="740" type="line"/>
+			<point x="330" y="800" type="line"/>
+			<point x="270" y="800" type="line"/>
+		</contour>
+		<contour>
+			<point x="570" y="560" type="line"/>
+			<point x="630" y="560" type="line"/>
+			<point x="630" y="620" type="line"/>
+			<point x="570" y="620" type="line"/>
+		</contour>
+		<contour>
+			<point x="450" y="560" type="line"/>
+			<point x="510" y="560" type="line"/>
+			<point x="510" y="620" type="line"/>
+			<point x="450" y="620" type="line"/>
+		</contour>
+		<contour>
+			<point x="390" y="620" type="line"/>
+			<point x="450" y="620" type="line"/>
+			<point x="450" y="680" type="line"/>
+			<point x="390" y="680" type="line"/>
+		</contour>
+		<contour>
+			<point x="510" y="620" type="line"/>
+			<point x="570" y="620" type="line"/>
+			<point x="570" y="680" type="line"/>
+			<point x="510" y="680" type="line"/>
+		</contour>
+		<contour>
+			<point x="570" y="680" type="line"/>
+			<point x="630" y="680" type="line"/>
+			<point x="630" y="740" type="line"/>
+			<point x="570" y="740" type="line"/>
+		</contour>
+	</outline>
+</glyph>

@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="factory.fill" format="2">
+	<advance width="960"/>
+	<outline>
+		<contour>
+			<point x="80" y="80" type="line"/>
+			<point x="880" y="80" type="line"/>
+			<point x="880" y="560" type="line"/>
+			<point x="560" y="560" type="line"/>
+			<point x="560" y="681" type="line"/>
+			<point x="360" y="600" type="line"/>
+			<point x="360" y="680" type="line"/>
+			<point x="80" y="561" type="line"/>
+		</contour>
+		<contour>
+			<point x="450" y="240" type="line"/>
+			<point x="450" y="400" type="line"/>
+			<point x="510" y="400" type="line"/>
+			<point x="510" y="240" type="line"/>
+		</contour>
+		<contour>
+			<point x="290" y="240" type="line"/>
+			<point x="290" y="400" type="line"/>
+			<point x="350" y="400" type="line"/>
+			<point x="350" y="240" type="line"/>
+		</contour>
+		<contour>
+			<point x="610" y="240" type="line"/>
+			<point x="610" y="400" type="line"/>
+			<point x="670" y="400" type="line"/>
+			<point x="670" y="240" type="line"/>
+		</contour>
+		<contour>
+			<point x="875" y="600" type="line"/>
+			<point x="840" y="880" type="line"/>
+			<point x="740" y="880" type="line"/>
+			<point x="705" y="600" type="line"/>
+		</contour>
+	</outline>
+</glyph>

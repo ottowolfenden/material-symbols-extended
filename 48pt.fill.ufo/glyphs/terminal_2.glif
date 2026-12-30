@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="terminal_2" format="2">
+	<unicode hex="FFF8E"/>
+	<advance width="960"/>
+	<outline>
+		<contour>
+			<point x="500" y="160" type="line"/>
+			<point x="800" y="160" type="line"/>
+			<point x="800" y="220" type="line"/>
+			<point x="500" y="220" type="line"/>
+		</contour>
+		<contour>
+			<point x="203" y="348" type="line"/>
+			<point x="429" y="574" type="line"/>
+			<point x="203" y="800" type="line"/>
+			<point x="161" y="758" type="line"/>
+			<point x="344" y="574" type="line"/>
+			<point x="161" y="390" type="line"/>
+		</contour>
+	</outline>
+</glyph>

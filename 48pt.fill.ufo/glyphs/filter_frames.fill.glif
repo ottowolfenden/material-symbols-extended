@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="filter_frames.fill" format="2">
+	<advance width="960"/>
+	<outline>
+		<contour>
+			<point x="140" y="80" type="qcurve"/>
+			<point x="820" y="80" type="line"/>
+			<point x="844" y="80"/>
+			<point x="880" y="116"/>
+			<point x="880" y="140" type="qcurve"/>
+			<point x="880" y="739" type="line"/>
+			<point x="880" y="763"/>
+			<point x="844" y="799"/>
+			<point x="820" y="799" type="qcurve"/>
+			<point x="640" y="799" type="line"/>
+			<point x="480" y="960" type="line"/>
+			<point x="320" y="799" type="line"/>
+			<point x="140" y="799" type="line"/>
+			<point x="116" y="799"/>
+			<point x="80" y="763"/>
+			<point x="80" y="739" type="qcurve"/>
+			<point x="80" y="140" type="line"/>
+			<point x="80" y="116"/>
+			<point x="116" y="80"/>
+		</contour>
+		<contour>
+			<point x="140" y="140" type="line"/>
+			<point x="140" y="140"/>
+			<point x="140" y="140"/>
+			<point x="140" y="140" type="qcurve"/>
+			<point x="140" y="739" type="line"/>
+			<point x="140" y="739"/>
+			<point x="140" y="739"/>
+			<point x="140" y="739" type="qcurve"/>
+			<point x="820" y="739" type="line"/>
+			<point x="820" y="739"/>
+			<point x="820" y="739"/>
+			<point x="820" y="739" type="qcurve"/>
+			<point x="820" y="140" type="line"/>
+			<point x="820" y="140"/>
+			<point x="820" y="140"/>
+			<point x="820" y="140" type="qcurve"/>
+		</contour>
+		<contour>
+			<point x="240" y="240" type="line"/>
+			<point x="720" y="240" type="line"/>
+			<point x="720" y="639" type="line"/>
+			<point x="240" y="639" type="line"/>
+		</contour>
+	</outline>
+</glyph>

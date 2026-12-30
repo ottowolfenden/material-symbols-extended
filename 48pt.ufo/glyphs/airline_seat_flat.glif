@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="airline_seat_flat" format="2">
+	<unicode hex="E630"/>
+	<advance width="960"/>
+	<outline>
+		<contour>
+			<point x="360" y="400" type="line"/>
+			<point x="879" y="400" type="line"/>
+			<point x="879" y="529" type="line"/>
+			<point x="879" y="592"/>
+			<point x="791" y="680"/>
+			<point x="728" y="680" type="qcurve"/>
+			<point x="360" y="680" type="line"/>
+		</contour>
+		<contour>
+			<point x="420" y="620" type="line"/>
+			<point x="420" y="460" type="line"/>
+			<point x="420" y="460" type="line"/>
+			<point x="420" y="529" type="line"/>
+			<point x="420" y="567"/>
+			<point x="420" y="620"/>
+			<point x="420" y="620" type="qcurve"/>
+		</contour>
+		<contour>
+			<point x="80" y="280" type="line"/>
+			<point x="880" y="280" type="line"/>
+			<point x="880" y="340" type="line"/>
+			<point x="80" y="340" type="line"/>
+		</contour>
+		<contour>
+			<point x="150" y="400"/>
+			<point x="250" y="400"/>
+			<point x="320" y="470"/>
+			<point x="320" y="570"/>
+			<point x="250" y="640"/>
+			<point x="150" y="640"/>
+			<point x="80" y="570"/>
+			<point x="80" y="470"/>
+		</contour>
+		<contour>
+			<point x="225" y="460"/>
+			<point x="175" y="460"/>
+			<point x="140" y="495"/>
+			<point x="140" y="545"/>
+			<point x="175" y="580"/>
+			<point x="225" y="580"/>
+			<point x="260" y="545"/>
+			<point x="260" y="495"/>
+		</contour>
+		<contour>
+			<point x="420" y="460" type="line"/>
+			<point x="420" y="620" type="line"/>
+			<point x="728" y="620" type="line"/>
+			<point x="766" y="620"/>
+			<point x="819" y="567"/>
+			<point x="819" y="529" type="qcurve"/>
+			<point x="819" y="460" type="line"/>
+		</contour>
+		<contour>
+			<point x="200" y="520"/>
+			<point x="200" y="520"/>
+			<point x="200" y="520"/>
+			<point x="200" y="520"/>
+			<point x="200" y="520"/>
+			<point x="200" y="520"/>
+			<point x="200" y="520"/>
+			<point x="200" y="520"/>
+		</contour>
+	</outline>
+</glyph>

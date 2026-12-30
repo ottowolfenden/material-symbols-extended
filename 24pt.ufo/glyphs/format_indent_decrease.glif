@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="format_indent_decrease" format="2">
+	<unicode hex="E23D"/>
+	<advance width="960"/>
+	<outline>
+		<contour>
+			<point x="120" y="120" type="line"/>
+			<point x="840" y="120" type="line"/>
+			<point x="840" y="200" type="line"/>
+			<point x="120" y="200" type="line"/>
+		</contour>
+		<contour>
+			<point x="440" y="280" type="line"/>
+			<point x="840" y="280" type="line"/>
+			<point x="840" y="360" type="line"/>
+			<point x="440" y="360" type="line"/>
+		</contour>
+		<contour>
+			<point x="440" y="440" type="line"/>
+			<point x="840" y="440" type="line"/>
+			<point x="840" y="520" type="line"/>
+			<point x="440" y="520" type="line"/>
+		</contour>
+		<contour>
+			<point x="440" y="600" type="line"/>
+			<point x="840" y="600" type="line"/>
+			<point x="840" y="680" type="line"/>
+			<point x="440" y="680" type="line"/>
+		</contour>
+		<contour>
+			<point x="120" y="760" type="line"/>
+			<point x="840" y="760" type="line"/>
+			<point x="840" y="840" type="line"/>
+			<point x="120" y="840" type="line"/>
+		</contour>
+		<contour>
+			<point x="280" y="320" type="line"/>
+			<point x="280" y="640" type="line"/>
+			<point x="120" y="480" type="line"/>
+		</contour>
+	</outline>
+</glyph>

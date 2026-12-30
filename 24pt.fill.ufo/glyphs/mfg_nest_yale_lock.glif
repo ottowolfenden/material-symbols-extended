@@ -1,0 +1,149 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="mfg_nest_yale_lock" format="2">
+	<unicode hex="F11D"/>
+	<advance width="960"/>
+	<outline>
+		<contour>
+			<point x="363" y="40"/>
+			<point x="597" y="40"/>
+			<point x="760" y="203"/>
+			<point x="760" y="320" type="qcurve"/>
+			<point x="760" y="640" type="line"/>
+			<point x="760" y="757"/>
+			<point x="597" y="920"/>
+			<point x="363" y="920"/>
+			<point x="200" y="757"/>
+			<point x="200" y="640" type="qcurve"/>
+			<point x="200" y="320" type="line"/>
+			<point x="200" y="203"/>
+		</contour>
+		<contour>
+			<point x="563" y="120"/>
+			<point x="397" y="120"/>
+			<point x="280" y="237"/>
+			<point x="280" y="320" type="qcurve"/>
+			<point x="280" y="640" type="line"/>
+			<point x="280" y="723"/>
+			<point x="397" y="840"/>
+			<point x="563" y="840"/>
+			<point x="680" y="723"/>
+			<point x="680" y="640" type="qcurve"/>
+			<point x="680" y="320" type="line"/>
+			<point x="680" y="237"/>
+		</contour>
+		<contour>
+			<point x="505" y="640"/>
+			<point x="455" y="640"/>
+			<point x="420" y="675"/>
+			<point x="420" y="725"/>
+			<point x="455" y="760"/>
+			<point x="505" y="760"/>
+			<point x="540" y="725"/>
+			<point x="540" y="675"/>
+		</contour>
+		<contour>
+			<point x="377" y="480"/>
+			<point x="343" y="480"/>
+			<point x="320" y="503"/>
+			<point x="320" y="537"/>
+			<point x="343" y="560"/>
+			<point x="377" y="560"/>
+			<point x="400" y="537"/>
+			<point x="400" y="503"/>
+		</contour>
+		<contour>
+			<point x="497" y="480"/>
+			<point x="463" y="480"/>
+			<point x="440" y="503"/>
+			<point x="440" y="537"/>
+			<point x="463" y="560"/>
+			<point x="497" y="560"/>
+			<point x="520" y="537"/>
+			<point x="520" y="503"/>
+		</contour>
+		<contour>
+			<point x="617" y="480"/>
+			<point x="583" y="480"/>
+			<point x="560" y="503"/>
+			<point x="560" y="537"/>
+			<point x="583" y="560"/>
+			<point x="617" y="560"/>
+			<point x="640" y="537"/>
+			<point x="640" y="503"/>
+		</contour>
+		<contour>
+			<point x="377" y="360"/>
+			<point x="343" y="360"/>
+			<point x="320" y="383"/>
+			<point x="320" y="417"/>
+			<point x="343" y="440"/>
+			<point x="377" y="440"/>
+			<point x="400" y="417"/>
+			<point x="400" y="383"/>
+		</contour>
+		<contour>
+			<point x="617" y="360"/>
+			<point x="583" y="360"/>
+			<point x="560" y="383"/>
+			<point x="560" y="417"/>
+			<point x="583" y="440"/>
+			<point x="617" y="440"/>
+			<point x="640" y="417"/>
+			<point x="640" y="383"/>
+		</contour>
+		<contour>
+			<point x="497" y="360"/>
+			<point x="463" y="360"/>
+			<point x="440" y="383"/>
+			<point x="440" y="417"/>
+			<point x="463" y="440"/>
+			<point x="497" y="440"/>
+			<point x="520" y="417"/>
+			<point x="520" y="383"/>
+		</contour>
+		<contour>
+			<point x="377" y="240"/>
+			<point x="343" y="240"/>
+			<point x="320" y="263"/>
+			<point x="320" y="297"/>
+			<point x="343" y="320"/>
+			<point x="377" y="320"/>
+			<point x="400" y="297"/>
+			<point x="400" y="263"/>
+		</contour>
+		<contour>
+			<point x="617" y="240"/>
+			<point x="583" y="240"/>
+			<point x="560" y="263"/>
+			<point x="560" y="297"/>
+			<point x="583" y="320"/>
+			<point x="617" y="320"/>
+			<point x="640" y="297"/>
+			<point x="640" y="263"/>
+		</contour>
+		<contour>
+			<point x="497" y="240"/>
+			<point x="463" y="240"/>
+			<point x="440" y="263"/>
+			<point x="440" y="297"/>
+			<point x="463" y="320"/>
+			<point x="497" y="320"/>
+			<point x="520" y="297"/>
+			<point x="520" y="263"/>
+		</contour>
+		<contour>
+			<point x="397" y="120"/>
+			<point x="563" y="120"/>
+			<point x="680" y="237"/>
+			<point x="680" y="320" type="qcurve"/>
+			<point x="680" y="640" type="line"/>
+			<point x="680" y="723"/>
+			<point x="563" y="840"/>
+			<point x="397" y="840"/>
+			<point x="280" y="723"/>
+			<point x="280" y="640" type="qcurve"/>
+			<point x="280" y="320" type="line"/>
+			<point x="280" y="237"/>
+		</contour>
+	</outline>
+</glyph>

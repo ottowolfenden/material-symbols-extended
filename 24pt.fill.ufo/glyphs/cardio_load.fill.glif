@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="cardio_load.fill" format="2">
+	<advance width="960"/>
+	<outline>
+		<contour>
+			<point x="480" y="120" type="line"/>
+			<point x="608" y="234" type="line"/>
+			<point x="680" y="299"/>
+			<point x="783" y="401"/>
+			<point x="850" y="491"/>
+			<point x="881" y="575"/>
+			<point x="881" y="621" type="qcurve"/>
+			<point x="881" y="715"/>
+			<point x="755" y="840"/>
+			<point x="661" y="840" type="qcurve"/>
+			<point x="609" y="840"/>
+			<point x="515" y="796"/>
+			<point x="480" y="756" type="qcurve"/>
+			<point x="445" y="796"/>
+			<point x="351" y="840"/>
+			<point x="299" y="840" type="qcurve"/>
+			<point x="205" y="840"/>
+			<point x="79" y="715"/>
+			<point x="79" y="621" type="qcurve"/>
+			<point x="79" y="575"/>
+			<point x="110" y="491"/>
+			<point x="177" y="401"/>
+			<point x="280" y="299"/>
+			<point x="352" y="234" type="qcurve"/>
+		</contour>
+		<contour>
+			<point x="273" y="420" type="line"/>
+			<point x="257" y="437"/>
+			<point x="231" y="466"/>
+			<point x="220" y="480" type="qcurve"/>
+			<point x="740" y="480" type="line"/>
+			<point x="729" y="466"/>
+			<point x="703" y="437"/>
+			<point x="687" y="420" type="qcurve"/>
+		</contour>
+		<contour>
+			<point x="480" y="228" type="qcurve"/>
+			<point x="444" y="260"/>
+			<point x="381" y="315"/>
+			<point x="355" y="340" type="qcurve"/>
+			<point x="605" y="340" type="line"/>
+			<point x="579" y="315"/>
+			<point x="516" y="260"/>
+		</contour>
+	</outline>
+</glyph>

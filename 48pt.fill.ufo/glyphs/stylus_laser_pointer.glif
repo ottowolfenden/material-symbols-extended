@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="stylus_laser_pointer" format="2">
+	<unicode hex="F747"/>
+	<advance width="960"/>
+	<outline>
+		<contour>
+			<point x="314" y="80"/>
+			<point x="406" y="80"/>
+			<point x="470" y="144"/>
+			<point x="470" y="236"/>
+			<point x="406" y="300"/>
+			<point x="314" y="300"/>
+			<point x="250" y="236"/>
+			<point x="250" y="144"/>
+		</contour>
+		<contour>
+			<point x="529" y="212" type="qcurve"/>
+			<point x="781" y="465" type="line"/>
+			<point x="792" y="476"/>
+			<point x="800" y="507"/>
+			<point x="800" y="524" type="qcurve"/>
+			<point x="800" y="551"/>
+			<point x="761" y="590"/>
+			<point x="734" y="590" type="qcurve"/>
+			<point x="314" y="590" type="line"/>
+			<point x="733" y="844" type="line"/>
+			<point x="747" y="852"/>
+			<point x="754" y="885"/>
+			<point x="746" y="899" type="qcurve"/>
+			<point x="738" y="913"/>
+			<point x="705" y="922"/>
+			<point x="691" y="913" type="qcurve"/>
+			<point x="193" y="613" type="line"/>
+			<point x="178" y="604"/>
+			<point x="160" y="574"/>
+			<point x="160" y="556" type="qcurve"/>
+			<point x="160" y="526"/>
+			<point x="197" y="480"/>
+			<point x="226" y="480" type="qcurve"/>
+			<point x="559" y="480" type="line"/>
+			<point x="427" y="346" type="line"/>
+			<point x="468" y="329"/>
+			<point x="523" y="258"/>
+		</contour>
+	</outline>
+</glyph>

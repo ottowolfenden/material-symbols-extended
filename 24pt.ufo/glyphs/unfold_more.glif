@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="unfold_more" format="2">
+	<unicode hex="E5D7"/>
+	<advance width="960"/>
+	<outline>
+		<contour>
+			<point x="480" y="120" type="line"/>
+			<point x="660" y="300" type="line"/>
+			<point x="602" y="358" type="line"/>
+			<point x="480" y="236" type="line"/>
+			<point x="358" y="358" type="line"/>
+			<point x="300" y="300" type="line"/>
+		</contour>
+		<contour>
+			<point x="358" y="598" type="line"/>
+			<point x="480" y="720" type="line"/>
+			<point x="602" y="598" type="line"/>
+			<point x="660" y="656" type="line"/>
+			<point x="480" y="836" type="line"/>
+			<point x="300" y="656" type="line"/>
+		</contour>
+	</outline>
+</glyph>

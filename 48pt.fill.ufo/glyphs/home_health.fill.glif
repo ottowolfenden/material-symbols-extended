@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="home_health.fill" format="2">
+	<advance width="960"/>
+	<outline>
+		<contour>
+			<point x="430" y="290" type="line"/>
+			<point x="430" y="390" type="line"/>
+			<point x="330" y="390" type="line"/>
+			<point x="330" y="490" type="line"/>
+			<point x="430" y="490" type="line"/>
+			<point x="430" y="590" type="line"/>
+			<point x="530" y="590" type="line"/>
+			<point x="530" y="490" type="line"/>
+			<point x="630" y="490" type="line"/>
+			<point x="630" y="390" type="line"/>
+			<point x="530" y="390" type="line"/>
+			<point x="530" y="290" type="line"/>
+		</contour>
+		<contour>
+			<point x="160" y="120" type="line"/>
+			<point x="800" y="120" type="line"/>
+			<point x="800" y="600" type="line"/>
+			<point x="480" y="840" type="line"/>
+			<point x="160" y="600" type="line"/>
+		</contour>
+	</outline>
+</glyph>

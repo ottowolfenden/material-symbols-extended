@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="mobile_off.fill" format="2">
+	<advance width="960"/>
+	<outline>
+		<contour>
+			<point x="850" y="28" type="line"/>
+			<point x="893" y="70" type="line"/>
+			<point x="70" y="906" type="line"/>
+			<point x="28" y="864" type="line"/>
+		</contour>
+		<contour>
+			<point x="491" y="720"/>
+			<point x="467" y="720"/>
+			<point x="449" y="738"/>
+			<point x="449" y="762"/>
+			<point x="467" y="780"/>
+			<point x="491" y="780"/>
+			<point x="509" y="762"/>
+			<point x="509" y="738"/>
+		</contour>
+		<contour>
+			<point x="260" y="40" type="qcurve"/>
+			<point x="700" y="40" type="line"/>
+			<point x="725" y="40"/>
+			<point x="760" y="75"/>
+			<point x="760" y="100" type="qcurve"/>
+			<point x="760" y="205" type="line"/>
+			<point x="200" y="773" type="line"/>
+			<point x="200" y="100" type="line"/>
+			<point x="200" y="75"/>
+			<point x="235" y="40"/>
+		</contour>
+		<contour>
+			<point x="760" y="296" type="line"/>
+			<point x="760" y="537" type="line"/>
+			<point x="778" y="540"/>
+			<point x="802" y="568"/>
+			<point x="802" y="587" type="qcurve"/>
+			<point x="802" y="661" type="line"/>
+			<point x="802" y="679"/>
+			<point x="778" y="707"/>
+			<point x="760" y="710" type="qcurve"/>
+			<point x="760" y="860" type="line"/>
+			<point x="760" y="885"/>
+			<point x="725" y="920"/>
+			<point x="700" y="920" type="qcurve"/>
+			<point x="260" y="920" type="line"/>
+			<point x="235" y="920"/>
+			<point x="200" y="884"/>
+			<point x="200" y="860" type="qcurve"/>
+			<point x="200" y="860" type="line"/>
+		</contour>
+	</outline>
+</glyph>

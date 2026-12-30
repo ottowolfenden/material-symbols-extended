@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="more_up" format="2">
+	<unicode hex="F197"/>
+	<advance width="960"/>
+	<outline>
+		<contour>
+			<point x="700" y="320" type="line"/>
+			<point x="760" y="320" type="line"/>
+			<point x="760" y="760" type="line"/>
+			<point x="320" y="760" type="line"/>
+			<point x="320" y="700" type="line"/>
+			<point x="700" y="700" type="line"/>
+		</contour>
+		<contour>
+			<point x="500" y="120" type="line"/>
+			<point x="560" y="120" type="line"/>
+			<point x="560" y="560" type="line"/>
+			<point x="120" y="560" type="line"/>
+			<point x="120" y="500" type="line"/>
+			<point x="500" y="500" type="line"/>
+		</contour>
+	</outline>
+</glyph>

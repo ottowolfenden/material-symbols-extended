@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="unfold_less_double" format="2">
+	<unicode hex="F8CF"/>
+	<advance width="960"/>
+	<outline>
+		<contour>
+			<point x="354" y="2" type="line"/>
+			<point x="481" y="128" type="line"/>
+			<point x="608" y="1" type="line"/>
+			<point x="664" y="58" type="line"/>
+			<point x="481" y="241" type="line"/>
+			<point x="298" y="58" type="line"/>
+		</contour>
+		<contour>
+			<point x="354" y="202" type="line"/>
+			<point x="481" y="328" type="line"/>
+			<point x="608" y="201" type="line"/>
+			<point x="664" y="258" type="line"/>
+			<point x="481" y="441" type="line"/>
+			<point x="298" y="258" type="line"/>
+		</contour>
+		<contour>
+			<point x="481" y="520" type="line"/>
+			<point x="664" y="704" type="line"/>
+			<point x="607" y="761" type="line"/>
+			<point x="481" y="634" type="line"/>
+			<point x="354" y="761" type="line"/>
+			<point x="297" y="704" type="line"/>
+		</contour>
+		<contour>
+			<point x="481" y="720" type="line"/>
+			<point x="664" y="904" type="line"/>
+			<point x="607" y="961" type="line"/>
+			<point x="481" y="834" type="line"/>
+			<point x="354" y="961" type="line"/>
+			<point x="297" y="904" type="line"/>
+		</contour>
+	</outline>
+</glyph>

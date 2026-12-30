@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="view_object_track.fill" format="2">
+	<advance width="960"/>
+	<outline>
+		<contour>
+			<point x="300" y="160" type="qcurve"/>
+			<point x="740" y="160" type="line"/>
+			<point x="798" y="160"/>
+			<point x="880" y="242"/>
+			<point x="880" y="358"/>
+			<point x="798" y="440"/>
+			<point x="740" y="440" type="qcurve"/>
+			<point x="300" y="440" type="line"/>
+			<point x="242" y="440"/>
+			<point x="160" y="358"/>
+			<point x="160" y="242"/>
+			<point x="242" y="160"/>
+		</contour>
+		<contour>
+			<point x="220" y="520" type="qcurve"/>
+			<point x="660" y="520" type="line"/>
+			<point x="718" y="520"/>
+			<point x="800" y="602"/>
+			<point x="800" y="718"/>
+			<point x="718" y="800"/>
+			<point x="660" y="800" type="qcurve"/>
+			<point x="220" y="800" type="line"/>
+			<point x="162" y="800"/>
+			<point x="80" y="718"/>
+			<point x="80" y="602"/>
+			<point x="162" y="520"/>
+		</contour>
+	</outline>
+</glyph>

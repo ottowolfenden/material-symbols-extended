@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="step_over" format="2">
+	<unicode hex="F6FF"/>
+	<advance width="960"/>
+	<outline>
+		<contour>
+			<point x="430" y="200"/>
+			<point x="530" y="200"/>
+			<point x="600" y="270"/>
+			<point x="600" y="370"/>
+			<point x="530" y="440"/>
+			<point x="430" y="440"/>
+			<point x="360" y="370"/>
+			<point x="360" y="270"/>
+		</contour>
+		<contour>
+			<point x="163" y="480" type="qcurve"/>
+			<point x="244" y="480" type="line"/>
+			<point x="258" y="566"/>
+			<point x="392" y="680"/>
+			<point x="480" y="680" type="qcurve"/>
+			<point x="547" y="680"/>
+			<point x="656" y="614"/>
+			<point x="688" y="560" type="qcurve"/>
+			<point x="520" y="560" type="line"/>
+			<point x="520" y="480" type="line"/>
+			<point x="800" y="480" type="line"/>
+			<point x="800" y="760" type="line"/>
+			<point x="720" y="760" type="line"/>
+			<point x="720" y="650" type="line"/>
+			<point x="676" y="701"/>
+			<point x="552" y="760"/>
+			<point x="479" y="760" type="qcurve"/>
+			<point x="357" y="760"/>
+			<point x="177" y="599"/>
+		</contour>
+	</outline>
+</glyph>

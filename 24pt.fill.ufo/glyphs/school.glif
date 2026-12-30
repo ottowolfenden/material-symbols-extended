@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="school" format="2">
+	<unicode hex="E80C"/>
+	<advance width="960"/>
+	<outline>
+		<contour>
+			<point x="480" y="120" type="line"/>
+			<point x="760" y="272" type="line"/>
+			<point x="760" y="512" type="line"/>
+			<point x="840" y="556" type="line"/>
+			<point x="840" y="280" type="line"/>
+			<point x="920" y="280" type="line"/>
+			<point x="920" y="600" type="line"/>
+			<point x="480" y="840" type="line"/>
+			<point x="40" y="600" type="line"/>
+			<point x="200" y="512" type="line"/>
+			<point x="200" y="272" type="line"/>
+		</contour>
+		<contour>
+			<point x="480" y="452" type="line"/>
+			<point x="206" y="600" type="line"/>
+			<point x="480" y="748" type="line"/>
+			<point x="754" y="600" type="line"/>
+		</contour>
+		<contour>
+			<point x="480" y="211" type="line"/>
+			<point x="280" y="319" type="line"/>
+			<point x="280" y="470" type="line"/>
+			<point x="480" y="360" type="line"/>
+			<point x="680" y="470" type="line"/>
+			<point x="680" y="319" type="line"/>
+		</contour>
+		<contour>
+			<point x="480" y="452" type="line"/>
+			<point x="754" y="600" type="line"/>
+			<point x="480" y="748" type="line"/>
+			<point x="206" y="600" type="line"/>
+		</contour>
+		<contour>
+			<point x="480" y="211" type="line"/>
+			<point x="480" y="320" type="line"/>
+			<point x="280" y="430" type="line"/>
+			<point x="280" y="430" type="line"/>
+			<point x="200" y="472" type="line"/>
+			<point x="200" y="512" type="line"/>
+			<point x="280" y="470" type="line"/>
+			<point x="280" y="319" type="line"/>
+		</contour>
+		<contour>
+			<point x="480" y="211" type="line"/>
+			<point x="680" y="319" type="line"/>
+			<point x="680" y="470" type="line"/>
+			<point x="760" y="512" type="line"/>
+			<point x="760" y="472" type="line"/>
+			<point x="680" y="430" type="line"/>
+			<point x="680" y="430" type="line"/>
+			<point x="480" y="320" type="line"/>
+		</contour>
+	</outline>
+</glyph>

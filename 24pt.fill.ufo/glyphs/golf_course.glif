@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="golf_course" format="2">
+	<unicode hex="EB45"/>
+	<advance width="960"/>
+	<outline>
+		<contour>
+			<point x="780" y="120" type="qcurve"/>
+			<point x="805" y="120"/>
+			<point x="840" y="155"/>
+			<point x="840" y="205"/>
+			<point x="805" y="240"/>
+			<point x="780" y="240" type="qcurve"/>
+			<point x="755" y="240"/>
+			<point x="720" y="205"/>
+			<point x="720" y="155"/>
+			<point x="755" y="120"/>
+		</contour>
+		<contour>
+			<point x="400" y="80" type="qcurve"/>
+			<point x="500" y="80"/>
+			<point x="640" y="127"/>
+			<point x="640" y="160" type="qcurve"/>
+			<point x="640" y="190"/>
+			<point x="526" y="233"/>
+			<point x="440" y="238" type="qcurve"/>
+			<point x="440" y="600" type="line"/>
+			<point x="680" y="724" type="line"/>
+			<point x="360" y="880" type="line"/>
+			<point x="360" y="160" type="line"/>
+			<point x="280" y="160" type="line"/>
+			<point x="280" y="230" type="line"/>
+			<point x="226" y="219"/>
+			<point x="160" y="183"/>
+			<point x="160" y="160" type="qcurve"/>
+			<point x="160" y="127"/>
+			<point x="300" y="80"/>
+		</contour>
+	</outline>
+</glyph>

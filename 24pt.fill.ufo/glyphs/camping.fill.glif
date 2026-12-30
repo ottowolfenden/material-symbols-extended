@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="camping.fill" format="2">
+	<advance width="960"/>
+	<outline>
+		<contour>
+			<point x="80" y="80" type="line"/>
+			<point x="880" y="80" type="line"/>
+			<point x="880" y="266" type="line"/>
+			<point x="530" y="738" type="line"/>
+			<point x="600" y="832" type="line"/>
+			<point x="536" y="880" type="line"/>
+			<point x="480" y="805" type="line"/>
+			<point x="424" y="880" type="line"/>
+			<point x="360" y="832" type="line"/>
+			<point x="430" y="738" type="line"/>
+			<point x="80" y="266" type="line"/>
+		</contour>
+		<contour>
+			<point x="329" y="160" type="line"/>
+			<point x="480" y="371" type="line"/>
+			<point x="631" y="160" type="line"/>
+		</contour>
+	</outline>
+</glyph>

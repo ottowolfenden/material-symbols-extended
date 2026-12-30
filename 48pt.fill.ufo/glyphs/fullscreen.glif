@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="fullscreen" format="2">
+	<unicode hex="E5D0"/>
+	<advance width="960"/>
+	<outline>
+		<contour>
+			<point x="120" y="120" type="line"/>
+			<point x="313" y="120" type="line"/>
+			<point x="313" y="180" type="line"/>
+			<point x="180" y="180" type="line"/>
+			<point x="180" y="313" type="line"/>
+			<point x="120" y="313" type="line"/>
+		</contour>
+		<contour>
+			<point x="647" y="120" type="line"/>
+			<point x="840" y="120" type="line"/>
+			<point x="840" y="313" type="line"/>
+			<point x="780" y="313" type="line"/>
+			<point x="780" y="180" type="line"/>
+			<point x="647" y="180" type="line"/>
+		</contour>
+		<contour>
+			<point x="120" y="647" type="line"/>
+			<point x="180" y="647" type="line"/>
+			<point x="180" y="780" type="line"/>
+			<point x="313" y="780" type="line"/>
+			<point x="313" y="840" type="line"/>
+			<point x="120" y="840" type="line"/>
+		</contour>
+		<contour>
+			<point x="780" y="647" type="line"/>
+			<point x="840" y="647" type="line"/>
+			<point x="840" y="840" type="line"/>
+			<point x="647" y="840" type="line"/>
+			<point x="647" y="780" type="line"/>
+			<point x="780" y="780" type="line"/>
+		</contour>
+	</outline>
+</glyph>

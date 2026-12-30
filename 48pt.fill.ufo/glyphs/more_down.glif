@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="more_down" format="2">
+	<unicode hex="F196"/>
+	<advance width="960"/>
+	<outline>
+		<contour>
+			<point x="200" y="200" type="line"/>
+			<point x="640" y="200" type="line"/>
+			<point x="640" y="260" type="line"/>
+			<point x="260" y="260" type="line"/>
+			<point x="260" y="640" type="line"/>
+			<point x="200" y="640" type="line"/>
+		</contour>
+		<contour>
+			<point x="400" y="400" type="line"/>
+			<point x="840" y="400" type="line"/>
+			<point x="840" y="460" type="line"/>
+			<point x="460" y="460" type="line"/>
+			<point x="460" y="840" type="line"/>
+			<point x="400" y="840" type="line"/>
+		</contour>
+	</outline>
+</glyph>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="in_home_mode.fill" format="2">
+	<advance width="960"/>
+	<outline>
+		<contour>
+			<point x="597" y="80" type="line"/>
+			<point x="880" y="363" type="line"/>
+			<point x="824" y="420" type="line"/>
+			<point x="597" y="194" type="line"/>
+			<point x="484" y="307" type="line"/>
+			<point x="428" y="250" type="line"/>
+		</contour>
+		<contour>
+			<point x="160" y="160" type="line"/>
+			<point x="400" y="160" type="line"/>
+			<point x="313" y="248" type="line"/>
+			<point x="484" y="420" type="line"/>
+			<point x="597" y="307" type="line"/>
+			<point x="813" y="524" type="line"/>
+			<point x="872" y="480" type="line"/>
+			<point x="920" y="544" type="line"/>
+			<point x="480" y="880" type="line"/>
+			<point x="41" y="543" type="line"/>
+			<point x="88" y="480" type="line"/>
+			<point x="160" y="535" type="line"/>
+		</contour>
+	</outline>
+</glyph>

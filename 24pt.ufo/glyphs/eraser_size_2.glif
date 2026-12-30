@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="eraser_size_2" format="2">
+	<unicode hex="F3FB"/>
+	<advance width="960"/>
+	<outline>
+		<contour>
+			<point x="310" y="190" type="qcurve"/>
+			<point x="333" y="190"/>
+			<point x="378" y="208"/>
+			<point x="395" y="225" type="qcurve"/>
+			<point x="735" y="565" type="line"/>
+			<point x="752" y="582"/>
+			<point x="770" y="627"/>
+			<point x="770" y="650" type="qcurve"/>
+			<point x="770" y="700"/>
+			<point x="700" y="770"/>
+			<point x="650" y="770" type="qcurve"/>
+			<point x="627" y="770"/>
+			<point x="582" y="752"/>
+			<point x="565" y="735" type="qcurve"/>
+			<point x="225" y="395" type="line"/>
+			<point x="208" y="378"/>
+			<point x="190" y="333"/>
+			<point x="190" y="310" type="qcurve"/>
+			<point x="190" y="260"/>
+			<point x="260" y="190"/>
+		</contour>
+	</outline>
+</glyph>

@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="nest_tag" format="2">
+	<unicode hex="E28C"/>
+	<unicode hex="F12C"/>
+	<unicode hex="F8C1"/>
+	<advance width="960"/>
+	<outline>
+		<contour>
+			<point x="480" y="80" type="qcurve"/>
+			<point x="596" y="80"/>
+			<point x="760" y="243"/>
+			<point x="760" y="360" type="qcurve"/>
+			<point x="760" y="454"/>
+			<point x="649" y="602"/>
+			<point x="560" y="628" type="qcurve"/>
+			<point x="560" y="840" type="line"/>
+			<point x="560" y="857"/>
+			<point x="537" y="880"/>
+			<point x="520" y="880" type="qcurve"/>
+			<point x="440" y="880" type="line"/>
+			<point x="423" y="880"/>
+			<point x="400" y="857"/>
+			<point x="400" y="840" type="qcurve"/>
+			<point x="400" y="628" type="line"/>
+			<point x="310" y="602"/>
+			<point x="200" y="454"/>
+			<point x="200" y="360" type="qcurve"/>
+			<point x="200" y="243"/>
+			<point x="363" y="80"/>
+		</contour>
+		<contour>
+			<point x="480" y="160" type="qcurve"/>
+			<point x="396" y="160"/>
+			<point x="280" y="276"/>
+			<point x="280" y="360" type="qcurve"/>
+			<point x="280" y="443"/>
+			<point x="396" y="560"/>
+			<point x="480" y="560" type="qcurve"/>
+			<point x="563" y="560"/>
+			<point x="680" y="443"/>
+			<point x="680" y="360" type="qcurve"/>
+			<point x="680" y="276"/>
+			<point x="563" y="160"/>
+		</contour>
+	</outline>
+</glyph>

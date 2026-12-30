@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="signal_cellular_alt_2_bar" format="2">
+	<unicode hex="EBE3"/>
+	<advance width="960"/>
+	<outline>
+		<contour>
+			<point x="200" y="160" type="line"/>
+			<point x="320" y="160" type="line"/>
+			<point x="320" y="400" type="line"/>
+			<point x="200" y="400" type="line"/>
+		</contour>
+		<contour>
+			<point x="440" y="160" type="line"/>
+			<point x="560" y="160" type="line"/>
+			<point x="560" y="600" type="line"/>
+			<point x="440" y="600" type="line"/>
+		</contour>
+	</outline>
+</glyph>

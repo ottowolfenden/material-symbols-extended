@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="nest_detect.fill" format="2">
+	<advance width="960"/>
+	<outline>
+		<contour>
+			<point x="370" y="80" type="qcurve"/>
+			<point x="424" y="80"/>
+			<point x="500" y="156"/>
+			<point x="500" y="210" type="qcurve"/>
+			<point x="500" y="820" type="line"/>
+			<point x="500" y="845"/>
+			<point x="465" y="880"/>
+			<point x="440" y="880" type="qcurve"/>
+			<point x="300" y="880" type="line"/>
+			<point x="275" y="880"/>
+			<point x="240" y="845"/>
+			<point x="240" y="820" type="qcurve"/>
+			<point x="240" y="210" type="line"/>
+			<point x="240" y="156"/>
+			<point x="316" y="80"/>
+		</contour>
+		<contour>
+			<point x="370" y="140" type="qcurve"/>
+			<point x="341" y="140"/>
+			<point x="300" y="181"/>
+			<point x="300" y="210" type="qcurve"/>
+			<point x="300" y="239"/>
+			<point x="341" y="280"/>
+			<point x="370" y="280" type="qcurve"/>
+			<point x="399" y="280"/>
+			<point x="440" y="239"/>
+			<point x="440" y="210" type="qcurve"/>
+			<point x="440" y="181"/>
+			<point x="399" y="140"/>
+		</contour>
+		<contour>
+			<point x="660" y="240" type="qcurve"/>
+			<point x="740" y="240" type="line"/>
+			<point x="765" y="240"/>
+			<point x="800" y="275"/>
+			<point x="800" y="300" type="qcurve"/>
+			<point x="800" y="660" type="line"/>
+			<point x="800" y="685"/>
+			<point x="765" y="720"/>
+			<point x="740" y="720" type="qcurve"/>
+			<point x="660" y="720" type="line"/>
+			<point x="635" y="720"/>
+			<point x="600" y="685"/>
+			<point x="600" y="660" type="qcurve"/>
+			<point x="600" y="300" type="line"/>
+			<point x="600" y="275"/>
+			<point x="635" y="240"/>
+		</contour>
+	</outline>
+</glyph>

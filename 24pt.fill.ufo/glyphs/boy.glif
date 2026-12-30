@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="boy" format="2">
+	<unicode hex="EB67"/>
+	<advance width="960"/>
+	<outline>
+		<contour>
+			<point x="451" y="660"/>
+			<point x="509" y="660"/>
+			<point x="550" y="701"/>
+			<point x="550" y="759"/>
+			<point x="509" y="800"/>
+			<point x="451" y="800"/>
+			<point x="410" y="759"/>
+			<point x="410" y="701"/>
+		</contour>
+		<contour>
+			<point x="400" y="160" type="line"/>
+			<point x="560" y="160" type="line"/>
+			<point x="560" y="360" type="line"/>
+			<point x="600" y="360" type="line"/>
+			<point x="600" y="540" type="line"/>
+			<point x="600" y="573"/>
+			<point x="553" y="620"/>
+			<point x="520" y="620" type="qcurve"/>
+			<point x="440" y="620" type="line"/>
+			<point x="407" y="620"/>
+			<point x="360" y="573"/>
+			<point x="360" y="540" type="qcurve"/>
+			<point x="360" y="360" type="line"/>
+			<point x="400" y="360" type="line"/>
+		</contour>
+	</outline>
+</glyph>

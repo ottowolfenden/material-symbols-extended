@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="warning.fill" format="2">
+	<advance width="960"/>
+	<outline>
+		<contour>
+			<point x="40" y="120" type="line"/>
+			<point x="920" y="120" type="line"/>
+			<point x="480" y="880" type="line"/>
+		</contour>
+		<contour>
+			<point x="497" y="240"/>
+			<point x="463" y="240"/>
+			<point x="440" y="263"/>
+			<point x="440" y="297"/>
+			<point x="463" y="320"/>
+			<point x="497" y="320"/>
+			<point x="520" y="297"/>
+			<point x="520" y="263"/>
+		</contour>
+		<contour>
+			<point x="440" y="360" type="line"/>
+			<point x="440" y="560" type="line"/>
+			<point x="520" y="560" type="line"/>
+			<point x="520" y="360" type="line"/>
+		</contour>
+	</outline>
+</glyph>

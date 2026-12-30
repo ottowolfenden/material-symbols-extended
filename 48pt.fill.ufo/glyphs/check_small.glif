@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="check_small" format="2">
+	<unicode hex="F88B"/>
+	<advance width="960"/>
+	<outline>
+		<contour>
+			<point x="400" y="318" type="line"/>
+			<point x="713" y="631" type="line"/>
+			<point x="671" y="673" type="line"/>
+			<point x="400" y="402" type="line"/>
+			<point x="289" y="513" type="line"/>
+			<point x="247" y="471" type="line"/>
+		</contour>
+	</outline>
+</glyph>

@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="crossword" format="2">
+	<unicode hex="F5E5"/>
+	<advance width="960"/>
+	<outline>
+		<contour>
+			<point x="386" y="140" type="line"/>
+			<point x="386" y="326" type="line"/>
+			<point x="573" y="326" type="line"/>
+			<point x="573" y="140" type="line"/>
+		</contour>
+		<contour>
+			<point x="140" y="386" type="line"/>
+			<point x="140" y="573" type="line"/>
+			<point x="326" y="573" type="line"/>
+			<point x="326" y="386" type="line"/>
+		</contour>
+		<contour>
+			<point x="386" y="386" type="line"/>
+			<point x="386" y="573" type="line"/>
+			<point x="573" y="573" type="line"/>
+			<point x="573" y="386" type="line"/>
+		</contour>
+		<contour>
+			<point x="633" y="386" type="line"/>
+			<point x="633" y="573" type="line"/>
+			<point x="820" y="573" type="line"/>
+			<point x="820" y="386" type="line"/>
+		</contour>
+		<contour>
+			<point x="633" y="633" type="line"/>
+			<point x="633" y="820" type="line"/>
+			<point x="820" y="820" type="line"/>
+			<point x="820" y="633" type="line"/>
+		</contour>
+		<contour>
+			<point x="326" y="80" type="line"/>
+			<point x="633" y="80" type="line"/>
+			<point x="633" y="326" type="line"/>
+			<point x="880" y="326" type="line"/>
+			<point x="880" y="880" type="line"/>
+			<point x="573" y="880" type="line"/>
+			<point x="573" y="633" type="line"/>
+			<point x="80" y="633" type="line"/>
+			<point x="80" y="326" type="line"/>
+			<point x="326" y="326" type="line"/>
+		</contour>
+	</outline>
+</glyph>

@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="sports_soccer" format="2">
+	<unicode hex="EA2F"/>
+	<advance width="960"/>
+	<outline>
+		<contour>
+			<point x="480" y="80" type="qcurve"/>
+			<point x="563" y="80"/>
+			<point x="708" y="143"/>
+			<point x="817" y="252"/>
+			<point x="880" y="398"/>
+			<point x="880" y="563"/>
+			<point x="817" y="708"/>
+			<point x="708" y="817"/>
+			<point x="563" y="880"/>
+			<point x="480" y="880" type="qcurve"/>
+			<point x="398" y="880"/>
+			<point x="252" y="817"/>
+			<point x="143" y="708"/>
+			<point x="80" y="563"/>
+			<point x="80" y="398"/>
+			<point x="143" y="252"/>
+			<point x="252" y="143"/>
+			<point x="398" y="80"/>
+		</contour>
+		<contour>
+			<point x="685" y="573" type="line"/>
+			<point x="510" y="696" type="line"/>
+			<point x="510" y="766" type="line"/>
+			<point x="575" y="809" type="line"/>
+			<point x="638" y="789"/>
+			<point x="738" y="714"/>
+			<point x="772" y="661" type="qcurve"/>
+			<point x="754" y="597" type="line"/>
+		</contour>
+		<contour>
+			<point x="276" y="573" type="line"/>
+			<point x="211" y="597" type="line"/>
+			<point x="189" y="661" type="line"/>
+			<point x="223" y="714"/>
+			<point x="323" y="789"/>
+			<point x="386" y="809" type="qcurve"/>
+			<point x="450" y="766" type="line"/>
+			<point x="450" y="696" type="line"/>
+		</contour>
+		<contour>
+			<point x="222" y="253" type="line"/>
+			<point x="172" y="310"/>
+			<point x="140" y="429"/>
+			<point x="140" y="501" type="qcurve"/>
+			<point x="188" y="540" type="line"/>
+			<point x="259" y="516" type="line"/>
+			<point x="321" y="325" type="line"/>
+			<point x="282" y="260" type="line"/>
+		</contour>
+		<contour>
+			<point x="507" y="140"/>
+			<point x="453" y="140"/>
+			<point x="395" y="150"/>
+			<point x="369" y="158" type="qcurve"/>
+			<point x="336" y="230" type="line"/>
+			<point x="368" y="285" type="line"/>
+			<point x="593" y="285" type="line"/>
+			<point x="625" y="230" type="line"/>
+			<point x="592" y="158" type="line"/>
+			<point x="562" y="150"/>
+		</contour>
+		<contour>
+			<point x="374" y="345" type="line"/>
+			<point x="314" y="528" type="line"/>
+			<point x="480" y="645" type="line"/>
+			<point x="643" y="528" type="line"/>
+			<point x="582" y="345" type="line"/>
+		</contour>
+		<contour>
+			<point x="739" y="253" type="qcurve"/>
+			<point x="678" y="260" type="line"/>
+			<point x="640" y="325" type="line"/>
+			<point x="702" y="516" type="line"/>
+			<point x="772" y="534" type="line"/>
+			<point x="820" y="501" type="line"/>
+			<point x="820" y="429"/>
+			<point x="788" y="310"/>
+		</contour>
+	</outline>
+</glyph>
