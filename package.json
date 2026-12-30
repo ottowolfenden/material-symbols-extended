@@ -1,0 +1,24 @@
+{
+    "name": "material-symbols-extended",
+    "version": "0.0.0",
+    "description": "Variable Material Symbols fonts containing extra icons.",
+    "keywords": [
+        "font",
+        "icons",
+        "symbols",
+        "icon-font",
+        "material-symbols",
+        "material",
+        "material-design"
+    ],
+    "homepage": "https://github.com/ottowolfenden/material-symbols-extended#readme",
+    "bugs": {
+        "url": "https://github.com/ottowolfenden/material-symbols-extended/issues"
+    },
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/ottowolfenden/material-symbols-extended.git"
+    },
+    "license": "Apache-2.0",
+    "author": "Otto Wolfenden"
+}
