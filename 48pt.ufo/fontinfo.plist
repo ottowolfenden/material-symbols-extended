@@ -9,7 +9,7 @@
 		<key>descender</key>
 		<integer>-96</integer>
 		<key>familyName</key>
-		<string>Material Symbols Extended 48pt</string>
+		<string>Material Symbols Extended</string>
 		<key>italicAngle</key>
 		<integer>0</integer>
 		<key>openTypeHheaAscender</key>
@@ -19,7 +19,7 @@
 		<key>openTypeHheaLineGap</key>
 		<integer>0</integer>
 		<key>openTypeOS2Type</key>
-		<array />
+		<array/>
 		<key>openTypeOS2TypoAscender</key>
 		<integer>1056</integer>
 		<key>openTypeOS2TypoDescender</key>
