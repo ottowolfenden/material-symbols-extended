@@ -10,7 +10,8 @@
 
 6. generate a codepoints.json file so the fonts are easy to use (can continue doing this with python from the ttf produced)
 
-7. distribute variable and static fonts (ttf and woff2) as well as svgs (including original svgs) as an npm package (0 deps and no runtime, just the dist files). could also release in gh releases using gh actions
+7. distribute variable and static fonts (ttf and woff2) as well as svgs (including original svgs) as an npm package. could also release fonts in gh releases using gh actions. npm package will have json files for processing icons (JSON file(s) with codepoints, tags, isExtended etc.), easy font updating and subsetting. will also have easy way to download a zip containing specific SVGs.
+
 
 8. remove previous stuff and make /variable the project root
 
