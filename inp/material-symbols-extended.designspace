@@ -5,26 +5,30 @@
         <axis tag="FILL" name="Fill" minimum="0" default="0" maximum="1" />
     </axes>
     <sources>
-        <source filename="24pt.ufo" name="Master-24pt" familyname="MyFont" stylename="24pt">
+        <source filename="24pt.ufo" name="Master-24pt" familyname="Material Symbols Extended"
+            stylename="24pt">
             <location>
                 <dimension name="Optical Size" xvalue="24" />
                 <dimension name="Fill" xvalue="0" />
             </location>
         </source>
-        <source filename="24pt.fill.ufo" name="Master-24pt-Fill" familyname="MyFont"
+        <source filename="24pt.fill.ufo" name="Master-24pt-Fill"
+            familyname="Material Symbols Extended"
             stylename="24pt Fill">
             <location>
                 <dimension name="Optical Size" xvalue="24" />
                 <dimension name="Fill" xvalue="1" />
             </location>
         </source>
-        <source filename="48pt.ufo" name="Master-48pt" familyname="MyFont" stylename="48pt">
+        <source filename="48pt.ufo" name="Master-48pt" familyname="Material Symbols Extended"
+            stylename="48pt">
             <location>
                 <dimension name="Optical Size" xvalue="48" />
                 <dimension name="Fill" xvalue="0" />
             </location>
         </source>
-        <source filename="48pt.fill.ufo" name="Master-48pt-Fill" familyname="MyFont"
+        <source filename="48pt.fill.ufo" name="Master-48pt-Fill"
+            familyname="Material Symbols Extended"
             stylename="48pt Fill">
             <location>
                 <dimension name="Optical Size" xvalue="48" />
