@@ -1,0 +1,25 @@
+1. ~~script to copy over layercontents.plist, metainfo.plist and material-symbols-extended.designspace (no change)~~
+
+2. generate fontinfo.plist using inp/fontinfo.json (include ability to input version), maybe use node js with an xml library. then copy it into each dist/designspace master
+
+3. attempt to automate downloading original static fonts (24pt, 24pt-fill, 24pt 48pt, 48pt-fill) and combining into a variable font (place into inp/original/designspace and delete static). if too hard, for now can just manually convert and manually copy other glifs when updated
+
+4. download all original svgs and place into inp/original/svg (could get svgs directly from font if quicker)
+
+5. script to combine inp/original/svg with inp/extended/svg (throwing on duplicates), place in dist/svg
+
+6. move away from prepending underscores for all extended names and instead just check for ligature conflicts in the build script
+
+7. manually edit the path points of all the existing extended glyphs to create a standalone font with just the extended glyphs in inp/extended/designspace, then copy over the glifs into dist/designspace/*.ufo/glyphs. also copy over glifs from inp/original
+
+8. generate lib.plist (names of all glyphs from contents of original/font/24pt and extended/font/24pt.ufo/glyphs/*.glif). must handle edge cases, e.g .notdef is called _notdef
+
+9. generate contents.plist (to go in the dist/designspace/*.ufo/glyphs folders). contains a dict where `<key>`s are `<string>`s from lib.plist and values (`<strings>`) are the location of the glifs relative to the glyphs folder
+
+10. convert dist/designspace to dist/ttf and dist/ttf/static, then compress those to woff2
+
+11. generate a codepoints.json file and metadata.json so the fonts are easy to use (can continue doing this with python from the ttf produced)
+
+12. distribute variable and static fonts (ttf and woff2) as well as svgs (including original svgs) as an npm package. could also release fonts in gh releases using gh actions. npm package will have json files for processing icons (JSON file(s) with codepoints, tags, isExtended etc.), easy font updating and subsetting. will also have easy way to download a zip containing specific SVGs. probably can't use fonttools for subsetting since that must happen on devs' machines and cannot bundle python in an npm package. code for this will go in lib
+
+13. remove previous stuff and make /variable the project root

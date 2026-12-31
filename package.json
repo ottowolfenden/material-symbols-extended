@@ -20,5 +20,8 @@
         "url": "git+https://github.com/ottowolfenden/material-symbols-extended.git"
     },
     "license": "Apache-2.0",
-    "author": "Otto Wolfenden"
+    "author": "Otto Wolfenden",
+    "scripts": {
+        "build": "scripts/build.sh"
+    }
 }
