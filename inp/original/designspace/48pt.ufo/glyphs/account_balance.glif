@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="account_balance" format="2">
+	<unicode hex="E84F"/>
+	<advance width="960"/>
+	<outline>
+		<contour>
+			<point x="212" y="241" type="line"/>
+			<point x="272" y="241" type="line"/>
+			<point x="272" y="580" type="line"/>
+			<point x="212" y="580" type="line"/>
+		</contour>
+		<contour>
+			<point x="454" y="241" type="line"/>
+			<point x="514" y="241" type="line"/>
+			<point x="514" y="580" type="line"/>
+			<point x="454" y="580" type="line"/>
+		</contour>
+		<contour>
+			<point x="80" y="121" type="line"/>
+			<point x="880" y="121" type="line"/>
+			<point x="880" y="181" type="line"/>
+			<point x="80" y="181" type="line"/>
+		</contour>
+		<contour>
+			<point x="688" y="241" type="line"/>
+			<point x="748" y="241" type="line"/>
+			<point x="748" y="580" type="line"/>
+			<point x="688" y="580" type="line"/>
+		</contour>
+		<contour>
+			<point x="80" y="640" type="line"/>
+			<point x="880" y="640" type="line"/>
+			<point x="880" y="693" type="line"/>
+			<point x="480" y="921" type="line"/>
+			<point x="80" y="693" type="line"/>
+		</contour>
+		<contour>
+			<point x="214" y="700" type="line"/>
+			<point x="746" y="700" type="line"/>
+			<point x="480" y="700" type="line"/>
+		</contour>
+		<contour>
+			<point x="214" y="700" type="line"/>
+			<point x="480" y="852" type="line"/>
+			<point x="746" y="700" type="line"/>
+		</contour>
+	</outline>
+</glyph>

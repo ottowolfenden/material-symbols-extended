@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="edit_attributes.fill" format="2">
+	<advance width="960"/>
+	<outline>
+		<contour>
+			<point x="279" y="280" type="qcurve"/>
+			<point x="679" y="280" type="line"/>
+			<point x="762" y="280"/>
+			<point x="879" y="397"/>
+			<point x="879" y="563"/>
+			<point x="762" y="680"/>
+			<point x="679" y="680" type="qcurve"/>
+			<point x="279" y="680" type="line"/>
+			<point x="196" y="680"/>
+			<point x="79" y="563"/>
+			<point x="79" y="397"/>
+			<point x="196" y="280"/>
+		</contour>
+		<contour>
+			<point x="322" y="388" type="line"/>
+			<point x="240" y="470" type="line"/>
+			<point x="277" y="507" type="line"/>
+			<point x="322" y="462" type="line"/>
+			<point x="428" y="567" type="line"/>
+			<point x="465" y="530" type="line"/>
+		</contour>
+	</outline>
+</glyph>

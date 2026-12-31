@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="keyboard_tab_rtl" format="2">
+	<unicode hex="EC73"/>
+	<advance width="960"/>
+	<outline>
+		<contour>
+			<point x="140" y="240" type="line"/>
+			<point x="140" y="720" type="line"/>
+			<point x="80" y="720" type="line"/>
+			<point x="80" y="240" type="line"/>
+		</contour>
+		<contour>
+			<point x="480" y="239" type="line"/>
+			<point x="523" y="281" type="line"/>
+			<point x="354" y="450" type="line"/>
+			<point x="880" y="450" type="line"/>
+			<point x="880" y="510" type="line"/>
+			<point x="354" y="510" type="line"/>
+			<point x="522" y="679" type="line"/>
+			<point x="480" y="721" type="line"/>
+			<point x="239" y="480" type="line"/>
+		</contour>
+	</outline>
+</glyph>

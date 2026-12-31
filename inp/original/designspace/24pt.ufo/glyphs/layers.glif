@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="layers" format="2">
+	<unicode hex="E53B"/>
+	<advance width="960"/>
+	<outline>
+		<contour>
+			<point x="480" y="118" type="line"/>
+			<point x="840" y="398" type="line"/>
+			<point x="774" y="448" type="line"/>
+			<point x="480" y="220" type="line"/>
+			<point x="186" y="448" type="line"/>
+			<point x="120" y="398" type="line"/>
+		</contour>
+		<contour>
+			<point x="480" y="320" type="line"/>
+			<point x="840" y="600" type="line"/>
+			<point x="480" y="880" type="line"/>
+			<point x="120" y="600" type="line"/>
+		</contour>
+		<contour>
+			<point x="480" y="600" type="line"/>
+			<point x="480" y="600" type="line"/>
+			<point x="480" y="600" type="line"/>
+			<point x="480" y="600" type="line"/>
+		</contour>
+		<contour>
+			<point x="480" y="422" type="line"/>
+			<point x="250" y="600" type="line"/>
+			<point x="480" y="778" type="line"/>
+			<point x="710" y="600" type="line"/>
+		</contour>
+	</outline>
+</glyph>

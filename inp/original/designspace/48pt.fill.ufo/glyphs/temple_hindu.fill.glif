@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="temple_hindu.fill" format="2">
+	<advance width="960"/>
+	<outline>
+		<contour>
+			<point x="320" y="680" type="line"/>
+			<point x="640" y="680" type="line"/>
+			<point x="590" y="849" type="line"/>
+			<point x="590" y="920" type="line"/>
+			<point x="530" y="920" type="line"/>
+			<point x="530" y="840" type="line"/>
+			<point x="429" y="840" type="line"/>
+			<point x="429" y="920" type="line"/>
+			<point x="369" y="920" type="line"/>
+			<point x="369" y="844" type="line"/>
+		</contour>
+		<contour>
+			<point x="80" y="80" type="line"/>
+			<point x="430" y="80" type="line"/>
+			<point x="430" y="290" type="line"/>
+			<point x="530" y="290" type="line"/>
+			<point x="530" y="80" type="line"/>
+			<point x="880" y="80" type="line"/>
+			<point x="880" y="520" type="line"/>
+			<point x="820" y="520" type="line"/>
+			<point x="820" y="440" type="line"/>
+			<point x="713" y="440" type="line"/>
+			<point x="707" y="460" type="line"/>
+			<point x="253" y="460" type="line"/>
+			<point x="247" y="440" type="line"/>
+			<point x="140" y="440" type="line"/>
+			<point x="140" y="520" type="line"/>
+			<point x="80" y="520" type="line"/>
+		</contour>
+		<contour>
+			<point x="271" y="520" type="line"/>
+			<point x="689" y="520" type="line"/>
+			<point x="658" y="620" type="line"/>
+			<point x="302" y="620" type="line"/>
+		</contour>
+	</outline>
+</glyph>

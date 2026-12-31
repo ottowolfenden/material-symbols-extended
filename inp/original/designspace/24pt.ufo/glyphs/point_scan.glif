@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="point_scan" format="2">
+	<unicode hex="F70C"/>
+	<advance width="960"/>
+	<outline>
+		<contour>
+			<point x="447" y="400"/>
+			<point x="513" y="400"/>
+			<point x="560" y="447"/>
+			<point x="560" y="513"/>
+			<point x="513" y="560"/>
+			<point x="447" y="560"/>
+			<point x="400" y="513"/>
+			<point x="400" y="447"/>
+		</contour>
+		<contour>
+			<point x="440" y="640" type="line"/>
+			<point x="520" y="640" type="line"/>
+			<point x="520" y="840" type="line"/>
+			<point x="440" y="840" type="line"/>
+		</contour>
+		<contour>
+			<point x="440" y="120" type="line"/>
+			<point x="520" y="120" type="line"/>
+			<point x="520" y="320" type="line"/>
+			<point x="440" y="320" type="line"/>
+		</contour>
+		<contour>
+			<point x="640" y="440" type="line"/>
+			<point x="840" y="440" type="line"/>
+			<point x="840" y="520" type="line"/>
+			<point x="640" y="520" type="line"/>
+		</contour>
+		<contour>
+			<point x="120" y="440" type="line"/>
+			<point x="320" y="440" type="line"/>
+			<point x="320" y="520" type="line"/>
+			<point x="120" y="520" type="line"/>
+		</contour>
+	</outline>
+</glyph>

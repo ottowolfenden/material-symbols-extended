@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="flare" format="2">
+	<unicode hex="E3E4"/>
+	<advance width="960"/>
+	<outline>
+		<contour>
+			<point x="40" y="450" type="line"/>
+			<point x="272" y="450" type="line"/>
+			<point x="272" y="510" type="line"/>
+			<point x="40" y="510" type="line"/>
+		</contour>
+		<contour>
+			<point x="311" y="607" type="line"/>
+			<point x="353" y="649" type="line"/>
+			<point x="273" y="729" type="line"/>
+			<point x="231" y="687" type="line"/>
+		</contour>
+		<contour>
+			<point x="450" y="688" type="line"/>
+			<point x="510" y="688" type="line"/>
+			<point x="510" y="920" type="line"/>
+			<point x="450" y="920" type="line"/>
+		</contour>
+		<contour>
+			<point x="649" y="607" type="line"/>
+			<point x="729" y="687" type="line"/>
+			<point x="687" y="729" type="line"/>
+			<point x="607" y="649" type="line"/>
+		</contour>
+		<contour>
+			<point x="688" y="450" type="line"/>
+			<point x="920" y="450" type="line"/>
+			<point x="920" y="510" type="line"/>
+			<point x="688" y="510" type="line"/>
+		</contour>
+		<contour>
+			<point x="437" y="378"/>
+			<point x="523" y="378"/>
+			<point x="582" y="437"/>
+			<point x="582" y="523"/>
+			<point x="523" y="582"/>
+			<point x="437" y="582"/>
+			<point x="378" y="523"/>
+			<point x="378" y="437"/>
+		</contour>
+		<contour>
+			<point x="692" y="226" type="line"/>
+			<point x="734" y="268" type="line"/>
+			<point x="649" y="353" type="line"/>
+			<point x="607" y="311" type="line"/>
+		</contour>
+		<contour>
+			<point x="268" y="226" type="line"/>
+			<point x="353" y="311" type="line"/>
+			<point x="311" y="353" type="line"/>
+			<point x="226" y="268" type="line"/>
+		</contour>
+		<contour>
+			<point x="450" y="40" type="line"/>
+			<point x="510" y="40" type="line"/>
+			<point x="510" y="272" type="line"/>
+			<point x="450" y="272" type="line"/>
+		</contour>
+	</outline>
+</glyph>

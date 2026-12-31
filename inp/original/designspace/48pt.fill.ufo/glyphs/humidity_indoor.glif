@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="humidity_indoor" format="2">
+	<unicode hex="F558"/>
+	<advance width="960"/>
+	<outline>
+		<contour>
+			<point x="481" y="300" type="qcurve"/>
+			<point x="415" y="300"/>
+			<point x="320" y="392"/>
+			<point x="320" y="458" type="qcurve"/>
+			<point x="320" y="490"/>
+			<point x="344" y="547"/>
+			<point x="367" y="569" type="qcurve"/>
+			<point x="480" y="680" type="line"/>
+			<point x="593" y="569" type="line"/>
+			<point x="616" y="547"/>
+			<point x="640" y="490"/>
+			<point x="640" y="458" type="qcurve"/>
+			<point x="640" y="392"/>
+			<point x="547" y="300"/>
+		</contour>
+		<contour>
+			<point x="380" y="460" type="qcurve"/>
+			<point x="580" y="460" type="line"/>
+			<point x="580" y="479"/>
+			<point x="565" y="512"/>
+			<point x="551" y="526" type="qcurve"/>
+			<point x="480" y="596" type="line"/>
+			<point x="409" y="526" type="line"/>
+			<point x="395" y="512"/>
+			<point x="380" y="479"/>
+		</contour>
+		<contour>
+			<point x="160" y="160" type="line"/>
+			<point x="800" y="160" type="line"/>
+			<point x="800" y="640" type="line"/>
+			<point x="480" y="880" type="line"/>
+			<point x="160" y="640" type="line"/>
+		</contour>
+		<contour>
+			<point x="220" y="220" type="line"/>
+			<point x="220" y="614" type="line"/>
+			<point x="480" y="803" type="line"/>
+			<point x="740" y="614" type="line"/>
+			<point x="740" y="220" type="line"/>
+		</contour>
+		<contour>
+			<point x="220" y="220" type="line"/>
+			<point x="740" y="220" type="line"/>
+			<point x="740" y="614" type="line"/>
+			<point x="480" y="803" type="line"/>
+			<point x="220" y="614" type="line"/>
+		</contour>
+	</outline>
+</glyph>

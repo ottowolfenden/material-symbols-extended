@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="bookmark_heart.fill" format="2">
+	<advance width="960"/>
+	<outline>
+		<contour>
+			<point x="480" y="388" type="qcurve"/>
+			<point x="427" y="436"/>
+			<point x="365" y="497"/>
+			<point x="331" y="541"/>
+			<point x="320" y="573"/>
+			<point x="320" y="592" type="qcurve"/>
+			<point x="320" y="628"/>
+			<point x="372" y="680"/>
+			<point x="408" y="680" type="qcurve"/>
+			<point x="430" y="680"/>
+			<point x="468" y="663"/>
+			<point x="480" y="648" type="qcurve"/>
+			<point x="492" y="663"/>
+			<point x="531" y="680"/>
+			<point x="552" y="680" type="qcurve"/>
+			<point x="588" y="680"/>
+			<point x="640" y="628"/>
+			<point x="640" y="592" type="qcurve"/>
+			<point x="640" y="573"/>
+			<point x="628" y="540"/>
+			<point x="594" y="496"/>
+			<point x="531" y="435"/>
+		</contour>
+		<contour>
+			<point x="200" y="120" type="line"/>
+			<point x="480" y="240" type="line"/>
+			<point x="760" y="120" type="line"/>
+			<point x="760" y="760" type="line"/>
+			<point x="760" y="793"/>
+			<point x="713" y="840"/>
+			<point x="680" y="840" type="qcurve"/>
+			<point x="280" y="840" type="line"/>
+			<point x="247" y="840"/>
+			<point x="200" y="793"/>
+			<point x="200" y="760" type="qcurve"/>
+		</contour>
+	</outline>
+</glyph>

@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="store.fill" format="2">
+	<advance width="960"/>
+	<outline>
+		<contour>
+			<point x="165" y="733" type="line"/>
+			<point x="797" y="733" type="line"/>
+			<point x="797" y="793" type="line"/>
+			<point x="165" y="793" type="line"/>
+		</contour>
+		<contour>
+			<point x="170" y="166" type="line"/>
+			<point x="552" y="166" type="line"/>
+			<point x="552" y="411" type="line"/>
+			<point x="731" y="411" type="line"/>
+			<point x="731" y="166" type="line"/>
+			<point x="791" y="166" type="line"/>
+			<point x="791" y="411" type="line"/>
+			<point x="840" y="411" type="line"/>
+			<point x="840" y="471" type="line"/>
+			<point x="796" y="673" type="line"/>
+			<point x="165" y="673" type="line"/>
+			<point x="121" y="471" type="line"/>
+			<point x="121" y="411" type="line"/>
+			<point x="170" y="411" type="line"/>
+		</contour>
+		<contour>
+			<point x="230" y="226" type="line"/>
+			<point x="230" y="411" type="line"/>
+			<point x="492" y="411" type="line"/>
+			<point x="492" y="226" type="line"/>
+		</contour>
+	</outline>
+</glyph>

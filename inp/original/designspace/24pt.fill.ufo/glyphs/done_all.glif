@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="done_all" format="2">
+	<unicode hex="E877"/>
+	<advance width="960"/>
+	<outline>
+		<contour>
+			<point x="268" y="240" type="line"/>
+			<point x="325" y="296" type="line"/>
+			<point x="269" y="352" type="line"/>
+			<point x="269" y="352" type="line"/>
+			<point x="99" y="522" type="line"/>
+			<point x="42" y="466" type="line"/>
+		</contour>
+		<contour>
+			<point x="494" y="240" type="line"/>
+			<point x="918" y="664" type="line"/>
+			<point x="862" y="721" type="line"/>
+			<point x="494" y="353" type="line"/>
+			<point x="324" y="523" type="line"/>
+			<point x="268" y="466" type="line"/>
+		</contour>
+		<contour>
+			<point x="494" y="466" type="line"/>
+			<point x="692" y="664" type="line"/>
+			<point x="635" y="720" type="line"/>
+			<point x="437" y="522" type="line"/>
+		</contour>
+	</outline>
+</glyph>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="keyboard_arrow_up" format="2">
+	<unicode hex="E316"/>
+	<advance width="960"/>
+	<outline>
+		<contour>
+			<point x="480" y="528" type="line"/>
+			<point x="664" y="344" type="line"/>
+			<point x="720" y="400" type="line"/>
+			<point x="480" y="640" type="line"/>
+			<point x="240" y="400" type="line"/>
+			<point x="296" y="344" type="line"/>
+		</contour>
+	</outline>
+</glyph>

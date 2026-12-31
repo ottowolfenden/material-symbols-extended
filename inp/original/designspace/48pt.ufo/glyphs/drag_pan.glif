@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="drag_pan" format="2">
+	<unicode hex="F71E"/>
+	<advance width="960"/>
+	<outline>
+		<contour>
+			<point x="480" y="80" type="line"/>
+			<point x="643" y="243" type="line"/>
+			<point x="599" y="287" type="line"/>
+			<point x="510" y="198" type="line"/>
+			<point x="510" y="450" type="line"/>
+			<point x="762" y="450" type="line"/>
+			<point x="678" y="366" type="line"/>
+			<point x="722" y="322" type="line"/>
+			<point x="880" y="480" type="line"/>
+			<point x="722" y="638" type="line"/>
+			<point x="678" y="594" type="line"/>
+			<point x="762" y="510" type="line"/>
+			<point x="510" y="510" type="line"/>
+			<point x="510" y="762" type="line"/>
+			<point x="594" y="678" type="line"/>
+			<point x="638" y="722" type="line"/>
+			<point x="480" y="880" type="line"/>
+			<point x="322" y="722" type="line"/>
+			<point x="366" y="678" type="line"/>
+			<point x="450" y="762" type="line"/>
+			<point x="450" y="510" type="line"/>
+			<point x="198" y="510" type="line"/>
+			<point x="283" y="595" type="line"/>
+			<point x="239" y="639" type="line"/>
+			<point x="80" y="480" type="line"/>
+			<point x="238" y="322" type="line"/>
+			<point x="282" y="366" type="line"/>
+			<point x="198" y="450" type="line"/>
+			<point x="450" y="450" type="line"/>
+			<point x="450" y="198" type="line"/>
+			<point x="361" y="287" type="line"/>
+			<point x="317" y="243" type="line"/>
+		</contour>
+	</outline>
+</glyph>

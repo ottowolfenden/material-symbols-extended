@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="horizontal_rule" format="2">
+	<unicode hex="F108"/>
+	<advance width="960"/>
+	<outline>
+		<contour>
+			<point x="160" y="450" type="line"/>
+			<point x="800" y="450" type="line"/>
+			<point x="800" y="510" type="line"/>
+			<point x="160" y="510" type="line"/>
+		</contour>
+	</outline>
+</glyph>

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="leaderboard" format="2">
+	<unicode hex="F20C"/>
+	<advance width="960"/>
+	<outline>
+		<contour>
+			<point x="80" y="120" type="line"/>
+			<point x="80" y="600" type="line"/>
+			<point x="290" y="600" type="line"/>
+			<point x="290" y="120" type="line"/>
+		</contour>
+		<contour>
+			<point x="375" y="120" type="line"/>
+			<point x="375" y="840" type="line"/>
+			<point x="585" y="840" type="line"/>
+			<point x="585" y="120" type="line"/>
+		</contour>
+		<contour>
+			<point x="670" y="120" type="line"/>
+			<point x="670" y="520" type="line"/>
+			<point x="880" y="520" type="line"/>
+			<point x="880" y="120" type="line"/>
+		</contour>
+		<contour>
+			<point x="80" y="120" type="line"/>
+			<point x="880" y="120" type="line"/>
+			<point x="880" y="120" type="line"/>
+			<point x="880" y="120" type="line"/>
+			<point x="880" y="120" type="line"/>
+			<point x="80" y="120" type="line"/>
+			<point x="80" y="120" type="line"/>
+			<point x="80" y="120" type="line"/>
+		</contour>
+	</outline>
+</glyph>

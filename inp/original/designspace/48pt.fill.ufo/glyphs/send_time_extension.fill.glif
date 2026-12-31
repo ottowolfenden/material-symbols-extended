@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="send_time_extension.fill" format="2">
+	<advance width="960"/>
+	<outline>
+		<contour>
+			<point x="536" y="81" type="line"/>
+			<point x="920" y="273" type="line"/>
+			<point x="536" y="465" type="line"/>
+			<point x="536" y="317" type="line"/>
+			<point x="694" y="273" type="line"/>
+			<point x="536" y="229" type="line"/>
+		</contour>
+		<contour>
+			<point x="180" y="120" type="qcurve"/>
+			<point x="356" y="120" type="line"/>
+			<point x="361" y="168"/>
+			<point x="427" y="231"/>
+			<point x="476" y="226" type="qcurve"/>
+			<point x="476" y="562" type="line"/>
+			<point x="806" y="397" type="line"/>
+			<point x="806" y="746" type="line"/>
+			<point x="806" y="770"/>
+			<point x="770" y="806"/>
+			<point x="746" y="806" type="qcurve"/>
+			<point x="573" y="806" type="line"/>
+			<point x="562" y="846"/>
+			<point x="505" y="900"/>
+			<point x="425" y="900"/>
+			<point x="368" y="846"/>
+			<point x="357" y="806" type="qcurve"/>
+			<point x="180" y="806" type="line"/>
+			<point x="156" y="806"/>
+			<point x="120" y="770"/>
+			<point x="120" y="746" type="qcurve"/>
+			<point x="120" y="570" type="line"/>
+			<point x="164" y="565"/>
+			<point x="227" y="506"/>
+			<point x="227" y="463" type="qcurve"/>
+			<point x="227" y="420"/>
+			<point x="164" y="361"/>
+			<point x="120" y="356" type="qcurve"/>
+			<point x="120" y="180" type="line"/>
+			<point x="120" y="156"/>
+			<point x="156" y="120"/>
+		</contour>
+	</outline>
+</glyph>

@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="grid_3x3" format="2">
+	<unicode hex="F015"/>
+	<advance width="960"/>
+	<outline>
+		<contour>
+			<point x="320" y="160" type="line"/>
+			<point x="400" y="160" type="line"/>
+			<point x="400" y="320" type="line"/>
+			<point x="560" y="320" type="line"/>
+			<point x="560" y="160" type="line"/>
+			<point x="640" y="160" type="line"/>
+			<point x="640" y="320" type="line"/>
+			<point x="800" y="320" type="line"/>
+			<point x="800" y="400" type="line"/>
+			<point x="640" y="400" type="line"/>
+			<point x="640" y="560" type="line"/>
+			<point x="800" y="560" type="line"/>
+			<point x="800" y="640" type="line"/>
+			<point x="640" y="640" type="line"/>
+			<point x="640" y="800" type="line"/>
+			<point x="560" y="800" type="line"/>
+			<point x="560" y="640" type="line"/>
+			<point x="400" y="640" type="line"/>
+			<point x="400" y="800" type="line"/>
+			<point x="320" y="800" type="line"/>
+			<point x="320" y="640" type="line"/>
+			<point x="160" y="640" type="line"/>
+			<point x="160" y="560" type="line"/>
+			<point x="320" y="560" type="line"/>
+			<point x="320" y="400" type="line"/>
+			<point x="160" y="400" type="line"/>
+			<point x="160" y="320" type="line"/>
+			<point x="320" y="320" type="line"/>
+		</contour>
+		<contour>
+			<point x="400" y="400" type="line"/>
+			<point x="400" y="560" type="line"/>
+			<point x="560" y="560" type="line"/>
+			<point x="560" y="400" type="line"/>
+		</contour>
+	</outline>
+</glyph>

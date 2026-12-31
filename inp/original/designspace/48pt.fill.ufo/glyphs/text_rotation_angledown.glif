@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="text_rotation_angledown" format="2">
+	<unicode hex="E93C"/>
+	<advance width="960"/>
+	<outline>
+		<contour>
+			<point x="420" y="120" type="line"/>
+			<point x="600" y="120" type="line"/>
+			<point x="600" y="300" type="line"/>
+			<point x="540" y="300" type="line"/>
+			<point x="540" y="222" type="line"/>
+			<point x="134" y="628" type="line"/>
+			<point x="92" y="586" type="line"/>
+			<point x="498" y="180" type="line"/>
+			<point x="420" y="180" type="line"/>
+		</contour>
+		<contour>
+			<point x="605" y="357" type="line"/>
+			<point x="800" y="786" type="line"/>
+			<point x="760" y="826" type="line"/>
+			<point x="331" y="632" type="line"/>
+			<point x="371" y="593" type="line"/>
+			<point x="486" y="647" type="line"/>
+			<point x="620" y="511" type="line"/>
+			<point x="566" y="397" type="line"/>
+		</contour>
+		<contour>
+			<point x="530" y="669" type="line"/>
+			<point x="739" y="768" type="line"/>
+			<point x="741" y="765" type="line"/>
+			<point x="642" y="555" type="line"/>
+		</contour>
+	</outline>
+</glyph>

@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="comedy_mask.fill" format="2">
+	<advance width="960"/>
+	<outline>
+		<contour>
+			<point x="544" y="285"/>
+			<point x="416" y="285"/>
+			<point x="326" y="375"/>
+			<point x="326" y="439" type="qcurve"/>
+			<point x="634" y="439" type="line"/>
+			<point x="634" y="375"/>
+		</contour>
+		<contour>
+			<point x="480" y="80" type="qcurve"/>
+			<point x="555" y="80"/>
+			<point x="686" y="137"/>
+			<point x="783" y="234"/>
+			<point x="840" y="365"/>
+			<point x="840" y="439" type="qcurve"/>
+			<point x="840" y="880" type="line"/>
+			<point x="120" y="880" type="line"/>
+			<point x="120" y="439" type="line"/>
+			<point x="120" y="365"/>
+			<point x="177" y="234"/>
+			<point x="274" y="137"/>
+			<point x="405" y="80"/>
+		</contour>
+		<contour>
+			<point x="285" y="603" type="line"/>
+			<point x="285" y="632"/>
+			<point x="327" y="674"/>
+			<point x="356" y="674" type="qcurve"/>
+			<point x="385" y="674"/>
+			<point x="427" y="632"/>
+			<point x="427" y="603" type="qcurve"/>
+		</contour>
+		<contour>
+			<point x="532" y="603" type="line"/>
+			<point x="532" y="632"/>
+			<point x="574" y="674"/>
+			<point x="604" y="674" type="qcurve"/>
+			<point x="633" y="674"/>
+			<point x="675" y="632"/>
+			<point x="675" y="603" type="qcurve"/>
+		</contour>
+	</outline>
+</glyph>

@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="battery_6_bar" format="2">
+	<unicode hex="EBD2"/>
+	<unicode hex="F0A1"/>
+	<advance width="960"/>
+	<outline>
+		<contour>
+			<point x="320" y="80" type="qcurve"/>
+			<point x="640" y="80" type="line"/>
+			<point x="657" y="80"/>
+			<point x="680" y="103"/>
+			<point x="680" y="120" type="qcurve"/>
+			<point x="680" y="760" type="line"/>
+			<point x="680" y="777"/>
+			<point x="657" y="800"/>
+			<point x="640" y="800" type="qcurve"/>
+			<point x="560" y="800" type="line"/>
+			<point x="560" y="880" type="line"/>
+			<point x="400" y="880" type="line"/>
+			<point x="400" y="800" type="line"/>
+			<point x="320" y="800" type="line"/>
+			<point x="303" y="800"/>
+			<point x="280" y="777"/>
+			<point x="280" y="760" type="qcurve"/>
+			<point x="280" y="120" type="line"/>
+			<point x="280" y="103"/>
+			<point x="303" y="80"/>
+		</contour>
+		<contour>
+			<point x="360" y="640" type="line"/>
+			<point x="360" y="720" type="line"/>
+			<point x="600" y="720" type="line"/>
+			<point x="600" y="640" type="line"/>
+		</contour>
+	</outline>
+</glyph>

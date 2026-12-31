@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="landscape" format="2">
+	<unicode hex="E3F7"/>
+	<unicode hex="E564"/>
+	<advance width="960"/>
+	<outline>
+		<contour>
+			<point x="40" y="240" type="line"/>
+			<point x="920" y="240" type="line"/>
+			<point x="560" y="720" type="line"/>
+			<point x="397" y="503" type="line"/>
+			<point x="435" y="453" type="line"/>
+			<point x="560" y="619" type="line"/>
+			<point x="800" y="300" type="line"/>
+			<point x="475" y="300" type="line"/>
+			<point x="280" y="560" type="line"/>
+		</contour>
+		<contour>
+			<point x="550" y="300" type="line"/>
+			<point x="550" y="300" type="line"/>
+			<point x="550" y="300" type="line"/>
+			<point x="550" y="300" type="line"/>
+		</contour>
+		<contour>
+			<point x="160" y="300" type="line"/>
+			<point x="280" y="460" type="line"/>
+			<point x="400" y="300" type="line"/>
+		</contour>
+		<contour>
+			<point x="160" y="300" type="line"/>
+			<point x="400" y="300" type="line"/>
+			<point x="280" y="300" type="line"/>
+		</contour>
+	</outline>
+</glyph>

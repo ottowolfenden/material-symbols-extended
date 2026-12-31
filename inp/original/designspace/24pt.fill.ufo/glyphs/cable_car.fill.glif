@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="cable_car.fill" format="2">
+	<advance width="960"/>
+	<outline>
+		<contour>
+			<point x="280" y="120" type="line"/>
+			<point x="680" y="120" type="line"/>
+			<point x="680" y="160" type="line"/>
+			<point x="840" y="160" type="line"/>
+			<point x="840" y="240" type="line"/>
+			<point x="800" y="240" type="line"/>
+			<point x="800" y="720" type="line"/>
+			<point x="840" y="720" type="line"/>
+			<point x="840" y="800" type="line"/>
+			<point x="707" y="800" type="line"/>
+			<point x="680" y="880" type="line"/>
+			<point x="280" y="880" type="line"/>
+			<point x="253" y="800" type="line"/>
+			<point x="120" y="800" type="line"/>
+			<point x="120" y="720" type="line"/>
+			<point x="160" y="720" type="line"/>
+			<point x="160" y="240" type="line"/>
+			<point x="120" y="240" type="line"/>
+			<point x="120" y="160" type="line"/>
+			<point x="280" y="160" type="line"/>
+		</contour>
+		<contour>
+			<point x="505" y="280"/>
+			<point x="455" y="280"/>
+			<point x="420" y="315"/>
+			<point x="420" y="365"/>
+			<point x="455" y="400"/>
+			<point x="505" y="400"/>
+			<point x="540" y="365"/>
+			<point x="540" y="315"/>
+		</contour>
+		<contour>
+			<point x="240" y="520" type="line"/>
+			<point x="240" y="660" type="line"/>
+			<point x="240" y="685"/>
+			<point x="275" y="720"/>
+			<point x="325" y="720"/>
+			<point x="360" y="685"/>
+			<point x="360" y="660" type="qcurve"/>
+			<point x="360" y="520" type="line"/>
+		</contour>
+		<contour>
+			<point x="420" y="520" type="line"/>
+			<point x="420" y="660" type="line"/>
+			<point x="420" y="685"/>
+			<point x="455" y="720"/>
+			<point x="505" y="720"/>
+			<point x="540" y="685"/>
+			<point x="540" y="660" type="qcurve"/>
+			<point x="540" y="520" type="line"/>
+		</contour>
+		<contour>
+			<point x="600" y="520" type="line"/>
+			<point x="600" y="660" type="line"/>
+			<point x="600" y="685"/>
+			<point x="635" y="720"/>
+			<point x="685" y="720"/>
+			<point x="720" y="685"/>
+			<point x="720" y="660" type="qcurve"/>
+			<point x="720" y="520" type="line"/>
+		</contour>
+	</outline>
+</glyph>

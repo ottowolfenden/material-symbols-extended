@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="scatter_plot.fill" format="2">
+	<advance width="960"/>
+	<outline>
+		<contour>
+			<point x="630" y="120"/>
+			<point x="754" y="120"/>
+			<point x="840" y="206"/>
+			<point x="840" y="330"/>
+			<point x="754" y="416"/>
+			<point x="630" y="416"/>
+			<point x="544" y="330"/>
+			<point x="544" y="206"/>
+		</contour>
+		<contour>
+			<point x="206" y="250"/>
+			<point x="330" y="250"/>
+			<point x="416" y="336"/>
+			<point x="416" y="460"/>
+			<point x="330" y="546"/>
+			<point x="206" y="546"/>
+			<point x="120" y="460"/>
+			<point x="120" y="336"/>
+		</contour>
+		<contour>
+			<point x="375" y="584"/>
+			<point x="499" y="584"/>
+			<point x="585" y="670"/>
+			<point x="585" y="794"/>
+			<point x="499" y="880"/>
+			<point x="375" y="880"/>
+			<point x="289" y="794"/>
+			<point x="289" y="670"/>
+		</contour>
+	</outline>
+</glyph>

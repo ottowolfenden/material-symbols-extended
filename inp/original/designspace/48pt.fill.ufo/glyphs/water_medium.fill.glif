@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="water_medium.fill" format="2">
+	<advance width="960"/>
+	<outline>
+		<contour>
+			<point x="227" y="453" type="qcurve"/>
+			<point x="187" y="820" type="line"/>
+			<point x="773" y="820" type="line"/>
+			<point x="734" y="470" type="line"/>
+			<point x="696" y="470" type="line"/>
+			<point x="665" y="470"/>
+			<point x="611" y="480"/>
+			<point x="560" y="494" type="qcurve"/>
+			<point x="533" y="502"/>
+			<point x="474" y="510"/>
+			<point x="444" y="510" type="qcurve"/>
+			<point x="388" y="510"/>
+			<point x="275" y="480"/>
+		</contour>
+		<contour>
+			<point x="262" y="80" type="qcurve"/>
+			<point x="698" y="80" type="line"/>
+			<point x="721" y="80"/>
+			<point x="756" y="110"/>
+			<point x="758" y="133" type="qcurve"/>
+			<point x="840" y="880" type="line"/>
+			<point x="120" y="880" type="line"/>
+			<point x="202" y="133" type="line"/>
+			<point x="204" y="110"/>
+			<point x="239" y="80"/>
+		</contour>
+	</outline>
+</glyph>

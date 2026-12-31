@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="near_me_disabled" format="2">
+	<unicode hex="F1EF"/>
+	<advance width="960"/>
+	<outline>
+		<contour>
+			<point x="527" y="120" type="line"/>
+			<point x="570" y="120" type="line"/>
+			<point x="651" y="337" type="line"/>
+			<point x="870" y="118" type="line"/>
+			<point x="913" y="161" type="line"/>
+			<point x="161" y="913" type="line"/>
+			<point x="118" y="870" type="line"/>
+			<point x="337" y="651" type="line"/>
+			<point x="120" y="570" type="line"/>
+			<point x="120" y="527" type="line"/>
+			<point x="413" y="413" type="line"/>
+		</contour>
+		<contour>
+			<point x="698" y="462" type="line"/>
+			<point x="840" y="840" type="line"/>
+			<point x="462" y="698" type="line"/>
+			<point x="510" y="650" type="line"/>
+			<point x="737" y="737" type="line"/>
+			<point x="650" y="510" type="line"/>
+		</contour>
+		<contour>
+			<point x="545" y="234" type="line"/>
+			<point x="459" y="459" type="line"/>
+			<point x="235" y="545" type="line"/>
+			<point x="385" y="603" type="line"/>
+			<point x="603" y="385" type="line"/>
+		</contour>
+		<contour>
+			<point x="510" y="650" type="line"/>
+			<point x="650" y="510" type="line"/>
+			<point x="737" y="737" type="line"/>
+		</contour>
+		<contour>
+			<point x="235" y="545" type="line"/>
+			<point x="459" y="459" type="line"/>
+			<point x="545" y="234" type="line"/>
+			<point x="603" y="385" type="line"/>
+			<point x="385" y="603" type="line"/>
+		</contour>
+	</outline>
+</glyph>

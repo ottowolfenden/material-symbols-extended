@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="metro" format="2">
+	<unicode hex="F474"/>
+	<advance width="960"/>
+	<outline>
+		<contour>
+			<point x="120" y="120" type="line"/>
+			<point x="220" y="120" type="line"/>
+			<point x="220" y="675" type="line"/>
+			<point x="435" y="121" type="line"/>
+			<point x="525" y="121" type="line"/>
+			<point x="740" y="679" type="line"/>
+			<point x="740" y="120" type="line"/>
+			<point x="840" y="120" type="line"/>
+			<point x="840" y="840" type="line"/>
+			<point x="692" y="840" type="line"/>
+			<point x="480" y="283" type="line"/>
+			<point x="267" y="840" type="line"/>
+			<point x="120" y="840" type="line"/>
+		</contour>
+	</outline>
+</glyph>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="keyboard_double_arrow_left" format="2">
+	<unicode hex="EAC3"/>
+	<advance width="960"/>
+	<outline>
+		<contour>
+			<point x="453" y="241" type="line"/>
+			<point x="495" y="283" type="line"/>
+			<point x="297" y="481" type="line"/>
+			<point x="495" y="679" type="line"/>
+			<point x="453" y="721" type="line"/>
+			<point x="213" y="481" type="line"/>
+		</contour>
+		<contour>
+			<point x="706" y="241" type="line"/>
+			<point x="748" y="283" type="line"/>
+			<point x="550" y="481" type="line"/>
+			<point x="748" y="679" type="line"/>
+			<point x="706" y="721" type="line"/>
+			<point x="466" y="481" type="line"/>
+		</contour>
+	</outline>
+</glyph>

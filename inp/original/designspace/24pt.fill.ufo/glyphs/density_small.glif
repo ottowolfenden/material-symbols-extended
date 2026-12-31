@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="density_small" format="2">
+	<unicode hex="EBA8"/>
+	<advance width="960"/>
+	<outline>
+		<contour>
+			<point x="120" y="80" type="line"/>
+			<point x="840" y="80" type="line"/>
+			<point x="840" y="160" type="line"/>
+			<point x="120" y="160" type="line"/>
+		</contour>
+		<contour>
+			<point x="120" y="320" type="line"/>
+			<point x="840" y="320" type="line"/>
+			<point x="840" y="400" type="line"/>
+			<point x="120" y="400" type="line"/>
+		</contour>
+		<contour>
+			<point x="120" y="560" type="line"/>
+			<point x="840" y="560" type="line"/>
+			<point x="840" y="640" type="line"/>
+			<point x="120" y="640" type="line"/>
+		</contour>
+		<contour>
+			<point x="120" y="800" type="line"/>
+			<point x="840" y="800" type="line"/>
+			<point x="840" y="880" type="line"/>
+			<point x="120" y="880" type="line"/>
+		</contour>
+	</outline>
+</glyph>

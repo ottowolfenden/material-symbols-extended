@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="books_movies_and_music" format="2">
+	<unicode hex="EF82"/>
+	<advance width="960"/>
+	<outline>
+		<contour>
+			<point x="160" y="80" type="qcurve"/>
+			<point x="522" y="80" type="line"/>
+			<point x="462" y="140" type="line"/>
+			<point x="180" y="140" type="line"/>
+			<point x="180" y="683" type="line"/>
+			<point x="614" y="683" type="line"/>
+			<point x="614" y="535" type="line"/>
+			<point x="674" y="535" type="line"/>
+			<point x="674" y="703" type="line"/>
+			<point x="674" y="720"/>
+			<point x="651" y="743"/>
+			<point x="634" y="743" type="qcurve"/>
+			<point x="581" y="743" type="line"/>
+			<point x="581" y="858" type="line"/>
+			<point x="581" y="880"/>
+			<point x="546" y="888"/>
+			<point x="529" y="880" type="qcurve"/>
+			<point x="148" y="743" type="line"/>
+			<point x="137" y="741"/>
+			<point x="120" y="713"/>
+			<point x="120" y="702" type="qcurve"/>
+			<point x="120" y="120" type="line"/>
+			<point x="120" y="103"/>
+			<point x="143" y="80"/>
+		</contour>
+		<contour>
+			<point x="327" y="743" type="line"/>
+			<point x="521" y="814" type="line"/>
+			<point x="521" y="743" type="line"/>
+		</contour>
+		<contour>
+			<point x="602" y="85"/>
+			<point x="768" y="85"/>
+			<point x="880" y="197"/>
+			<point x="880" y="363"/>
+			<point x="768" y="475"/>
+			<point x="602" y="475"/>
+			<point x="490" y="363"/>
+			<point x="490" y="197"/>
+		</contour>
+		<contour>
+			<point x="628" y="187" type="line"/>
+			<point x="628" y="373" type="line"/>
+			<point x="771" y="280" type="line"/>
+		</contour>
+		<contour>
+			<point x="462" y="140" type="line"/>
+			<point x="449" y="164"/>
+			<point x="430" y="235"/>
+			<point x="430" y="280" type="qcurve"/>
+			<point x="430" y="369"/>
+			<point x="540" y="516"/>
+			<point x="614" y="535" type="qcurve"/>
+			<point x="614" y="683" type="line"/>
+			<point x="180" y="683" type="line"/>
+			<point x="180" y="140" type="line"/>
+		</contour>
+	</outline>
+</glyph>

@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="shift_lock_off" format="2">
+	<unicode hex="F483"/>
+	<advance width="960"/>
+	<outline>
+		<contour>
+			<point x="140" y="80" type="line"/>
+			<point x="820" y="80" type="line"/>
+			<point x="820" y="140" type="line"/>
+			<point x="140" y="140" type="line"/>
+		</contour>
+		<contour>
+			<point x="320" y="220" type="line"/>
+			<point x="640" y="220" type="line"/>
+			<point x="640" y="320" type="line"/>
+			<point x="580" y="380" type="line"/>
+			<point x="580" y="280" type="line"/>
+			<point x="380" y="280" type="line"/>
+			<point x="380" y="490" type="line"/>
+			<point x="247" y="490" type="line"/>
+			<point x="345" y="615" type="line"/>
+			<point x="302" y="658" type="line"/>
+			<point x="120" y="430" type="line"/>
+			<point x="320" y="430" type="line"/>
+		</contour>
+		<contour>
+			<point x="616" y="430" type="line"/>
+			<point x="840" y="430" type="line"/>
+			<point x="480" y="880" type="line"/>
+			<point x="340" y="705" type="line"/>
+			<point x="383" y="662" type="line"/>
+			<point x="480" y="786" type="line"/>
+			<point x="713" y="490" type="line"/>
+			<point x="556" y="490" type="line"/>
+		</contour>
+		<contour>
+			<point x="833" y="41" type="line"/>
+			<point x="876" y="84" type="line"/>
+			<point x="69" y="891" type="line"/>
+			<point x="26" y="848" type="line"/>
+		</contour>
+		<contour>
+			<point x="383" y="662" type="line"/>
+			<point x="556" y="490" type="line"/>
+			<point x="713" y="490" type="line"/>
+			<point x="480" y="786" type="line"/>
+		</contour>
+		<contour>
+			<point x="580" y="380" type="line"/>
+			<point x="345" y="615" type="line"/>
+			<point x="247" y="490" type="line"/>
+			<point x="380" y="490" type="line"/>
+			<point x="380" y="280" type="line"/>
+			<point x="580" y="280" type="line"/>
+		</contour>
+	</outline>
+</glyph>

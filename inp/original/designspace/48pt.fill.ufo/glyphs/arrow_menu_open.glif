@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="arrow_menu_open" format="2">
+	<unicode hex="F3D2"/>
+	<advance width="960"/>
+	<outline>
+		<contour>
+			<point x="360" y="120" type="line"/>
+			<point x="420" y="120" type="line"/>
+			<point x="420" y="840" type="line"/>
+			<point x="360" y="840" type="line"/>
+		</contour>
+		<contour>
+			<point x="535" y="301" type="line"/>
+			<point x="720" y="480" type="line"/>
+			<point x="535" y="659" type="line"/>
+		</contour>
+	</outline>
+</glyph>

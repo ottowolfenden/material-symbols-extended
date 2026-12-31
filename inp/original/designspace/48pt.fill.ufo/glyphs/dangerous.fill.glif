@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="dangerous.fill" format="2">
+	<advance width="960"/>
+	<outline>
+		<contour>
+			<point x="330" y="120" type="line"/>
+			<point x="630" y="120" type="line"/>
+			<point x="840" y="330" type="line"/>
+			<point x="840" y="630" type="line"/>
+			<point x="630" y="840" type="line"/>
+			<point x="330" y="840" type="line"/>
+			<point x="120" y="630" type="line"/>
+			<point x="120" y="330" type="line"/>
+		</contour>
+		<contour>
+			<point x="357" y="315" type="line"/>
+			<point x="315" y="357" type="line"/>
+			<point x="438" y="480" type="line"/>
+			<point x="315" y="603" type="line"/>
+			<point x="357" y="645" type="line"/>
+			<point x="480" y="522" type="line"/>
+			<point x="603" y="645" type="line"/>
+			<point x="645" y="603" type="line"/>
+			<point x="522" y="480" type="line"/>
+			<point x="645" y="357" type="line"/>
+			<point x="603" y="315" type="line"/>
+			<point x="480" y="438" type="line"/>
+		</contour>
+	</outline>
+</glyph>

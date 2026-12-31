@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="highlighter_size_1" format="2">
+	<unicode hex="F76B"/>
+	<advance width="960"/>
+	<outline>
+		<contour>
+			<point x="268" y="212" type="line"/>
+			<point x="279" y="201"/>
+			<point x="313" y="201"/>
+			<point x="324" y="212" type="qcurve"/>
+			<point x="748" y="635" type="line"/>
+			<point x="760" y="647"/>
+			<point x="760" y="680"/>
+			<point x="748" y="692" type="qcurve"/>
+			<point x="692" y="748" type="line"/>
+			<point x="680" y="760"/>
+			<point x="647" y="760"/>
+			<point x="635" y="748" type="qcurve"/>
+			<point x="212" y="325" type="line"/>
+			<point x="200" y="313"/>
+			<point x="200" y="280"/>
+			<point x="212" y="268" type="qcurve"/>
+		</contour>
+	</outline>
+</glyph>

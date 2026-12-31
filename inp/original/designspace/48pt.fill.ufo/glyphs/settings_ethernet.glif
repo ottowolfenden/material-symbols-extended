@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="settings_ethernet" format="2">
+	<unicode hex="E8BE"/>
+	<advance width="960"/>
+	<outline>
+		<contour>
+			<point x="680" y="240" type="line"/>
+			<point x="920" y="480" type="line"/>
+			<point x="680" y="720" type="line"/>
+			<point x="638" y="678" type="line"/>
+			<point x="834" y="480" type="line"/>
+			<point x="638" y="282" type="line"/>
+		</contour>
+		<contour>
+			<point x="280" y="240" type="line"/>
+			<point x="322" y="282" type="line"/>
+			<point x="126" y="480" type="line"/>
+			<point x="322" y="678" type="line"/>
+			<point x="280" y="720" type="line"/>
+			<point x="40" y="480" type="line"/>
+		</contour>
+		<contour>
+			<point x="306" y="445"/>
+			<point x="334" y="445"/>
+			<point x="355" y="466"/>
+			<point x="355" y="494"/>
+			<point x="334" y="515"/>
+			<point x="306" y="515"/>
+			<point x="285" y="494"/>
+			<point x="285" y="466"/>
+		</contour>
+		<contour>
+			<point x="466" y="445"/>
+			<point x="494" y="445"/>
+			<point x="515" y="466"/>
+			<point x="515" y="494"/>
+			<point x="494" y="515"/>
+			<point x="466" y="515"/>
+			<point x="445" y="494"/>
+			<point x="445" y="466"/>
+		</contour>
+		<contour>
+			<point x="626" y="445"/>
+			<point x="654" y="445"/>
+			<point x="675" y="466"/>
+			<point x="675" y="494"/>
+			<point x="654" y="515"/>
+			<point x="626" y="515"/>
+			<point x="605" y="494"/>
+			<point x="605" y="466"/>
+		</contour>
+	</outline>
+</glyph>

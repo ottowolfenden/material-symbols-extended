@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="electric_bolt" format="2">
+	<unicode hex="EC1C"/>
+	<advance width="960"/>
+	<outline>
+		<contour>
+			<point x="286" y="79" type="line"/>
+			<point x="345" y="79" type="line"/>
+			<point x="840" y="534" type="line"/>
+			<point x="503" y="574" type="line"/>
+			<point x="674" y="881" type="line"/>
+			<point x="615" y="881" type="line"/>
+			<point x="120" y="426" type="line"/>
+			<point x="457" y="386" type="line"/>
+		</contour>
+		<contour>
+			<point x="453" y="266" type="line"/>
+			<point x="551" y="435" type="line"/>
+			<point x="254" y="470" type="line"/>
+			<point x="507" y="694" type="line"/>
+			<point x="408" y="525" type="line"/>
+			<point x="705" y="489" type="line"/>
+		</contour>
+		<contour>
+			<point x="453" y="266" type="line"/>
+			<point x="705" y="489" type="line"/>
+			<point x="408" y="525" type="line"/>
+			<point x="507" y="694" type="line"/>
+			<point x="254" y="470" type="line"/>
+			<point x="551" y="435" type="line"/>
+		</contour>
+	</outline>
+</glyph>

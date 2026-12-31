@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="line_start_diamond" format="2">
+	<unicode hex="F815"/>
+	<advance width="960"/>
+	<outline>
+		<contour>
+			<point x="360" y="285" type="line"/>
+			<point x="165" y="480" type="line"/>
+			<point x="360" y="675" type="line"/>
+			<point x="555" y="480" type="line"/>
+		</contour>
+		<contour>
+			<point x="360" y="200" type="line"/>
+			<point x="610" y="450" type="line"/>
+			<point x="880" y="450" type="line"/>
+			<point x="880" y="510" type="line"/>
+			<point x="610" y="510" type="line"/>
+			<point x="360" y="760" type="line"/>
+			<point x="80" y="480" type="line"/>
+		</contour>
+		<contour>
+			<point x="360" y="285" type="line"/>
+			<point x="555" y="480" type="line"/>
+			<point x="360" y="675" type="line"/>
+			<point x="165" y="480" type="line"/>
+		</contour>
+	</outline>
+</glyph>

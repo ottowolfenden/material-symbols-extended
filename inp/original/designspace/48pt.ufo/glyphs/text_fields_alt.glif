@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="text_fields_alt" format="2">
+	<unicode hex="E9F1"/>
+	<advance width="960"/>
+	<outline>
+		<contour>
+			<point x="80" y="120" type="line"/>
+			<point x="880" y="120" type="line"/>
+			<point x="880" y="180" type="line"/>
+			<point x="80" y="180" type="line"/>
+		</contour>
+		<contour>
+			<point x="780" y="280" type="line"/>
+			<point x="820" y="280" type="line"/>
+			<point x="820" y="840" type="line"/>
+			<point x="780" y="840" type="line"/>
+		</contour>
+		<contour>
+			<point x="160" y="280" type="line"/>
+			<point x="235" y="280" type="line"/>
+			<point x="292" y="431" type="line"/>
+			<point x="548" y="431" type="line"/>
+			<point x="605" y="280" type="line"/>
+			<point x="680" y="280" type="line"/>
+			<point x="460" y="840" type="line"/>
+			<point x="380" y="840" type="line"/>
+		</contour>
+		<contour>
+			<point x="316" y="494" type="line"/>
+			<point x="418" y="765" type="line"/>
+			<point x="422" y="765" type="line"/>
+			<point x="524" y="494" type="line"/>
+		</contour>
+	</outline>
+</glyph>

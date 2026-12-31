@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="pergola" format="2">
+	<unicode hex="E203"/>
+	<advance width="960"/>
+	<outline>
+		<contour>
+			<point x="120" y="120" type="line"/>
+			<point x="180" y="120" type="line"/>
+			<point x="180" y="580" type="line"/>
+			<point x="780" y="580" type="line"/>
+			<point x="780" y="120" type="line"/>
+			<point x="840" y="120" type="line"/>
+			<point x="840" y="850" type="line"/>
+			<point x="840" y="863"/>
+			<point x="823" y="880"/>
+			<point x="797" y="880"/>
+			<point x="780" y="863"/>
+			<point x="780" y="850" type="qcurve"/>
+			<point x="780" y="800" type="line"/>
+			<point x="180" y="800" type="line"/>
+			<point x="180" y="850" type="line"/>
+			<point x="180" y="863"/>
+			<point x="163" y="880"/>
+			<point x="137" y="880"/>
+			<point x="120" y="863"/>
+			<point x="120" y="850" type="qcurve"/>
+		</contour>
+		<contour>
+			<point x="180" y="640" type="line"/>
+			<point x="180" y="740" type="line"/>
+			<point x="780" y="740" type="line"/>
+			<point x="780" y="640" type="line"/>
+		</contour>
+		<contour>
+			<point x="450" y="120" type="line"/>
+			<point x="510" y="120" type="line"/>
+			<point x="510" y="250" type="line"/>
+			<point x="630" y="250" type="line"/>
+			<point x="630" y="310" type="line"/>
+			<point x="330" y="310" type="line"/>
+			<point x="330" y="250" type="line"/>
+			<point x="450" y="250" type="line"/>
+		</contour>
+		<contour>
+			<point x="180" y="640" type="line"/>
+			<point x="180" y="640" type="line"/>
+			<point x="180" y="740" type="line"/>
+			<point x="180" y="740" type="line"/>
+		</contour>
+	</outline>
+</glyph>

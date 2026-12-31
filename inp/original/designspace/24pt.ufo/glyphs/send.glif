@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="send" format="2">
+	<unicode hex="E163"/>
+	<advance width="960"/>
+	<outline>
+		<contour>
+			<point x="120" y="160" type="line"/>
+			<point x="880" y="480" type="line"/>
+			<point x="120" y="800" type="line"/>
+		</contour>
+		<contour>
+			<point x="200" y="280" type="line"/>
+			<point x="200" y="420" type="line"/>
+			<point x="440" y="480" type="line"/>
+			<point x="200" y="540" type="line"/>
+			<point x="200" y="680" type="line"/>
+			<point x="674" y="480" type="line"/>
+		</contour>
+		<contour>
+			<point x="200" y="280" type="line"/>
+			<point x="200" y="420" type="line"/>
+			<point x="200" y="420" type="line"/>
+			<point x="200" y="540" type="line"/>
+			<point x="200" y="540" type="line"/>
+			<point x="200" y="680" type="line"/>
+			<point x="200" y="480" type="line"/>
+		</contour>
+	</outline>
+</glyph>

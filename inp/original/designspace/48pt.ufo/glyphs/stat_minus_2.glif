@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="stat_minus_2" format="2">
+	<unicode hex="E69C"/>
+	<advance width="960"/>
+	<outline>
+		<contour>
+			<point x="480" y="200" type="line"/>
+			<point x="720" y="440" type="line"/>
+			<point x="678" y="482" type="line"/>
+			<point x="480" y="284" type="line"/>
+			<point x="282" y="482" type="line"/>
+			<point x="240" y="440" type="line"/>
+		</contour>
+		<contour>
+			<point x="480" y="453" type="line"/>
+			<point x="720" y="693" type="line"/>
+			<point x="678" y="735" type="line"/>
+			<point x="480" y="537" type="line"/>
+			<point x="282" y="735" type="line"/>
+			<point x="240" y="693" type="line"/>
+		</contour>
+	</outline>
+</glyph>

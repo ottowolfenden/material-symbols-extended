@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="folder_info.fill" format="2">
+	<advance width="960"/>
+	<outline>
+		<contour>
+			<point x="140" y="160" type="qcurve"/>
+			<point x="459" y="160" type="line"/>
+			<point x="445" y="186"/>
+			<point x="432" y="244"/>
+			<point x="432" y="274" type="qcurve"/>
+			<point x="432" y="380"/>
+			<point x="580" y="529"/>
+			<point x="686" y="529" type="qcurve"/>
+			<point x="743" y="529"/>
+			<point x="844" y="481"/>
+			<point x="880" y="438" type="qcurve"/>
+			<point x="880" y="680" type="line"/>
+			<point x="880" y="703"/>
+			<point x="843" y="740"/>
+			<point x="820" y="740" type="qcurve"/>
+			<point x="481" y="740" type="line"/>
+			<point x="421" y="800" type="line"/>
+			<point x="140" y="800" type="line"/>
+			<point x="116" y="800"/>
+			<point x="80" y="763"/>
+			<point x="80" y="740" type="qcurve"/>
+			<point x="80" y="220" type="line"/>
+			<point x="80" y="197"/>
+			<point x="116" y="160"/>
+		</contour>
+		<contour>
+			<point x="605" y="80"/>
+			<point x="767" y="80"/>
+			<point x="880" y="193"/>
+			<point x="880" y="355"/>
+			<point x="767" y="468"/>
+			<point x="605" y="468"/>
+			<point x="492" y="355"/>
+			<point x="492" y="193"/>
+		</contour>
+		<contour>
+			<point x="666" y="154" type="line"/>
+			<point x="666" y="314" type="line"/>
+			<point x="706" y="314" type="line"/>
+			<point x="706" y="154" type="line"/>
+		</contour>
+		<contour>
+			<point x="694" y="354"/>
+			<point x="678" y="354"/>
+			<point x="666" y="366"/>
+			<point x="666" y="382"/>
+			<point x="678" y="394"/>
+			<point x="694" y="394"/>
+			<point x="706" y="382"/>
+			<point x="706" y="366"/>
+		</contour>
+	</outline>
+</glyph>

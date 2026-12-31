@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="step_into" format="2">
+	<unicode hex="F701"/>
+	<advance width="960"/>
+	<outline>
+		<contour>
+			<point x="430" y="80"/>
+			<point x="530" y="80"/>
+			<point x="600" y="150"/>
+			<point x="600" y="250"/>
+			<point x="530" y="320"/>
+			<point x="430" y="320"/>
+			<point x="360" y="250"/>
+			<point x="360" y="150"/>
+		</contour>
+		<contour>
+			<point x="480" y="400" type="line"/>
+			<point x="680" y="600" type="line"/>
+			<point x="623" y="656" type="line"/>
+			<point x="520" y="553" type="line"/>
+			<point x="520" y="880" type="line"/>
+			<point x="440" y="880" type="line"/>
+			<point x="440" y="553" type="line"/>
+			<point x="336" y="656" type="line"/>
+			<point x="280" y="600" type="line"/>
+		</contour>
+	</outline>
+</glyph>

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="trip_origin" format="2">
+	<unicode hex="E57B"/>
+	<advance width="960"/>
+	<outline>
+		<contour>
+			<point x="398" y="80"/>
+			<point x="563" y="80"/>
+			<point x="708" y="143"/>
+			<point x="817" y="252"/>
+			<point x="880" y="398"/>
+			<point x="880" y="563"/>
+			<point x="817" y="708"/>
+			<point x="708" y="817"/>
+			<point x="563" y="880"/>
+			<point x="398" y="880"/>
+			<point x="252" y="817"/>
+			<point x="143" y="708"/>
+			<point x="80" y="563"/>
+			<point x="80" y="398"/>
+			<point x="143" y="252"/>
+			<point x="252" y="143"/>
+		</contour>
+		<contour>
+			<point x="580" y="240"/>
+			<point x="380" y="240"/>
+			<point x="240" y="380"/>
+			<point x="240" y="580"/>
+			<point x="380" y="720"/>
+			<point x="580" y="720"/>
+			<point x="720" y="580"/>
+			<point x="720" y="380"/>
+		</contour>
+	</outline>
+</glyph>

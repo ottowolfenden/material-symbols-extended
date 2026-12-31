@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="tools_flat_head" format="2">
+	<unicode hex="F8CB"/>
+	<advance width="960"/>
+	<outline>
+		<contour>
+			<point x="320" y="120" type="line"/>
+			<point x="640" y="120" type="line"/>
+			<point x="640" y="180" type="line"/>
+			<point x="320" y="180" type="line"/>
+		</contour>
+		<contour>
+			<point x="320" y="240" type="line"/>
+			<point x="640" y="240" type="line"/>
+			<point x="680" y="520" type="line"/>
+			<point x="600" y="840" type="line"/>
+			<point x="360" y="840" type="line"/>
+			<point x="280" y="520" type="line"/>
+		</contour>
+		<contour>
+			<point x="372" y="300" type="line"/>
+			<point x="344" y="490" type="line"/>
+			<point x="615" y="490" type="line"/>
+			<point x="588" y="300" type="line"/>
+		</contour>
+		<contour>
+			<point x="349" y="550" type="line"/>
+			<point x="406" y="780" type="line"/>
+			<point x="554" y="780" type="line"/>
+			<point x="611" y="550" type="line"/>
+		</contour>
+		<contour>
+			<point x="588" y="300" type="line"/>
+			<point x="615" y="490" type="line"/>
+			<point x="344" y="490" type="line"/>
+			<point x="372" y="300" type="line"/>
+		</contour>
+	</outline>
+</glyph>

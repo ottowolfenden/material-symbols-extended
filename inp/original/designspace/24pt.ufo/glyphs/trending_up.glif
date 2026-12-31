@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="trending_up" format="2">
+	<unicode hex="E8E5"/>
+	<advance width="960"/>
+	<outline>
+		<contour>
+			<point x="136" y="240" type="line"/>
+			<point x="376" y="480" type="line"/>
+			<point x="536" y="320" type="line"/>
+			<point x="800" y="584" type="line"/>
+			<point x="800" y="480" type="line"/>
+			<point x="880" y="480" type="line"/>
+			<point x="880" y="720" type="line"/>
+			<point x="640" y="720" type="line"/>
+			<point x="640" y="640" type="line"/>
+			<point x="744" y="640" type="line"/>
+			<point x="536" y="434" type="line"/>
+			<point x="376" y="594" type="line"/>
+			<point x="80" y="296" type="line"/>
+		</contour>
+	</outline>
+</glyph>

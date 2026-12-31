@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="polymer" format="2">
+	<unicode hex="E8AB"/>
+	<advance width="960"/>
+	<outline>
+		<contour>
+			<point x="198" y="160" type="line"/>
+			<point x="354" y="160" type="line"/>
+			<point x="681" y="694" type="line"/>
+			<point x="802" y="480" type="line"/>
+			<point x="623" y="160" type="line"/>
+			<point x="760" y="160" type="line"/>
+			<point x="940" y="480" type="line"/>
+			<point x="759" y="800" type="line"/>
+			<point x="607" y="800" type="line"/>
+			<point x="278" y="264" type="line"/>
+			<point x="158" y="480" type="line"/>
+			<point x="337" y="800" type="line"/>
+			<point x="200" y="800" type="line"/>
+			<point x="20" y="480" type="line"/>
+		</contour>
+	</outline>
+</glyph>

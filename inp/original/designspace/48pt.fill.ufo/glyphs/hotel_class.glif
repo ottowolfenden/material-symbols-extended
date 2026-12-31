@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="hotel_class" format="2">
+	<unicode hex="E743"/>
+	<advance width="960"/>
+	<outline>
+		<contour>
+			<point x="668" y="380" type="line"/>
+			<point x="719" y="158" type="line"/>
+			<point x="793" y="113" type="line"/>
+			<point x="736" y="359" type="line"/>
+			<point x="925" y="521" type="line"/>
+			<point x="840" y="528" type="line"/>
+		</contour>
+		<contour>
+			<point x="575" y="669" type="line"/>
+			<point x="642" y="663" type="line"/>
+			<point x="550" y="880" type="line"/>
+			<point x="518" y="803" type="line"/>
+		</contour>
+		<contour>
+			<point x="263" y="245" type="line"/>
+			<point x="305" y="423" type="line"/>
+			<point x="167" y="543" type="line"/>
+			<point x="349" y="559" type="line"/>
+			<point x="420" y="726" type="line"/>
+			<point x="491" y="558" type="line"/>
+			<point x="673" y="542" type="line"/>
+			<point x="535" y="422" type="line"/>
+			<point x="577" y="244" type="line"/>
+			<point x="420" y="339" type="line"/>
+		</contour>
+		<contour>
+			<point x="173" y="120" type="line"/>
+			<point x="420" y="269" type="line"/>
+			<point x="667" y="120" type="line"/>
+			<point x="602" y="401" type="line"/>
+			<point x="820" y="590" type="line"/>
+			<point x="532" y="615" type="line"/>
+			<point x="420" y="880" type="line"/>
+			<point x="308" y="615" type="line"/>
+			<point x="20" y="590" type="line"/>
+			<point x="238" y="401" type="line"/>
+		</contour>
+		<contour>
+			<point x="263" y="245" type="line"/>
+			<point x="305" y="423" type="line"/>
+			<point x="167" y="543" type="line"/>
+			<point x="349" y="559" type="line"/>
+			<point x="420" y="726" type="line"/>
+			<point x="491" y="558" type="line"/>
+			<point x="673" y="542" type="line"/>
+			<point x="535" y="422" type="line"/>
+			<point x="577" y="244" type="line"/>
+			<point x="420" y="339" type="line"/>
+		</contour>
+	</outline>
+</glyph>

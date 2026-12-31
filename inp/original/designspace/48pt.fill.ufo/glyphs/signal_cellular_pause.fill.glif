@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="signal_cellular_pause.fill" format="2">
+	<advance width="960"/>
+	<outline>
+		<contour>
+			<point x="80" y="80" type="line"/>
+			<point x="570" y="80" type="line"/>
+			<point x="570" y="390" type="line"/>
+			<point x="880" y="390" type="line"/>
+			<point x="880" y="880" type="line"/>
+		</contour>
+		<contour>
+			<point x="790" y="80" type="line"/>
+			<point x="850" y="80" type="line"/>
+			<point x="850" y="310" type="line"/>
+			<point x="790" y="310" type="line"/>
+		</contour>
+		<contour>
+			<point x="650" y="80" type="line"/>
+			<point x="710" y="80" type="line"/>
+			<point x="710" y="310" type="line"/>
+			<point x="650" y="310" type="line"/>
+		</contour>
+	</outline>
+</glyph>

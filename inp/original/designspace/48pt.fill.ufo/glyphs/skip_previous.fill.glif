@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="skip_previous.fill" format="2">
+	<advance width="960"/>
+	<outline>
+		<contour>
+			<point x="220" y="240" type="line"/>
+			<point x="280" y="240" type="line"/>
+			<point x="280" y="720" type="line"/>
+			<point x="220" y="720" type="line"/>
+		</contour>
+		<contour>
+			<point x="740" y="240" type="line"/>
+			<point x="740" y="720" type="line"/>
+			<point x="394" y="480" type="line"/>
+		</contour>
+	</outline>
+</glyph>

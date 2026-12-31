@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="school.fill" format="2">
+	<advance width="960"/>
+	<outline>
+		<contour>
+			<point x="860" y="283" type="line"/>
+			<point x="920" y="283" type="line"/>
+			<point x="920" y="600" type="line"/>
+			<point x="479" y="840" type="line"/>
+			<point x="40" y="600" type="line"/>
+			<point x="479" y="360" type="line"/>
+			<point x="860" y="565" type="line"/>
+		</contour>
+		<contour>
+			<point x="479" y="120" type="line"/>
+			<point x="769" y="279" type="line"/>
+			<point x="769" y="489" type="line"/>
+			<point x="479" y="330" type="line"/>
+			<point x="189" y="489" type="line"/>
+			<point x="189" y="279" type="line"/>
+		</contour>
+	</outline>
+</glyph>

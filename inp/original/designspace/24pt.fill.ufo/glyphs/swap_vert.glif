@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="swap_vert" format="2">
+	<unicode hex="E0C3"/>
+	<unicode hex="E8D5"/>
+	<advance width="960"/>
+	<outline>
+		<contour>
+			<point x="320" y="440" type="line"/>
+			<point x="400" y="440" type="line"/>
+			<point x="400" y="727" type="line"/>
+			<point x="503" y="624" type="line"/>
+			<point x="560" y="680" type="line"/>
+			<point x="360" y="880" type="line"/>
+			<point x="160" y="680" type="line"/>
+			<point x="217" y="624" type="line"/>
+			<point x="320" y="727" type="line"/>
+		</contour>
+		<contour>
+			<point x="600" y="80" type="line"/>
+			<point x="800" y="280" type="line"/>
+			<point x="743" y="336" type="line"/>
+			<point x="640" y="233" type="line"/>
+			<point x="640" y="520" type="line"/>
+			<point x="560" y="520" type="line"/>
+			<point x="560" y="233" type="line"/>
+			<point x="457" y="336" type="line"/>
+			<point x="400" y="280" type="line"/>
+		</contour>
+	</outline>
+</glyph>

@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="location_searching" format="2">
+	<unicode hex="E1B4"/>
+	<unicode hex="E1B7"/>
+	<advance width="960"/>
+	<outline>
+		<contour>
+			<point x="440" y="40" type="line"/>
+			<point x="520" y="40" type="line"/>
+			<point x="520" y="120" type="line"/>
+			<point x="645" y="134"/>
+			<point x="824" y="313"/>
+			<point x="838" y="438" type="qcurve"/>
+			<point x="918" y="438" type="line"/>
+			<point x="918" y="518" type="line"/>
+			<point x="838" y="518" type="line"/>
+			<point x="824" y="643"/>
+			<point x="645" y="822"/>
+			<point x="520" y="836" type="qcurve"/>
+			<point x="520" y="916" type="line"/>
+			<point x="440" y="916" type="line"/>
+			<point x="440" y="836" type="line"/>
+			<point x="315" y="822"/>
+			<point x="136" y="643"/>
+			<point x="122" y="518" type="qcurve"/>
+			<point x="42" y="518" type="line"/>
+			<point x="42" y="438" type="line"/>
+			<point x="122" y="438" type="line"/>
+			<point x="136" y="313"/>
+			<point x="315" y="134"/>
+			<point x="440" y="120" type="qcurve"/>
+		</contour>
+		<contour>
+			<point x="596" y="198"/>
+			<point x="364" y="198"/>
+			<point x="200" y="362"/>
+			<point x="200" y="594"/>
+			<point x="364" y="758"/>
+			<point x="596" y="758"/>
+			<point x="760" y="594"/>
+			<point x="760" y="362"/>
+		</contour>
+	</outline>
+</glyph>

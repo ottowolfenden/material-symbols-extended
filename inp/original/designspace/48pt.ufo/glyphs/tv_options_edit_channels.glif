@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="tv_options_edit_channels" format="2">
+	<unicode hex="E1DD"/>
+	<advance width="960"/>
+	<outline>
+		<contour>
+			<point x="80" y="330" type="line"/>
+			<point x="140" y="330" type="line"/>
+			<point x="140" y="390" type="line"/>
+			<point x="80" y="390" type="line"/>
+		</contour>
+		<contour>
+			<point x="80" y="495" type="line"/>
+			<point x="140" y="495" type="line"/>
+			<point x="140" y="555" type="line"/>
+			<point x="80" y="555" type="line"/>
+		</contour>
+		<contour>
+			<point x="80" y="660" type="line"/>
+			<point x="140" y="660" type="line"/>
+			<point x="140" y="720" type="line"/>
+			<point x="80" y="720" type="line"/>
+		</contour>
+		<contour>
+			<point x="235" y="330" type="line"/>
+			<point x="396" y="330" type="line"/>
+			<point x="396" y="390" type="line"/>
+			<point x="235" y="390" type="line"/>
+		</contour>
+		<contour>
+			<point x="235" y="495" type="line"/>
+			<point x="776" y="495" type="line"/>
+			<point x="776" y="555" type="line"/>
+			<point x="235" y="555" type="line"/>
+		</contour>
+		<contour>
+			<point x="235" y="660" type="line"/>
+			<point x="776" y="660" type="line"/>
+			<point x="776" y="720" type="line"/>
+			<point x="235" y="720" type="line"/>
+		</contour>
+		<contour>
+			<point x="641" y="160" type="line"/>
+			<point x="920" y="439" type="line"/>
+			<point x="877" y="481" type="line"/>
+			<point x="642" y="246" type="line"/>
+			<point x="519" y="371" type="line"/>
+			<point x="476" y="328" type="line"/>
+		</contour>
+	</outline>
+</glyph>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="stairs_2" format="2">
+	<unicode hex="F46C"/>
+	<advance width="960"/>
+	<outline>
+		<contour>
+			<point x="80" y="200" type="line"/>
+			<point x="387" y="200" type="line"/>
+			<point x="387" y="450" type="line"/>
+			<point x="634" y="450" type="line"/>
+			<point x="634" y="700" type="line"/>
+			<point x="880" y="700" type="line"/>
+			<point x="880" y="760" type="line"/>
+			<point x="573" y="760" type="line"/>
+			<point x="573" y="510" type="line"/>
+			<point x="327" y="510" type="line"/>
+			<point x="327" y="260" type="line"/>
+			<point x="80" y="260" type="line"/>
+		</contour>
+	</outline>
+</glyph>

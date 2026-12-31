@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="airline_seat_legroom_extra" format="2">
+	<unicode hex="E633"/>
+	<advance width="960"/>
+	<outline>
+		<contour>
+			<point x="520" y="280" type="line"/>
+			<point x="520" y="360" type="line"/>
+			<point x="160" y="360" type="line"/>
+			<point x="160" y="360"/>
+			<point x="160" y="360"/>
+			<point x="160" y="360" type="qcurve"/>
+			<point x="160" y="840" type="line"/>
+			<point x="80" y="840" type="line"/>
+			<point x="80" y="360" type="line"/>
+			<point x="80" y="327"/>
+			<point x="127" y="280"/>
+			<point x="160" y="280" type="qcurve"/>
+		</contour>
+		<contour>
+			<point x="736" y="120" type="line"/>
+			<point x="886" y="188" type="line"/>
+			<point x="909" y="199"/>
+			<point x="926" y="247"/>
+			<point x="914" y="270" type="qcurve"/>
+			<point x="902" y="292"/>
+			<point x="855" y="307"/>
+			<point x="832" y="296" type="qcurve"/>
+			<point x="788" y="276" type="line"/>
+			<point x="652" y="554" type="line"/>
+			<point x="641" y="575"/>
+			<point x="603" y="600"/>
+			<point x="580" y="600" type="qcurve"/>
+			<point x="460" y="600" type="line"/>
+			<point x="460" y="840" type="line"/>
+			<point x="220" y="840" type="line"/>
+			<point x="220" y="520" type="line"/>
+			<point x="220" y="470"/>
+			<point x="290" y="400"/>
+			<point x="340" y="400" type="qcurve"/>
+			<point x="600" y="400" type="line"/>
+		</contour>
+	</outline>
+</glyph>

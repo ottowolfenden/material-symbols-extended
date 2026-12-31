@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="camera_video.fill" format="2">
+	<advance width="960"/>
+	<outline>
+		<contour>
+			<point x="447" y="480"/>
+			<point x="513" y="480"/>
+			<point x="560" y="527"/>
+			<point x="560" y="593"/>
+			<point x="513" y="640"/>
+			<point x="447" y="640"/>
+			<point x="400" y="593"/>
+			<point x="400" y="527"/>
+		</contour>
+		<contour>
+			<point x="260" y="600" type="qcurve"/>
+			<point x="243" y="600"/>
+			<point x="220" y="623"/>
+			<point x="220" y="640" type="qcurve"/>
+			<point x="220" y="657"/>
+			<point x="243" y="680"/>
+			<point x="260" y="680" type="qcurve"/>
+			<point x="277" y="680"/>
+			<point x="300" y="657"/>
+			<point x="300" y="640" type="qcurve"/>
+			<point x="300" y="623"/>
+			<point x="277" y="600"/>
+		</contour>
+		<contour>
+			<point x="160" y="120" type="line"/>
+			<point x="800" y="120" type="line"/>
+			<point x="800" y="200" type="line"/>
+			<point x="671" y="200" type="line"/>
+			<point x="650" y="284" type="line"/>
+			<point x="749" y="301"/>
+			<point x="880" y="456"/>
+			<point x="880" y="560" type="qcurve"/>
+			<point x="880" y="677"/>
+			<point x="717" y="840"/>
+			<point x="600" y="840" type="qcurve"/>
+			<point x="360" y="840" type="line"/>
+			<point x="243" y="840"/>
+			<point x="80" y="677"/>
+			<point x="80" y="560" type="qcurve"/>
+			<point x="80" y="456"/>
+			<point x="211" y="301"/>
+			<point x="310" y="284" type="qcurve"/>
+			<point x="289" y="200" type="line"/>
+			<point x="160" y="200" type="line"/>
+		</contour>
+		<contour>
+			<point x="546" y="400"/>
+			<point x="414" y="400"/>
+			<point x="320" y="494"/>
+			<point x="320" y="626"/>
+			<point x="414" y="720"/>
+			<point x="546" y="720"/>
+			<point x="640" y="626"/>
+			<point x="640" y="494"/>
+		</contour>
+	</outline>
+</glyph>

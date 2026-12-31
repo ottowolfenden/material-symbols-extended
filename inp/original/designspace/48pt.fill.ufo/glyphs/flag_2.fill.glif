@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="flag_2.fill" format="2">
+	<advance width="960"/>
+	<outline>
+		<contour>
+			<point x="200" y="80" type="line"/>
+			<point x="260" y="80" type="line"/>
+			<point x="260" y="452" type="line"/>
+			<point x="840" y="452" type="line"/>
+			<point x="749" y="646" type="line"/>
+			<point x="840" y="840" type="line"/>
+			<point x="200" y="840" type="line"/>
+		</contour>
+	</outline>
+</glyph>

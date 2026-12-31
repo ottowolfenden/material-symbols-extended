@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="ramen_dining.fill" format="2">
+	<advance width="960"/>
+	<outline>
+		<contour>
+			<point x="320" y="80" type="line"/>
+			<point x="640" y="80" type="line"/>
+			<point x="640" y="150" type="line"/>
+			<point x="747" y="192"/>
+			<point x="880" y="368"/>
+			<point x="880" y="480" type="qcurve"/>
+			<point x="880" y="480" type="line"/>
+			<point x="420" y="480" type="line"/>
+			<point x="420" y="640" type="line"/>
+			<point x="880" y="640" type="line"/>
+			<point x="880" y="700" type="line"/>
+			<point x="420" y="700" type="line"/>
+			<point x="420" y="768" type="line"/>
+			<point x="880" y="820" type="line"/>
+			<point x="880" y="880" type="line"/>
+			<point x="160" y="800" type="line"/>
+			<point x="160" y="480" type="line"/>
+			<point x="80" y="480" type="line"/>
+			<point x="80" y="480" type="line"/>
+			<point x="80" y="368"/>
+			<point x="213" y="192"/>
+			<point x="320" y="150" type="qcurve"/>
+		</contour>
+		<contour>
+			<point x="320" y="700" type="line"/>
+			<point x="320" y="757" type="line"/>
+			<point x="360" y="762" type="line"/>
+			<point x="360" y="700" type="line"/>
+		</contour>
+		<contour>
+			<point x="220" y="700" type="line"/>
+			<point x="220" y="746" type="line"/>
+			<point x="260" y="750" type="line"/>
+			<point x="260" y="700" type="line"/>
+		</contour>
+		<contour>
+			<point x="320" y="480" type="line"/>
+			<point x="320" y="640" type="line"/>
+			<point x="360" y="640" type="line"/>
+			<point x="360" y="480" type="line"/>
+		</contour>
+		<contour>
+			<point x="220" y="480" type="line"/>
+			<point x="220" y="640" type="line"/>
+			<point x="260" y="640" type="line"/>
+			<point x="260" y="480" type="line"/>
+		</contour>
+	</outline>
+</glyph>

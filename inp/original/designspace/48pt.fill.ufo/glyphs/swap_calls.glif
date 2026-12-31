@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="swap_calls" format="2">
+	<unicode hex="E0D7"/>
+	<advance width="960"/>
+	<outline>
+		<contour>
+			<point x="230" y="200" type="line"/>
+			<point x="380" y="350" type="line"/>
+			<point x="335" y="395" type="line"/>
+			<point x="260" y="320" type="line"/>
+			<point x="260" y="645" type="line"/>
+			<point x="260" y="684"/>
+			<point x="316" y="740"/>
+			<point x="394" y="740"/>
+			<point x="450" y="684"/>
+			<point x="450" y="645" type="qcurve"/>
+			<point x="450" y="356" type="line"/>
+			<point x="450" y="291"/>
+			<point x="540" y="201"/>
+			<point x="670" y="201"/>
+			<point x="760" y="291"/>
+			<point x="760" y="356" type="qcurve"/>
+			<point x="760" y="680" type="line"/>
+			<point x="835" y="605" type="line"/>
+			<point x="880" y="650" type="line"/>
+			<point x="730" y="800" type="line"/>
+			<point x="580" y="650" type="line"/>
+			<point x="625" y="605" type="line"/>
+			<point x="700" y="680" type="line"/>
+			<point x="700" y="356" type="line"/>
+			<point x="700" y="317"/>
+			<point x="644" y="261"/>
+			<point x="566" y="261"/>
+			<point x="510" y="317"/>
+			<point x="510" y="356" type="qcurve"/>
+			<point x="510" y="645" type="line"/>
+			<point x="510" y="710"/>
+			<point x="420" y="800"/>
+			<point x="290" y="800"/>
+			<point x="200" y="710"/>
+			<point x="200" y="645" type="qcurve"/>
+			<point x="200" y="320" type="line"/>
+			<point x="125" y="395" type="line"/>
+			<point x="80" y="350" type="line"/>
+		</contour>
+	</outline>
+</glyph>

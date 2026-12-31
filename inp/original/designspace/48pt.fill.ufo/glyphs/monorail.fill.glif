@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="monorail.fill" format="2">
+	<advance width="960"/>
+	<outline>
+		<contour>
+			<point x="450" y="263" type="line"/>
+			<point x="450" y="140" type="line"/>
+			<point x="243" y="140" type="line"/>
+			<point x="243" y="80" type="line"/>
+			<point x="717" y="80" type="line"/>
+			<point x="717" y="140" type="line"/>
+			<point x="510" y="140" type="line"/>
+			<point x="510" y="263" type="line"/>
+		</contour>
+		<contour>
+			<point x="280" y="880" type="line"/>
+			<point x="229" y="880"/>
+			<point x="160" y="810"/>
+			<point x="160" y="760" type="qcurve"/>
+			<point x="160" y="305" type="line"/>
+			<point x="160" y="261"/>
+			<point x="221" y="200"/>
+			<point x="265" y="200" type="qcurve"/>
+			<point x="390" y="200" type="line"/>
+			<point x="390" y="320" type="line"/>
+			<point x="570" y="320" type="line"/>
+			<point x="570" y="200" type="line"/>
+			<point x="695" y="200" type="line"/>
+			<point x="739" y="200"/>
+			<point x="800" y="261"/>
+			<point x="800" y="305" type="qcurve"/>
+			<point x="800" y="760" type="line"/>
+			<point x="800" y="810"/>
+			<point x="730" y="880"/>
+			<point x="680" y="880" type="qcurve"/>
+		</contour>
+		<contour>
+			<point x="220" y="700" type="line"/>
+			<point x="740" y="700" type="line"/>
+			<point x="740" y="550" type="line"/>
+			<point x="220" y="550" type="line"/>
+		</contour>
+	</outline>
+</glyph>

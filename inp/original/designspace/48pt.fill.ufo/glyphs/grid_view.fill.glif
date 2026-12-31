@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="grid_view.fill" format="2">
+	<advance width="960"/>
+	<outline>
+		<contour>
+			<point x="120" y="510" type="line"/>
+			<point x="450" y="510" type="line"/>
+			<point x="450" y="840" type="line"/>
+			<point x="120" y="840" type="line"/>
+		</contour>
+		<contour>
+			<point x="120" y="120" type="line"/>
+			<point x="450" y="120" type="line"/>
+			<point x="450" y="450" type="line"/>
+			<point x="120" y="450" type="line"/>
+		</contour>
+		<contour>
+			<point x="510" y="510" type="line"/>
+			<point x="840" y="510" type="line"/>
+			<point x="840" y="840" type="line"/>
+			<point x="510" y="840" type="line"/>
+		</contour>
+		<contour>
+			<point x="510" y="120" type="line"/>
+			<point x="840" y="120" type="line"/>
+			<point x="840" y="450" type="line"/>
+			<point x="510" y="450" type="line"/>
+		</contour>
+	</outline>
+</glyph>

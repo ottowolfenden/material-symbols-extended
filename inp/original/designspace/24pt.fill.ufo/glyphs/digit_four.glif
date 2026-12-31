@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="digit_four" format="2">
+	<unicode hex="0034"/>
+	<advance width="960"/>
+	<outline>
+		<contour>
+			<point x="683" y="0" type="line"/>
+			<point x="765" y="0" type="line"/>
+			<point x="765" y="683" type="line"/>
+			<point x="685" y="683" type="line"/>
+			<point x="43" y="219" type="line"/>
+			<point x="43" y="160" type="line"/>
+			<point x="939" y="160" type="line"/>
+			<point x="939" y="235" type="line"/>
+			<point x="183" y="235" type="line"/>
+			<point x="677" y="611" type="line"/>
+			<point x="683" y="611" type="line"/>
+		</contour>
+	</outline>
+</glyph>

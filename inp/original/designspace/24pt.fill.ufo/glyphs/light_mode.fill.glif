@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="light_mode.fill" format="2">
+	<advance width="960"/>
+	<outline>
+		<contour>
+			<point x="397" y="280"/>
+			<point x="563" y="280"/>
+			<point x="680" y="397"/>
+			<point x="680" y="563"/>
+			<point x="563" y="680"/>
+			<point x="397" y="680"/>
+			<point x="280" y="563"/>
+			<point x="280" y="397"/>
+		</contour>
+		<contour>
+			<point x="200" y="440" type="line"/>
+			<point x="200" y="520" type="line"/>
+			<point x="40" y="520" type="line"/>
+			<point x="40" y="440" type="line"/>
+		</contour>
+		<contour>
+			<point x="920" y="440" type="line"/>
+			<point x="920" y="520" type="line"/>
+			<point x="760" y="520" type="line"/>
+			<point x="760" y="440" type="line"/>
+		</contour>
+		<contour>
+			<point x="440" y="760" type="line"/>
+			<point x="520" y="760" type="line"/>
+			<point x="520" y="920" type="line"/>
+			<point x="440" y="920" type="line"/>
+		</contour>
+		<contour>
+			<point x="440" y="40" type="line"/>
+			<point x="520" y="40" type="line"/>
+			<point x="520" y="200" type="line"/>
+			<point x="440" y="200" type="line"/>
+		</contour>
+		<contour>
+			<point x="256" y="650" type="line"/>
+			<point x="308" y="706" type="line"/>
+			<point x="212" y="806" type="line"/>
+			<point x="155" y="747" type="line"/>
+		</contour>
+		<contour>
+			<point x="748" y="154" type="line"/>
+			<point x="805" y="213" type="line"/>
+			<point x="704" y="310" type="line"/>
+			<point x="651" y="255" type="line"/>
+		</contour>
+		<contour>
+			<point x="650" y="704" type="line"/>
+			<point x="706" y="652" type="line"/>
+			<point x="806" y="748" type="line"/>
+			<point x="747" y="805" type="line"/>
+		</contour>
+		<contour>
+			<point x="154" y="212" type="line"/>
+			<point x="213" y="155" type="line"/>
+			<point x="310" y="256" type="line"/>
+			<point x="255" y="309" type="line"/>
+		</contour>
+	</outline>
+</glyph>

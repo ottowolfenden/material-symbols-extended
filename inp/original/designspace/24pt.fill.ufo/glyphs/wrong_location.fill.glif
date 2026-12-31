@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="wrong_location.fill" format="2">
+	<advance width="960"/>
+	<outline>
+		<contour>
+			<point x="513" y="480"/>
+			<point x="447" y="480"/>
+			<point x="400" y="527"/>
+			<point x="400" y="593"/>
+			<point x="447" y="640"/>
+			<point x="513" y="640"/>
+			<point x="560" y="593"/>
+			<point x="560" y="527"/>
+		</contour>
+		<contour>
+			<point x="480" y="80" type="qcurve"/>
+			<point x="641" y="217"/>
+			<point x="800" y="452"/>
+			<point x="800" y="552" type="qcurve"/>
+			<point x="800" y="573"/>
+			<point x="794" y="613"/>
+			<point x="790" y="633" type="qcurve"/>
+			<point x="759" y="665" type="line"/>
+			<point x="675" y="581" type="line"/>
+			<point x="562" y="694" type="line"/>
+			<point x="646" y="778" type="line"/>
+			<point x="550" y="874" type="line"/>
+			<point x="533" y="876"/>
+			<point x="497" y="880"/>
+			<point x="480" y="880" type="qcurve"/>
+			<point x="353" y="880"/>
+			<point x="160" y="702"/>
+			<point x="160" y="552" type="qcurve"/>
+			<point x="160" y="452"/>
+			<point x="319" y="217"/>
+		</contour>
+		<contour>
+			<point x="675" y="638" type="line"/>
+			<point x="759" y="722" type="line"/>
+			<point x="843" y="638" type="line"/>
+			<point x="899" y="694" type="line"/>
+			<point x="815" y="778" type="line"/>
+			<point x="899" y="862" type="line"/>
+			<point x="843" y="918" type="line"/>
+			<point x="759" y="834" type="line"/>
+			<point x="675" y="918" type="line"/>
+			<point x="619" y="862" type="line"/>
+			<point x="703" y="778" type="line"/>
+			<point x="619" y="694" type="line"/>
+		</contour>
+	</outline>
+</glyph>

@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="format_text_overflow" format="2">
+	<unicode hex="F829"/>
+	<advance width="960"/>
+	<outline>
+		<contour>
+			<point x="160" y="160" type="line"/>
+			<point x="220" y="160" type="line"/>
+			<point x="220" y="800" type="line"/>
+			<point x="160" y="800" type="line"/>
+		</contour>
+		<contour>
+			<point x="672" y="353" type="line"/>
+			<point x="800" y="480" type="line"/>
+			<point x="672" y="607" type="line"/>
+			<point x="630" y="565" type="line"/>
+			<point x="685" y="510" type="line"/>
+			<point x="320" y="510" type="line"/>
+			<point x="320" y="450" type="line"/>
+			<point x="685" y="450" type="line"/>
+			<point x="630" y="395" type="line"/>
+		</contour>
+		<contour>
+			<point x="500" y="160" type="line"/>
+			<point x="560" y="160" type="line"/>
+			<point x="560" y="350" type="line"/>
+			<point x="500" y="350" type="line"/>
+		</contour>
+		<contour>
+			<point x="500" y="610" type="line"/>
+			<point x="560" y="610" type="line"/>
+			<point x="560" y="800" type="line"/>
+			<point x="500" y="800" type="line"/>
+		</contour>
+	</outline>
+</glyph>

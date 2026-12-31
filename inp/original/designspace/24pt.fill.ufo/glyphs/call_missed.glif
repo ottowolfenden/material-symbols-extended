@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="call_missed" format="2">
+	<unicode hex="E0B4"/>
+	<advance width="960"/>
+	<outline>
+		<contour>
+			<point x="480" y="263" type="line"/>
+			<point x="840" y="623" type="line"/>
+			<point x="784" y="680" type="line"/>
+			<point x="480" y="376" type="line"/>
+			<point x="256" y="600" type="line"/>
+			<point x="440" y="600" type="line"/>
+			<point x="440" y="680" type="line"/>
+			<point x="120" y="680" type="line"/>
+			<point x="120" y="360" type="line"/>
+			<point x="200" y="360" type="line"/>
+			<point x="200" y="543" type="line"/>
+		</contour>
+	</outline>
+</glyph>

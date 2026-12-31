@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="help_clinic" format="2">
+	<unicode hex="F810"/>
+	<advance width="960"/>
+	<outline>
+		<contour>
+			<point x="440" y="280" type="line"/>
+			<point x="440" y="480" type="line"/>
+			<point x="520" y="480" type="line"/>
+			<point x="520" y="280" type="line"/>
+		</contour>
+		<contour>
+			<point x="497" y="560"/>
+			<point x="463" y="560"/>
+			<point x="440" y="583"/>
+			<point x="440" y="617"/>
+			<point x="463" y="640"/>
+			<point x="497" y="640"/>
+			<point x="520" y="617"/>
+			<point x="520" y="583"/>
+		</contour>
+		<contour>
+			<point x="160" y="120" type="line"/>
+			<point x="800" y="120" type="line"/>
+			<point x="800" y="600" type="line"/>
+			<point x="480" y="840" type="line"/>
+			<point x="160" y="600" type="line"/>
+		</contour>
+		<contour>
+			<point x="240" y="200" type="line"/>
+			<point x="240" y="560" type="line"/>
+			<point x="480" y="740" type="line"/>
+			<point x="720" y="560" type="line"/>
+			<point x="720" y="200" type="line"/>
+		</contour>
+		<contour>
+			<point x="240" y="200" type="line"/>
+			<point x="720" y="200" type="line"/>
+			<point x="720" y="560" type="line"/>
+			<point x="480" y="740" type="line"/>
+			<point x="240" y="560" type="line"/>
+		</contour>
+	</outline>
+</glyph>

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="checklist" format="2">
+	<unicode hex="E6B1"/>
+	<advance width="960"/>
+	<outline>
+		<contour>
+			<point x="222" y="200" type="line"/>
+			<point x="447" y="426" type="line"/>
+			<point x="391" y="483" type="line"/>
+			<point x="221" y="313" type="line"/>
+			<point x="136" y="398" type="line"/>
+			<point x="80" y="342" type="line"/>
+		</contour>
+		<contour>
+			<point x="222" y="520" type="line"/>
+			<point x="447" y="746" type="line"/>
+			<point x="391" y="803" type="line"/>
+			<point x="221" y="633" type="line"/>
+			<point x="136" y="718" type="line"/>
+			<point x="80" y="662" type="line"/>
+		</contour>
+		<contour>
+			<point x="520" y="280" type="line"/>
+			<point x="880" y="280" type="line"/>
+			<point x="880" y="360" type="line"/>
+			<point x="520" y="360" type="line"/>
+		</contour>
+		<contour>
+			<point x="520" y="600" type="line"/>
+			<point x="880" y="600" type="line"/>
+			<point x="880" y="680" type="line"/>
+			<point x="520" y="680" type="line"/>
+		</contour>
+	</outline>
+</glyph>

@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="schedule_send" format="2">
+	<unicode hex="EA0A"/>
+	<advance width="960"/>
+	<outline>
+		<contour>
+			<point x="120" y="160" type="line"/>
+			<point x="400" y="278" type="line"/>
+			<point x="400" y="278"/>
+			<point x="400" y="280"/>
+			<point x="400" y="280" type="qcurve"/>
+			<point x="400" y="304"/>
+			<point x="408" y="349"/>
+			<point x="416" y="372" type="qcurve"/>
+			<point x="200" y="280" type="line"/>
+			<point x="200" y="420" type="line"/>
+			<point x="440" y="480" type="line"/>
+			<point x="200" y="540" type="line"/>
+			<point x="200" y="680" type="line"/>
+			<point x="554" y="530" type="line"/>
+			<point x="583" y="544"/>
+			<point x="645" y="560"/>
+			<point x="680" y="560" type="qcurve"/>
+			<point x="683" y="560"/>
+			<point x="689" y="560"/>
+			<point x="692" y="560" type="qcurve"/>
+			<point x="120" y="800" type="line"/>
+		</contour>
+		<contour>
+			<point x="597" y="80"/>
+			<point x="763" y="80"/>
+			<point x="880" y="197"/>
+			<point x="880" y="280" type="qcurve"/>
+			<point x="880" y="363"/>
+			<point x="763" y="480"/>
+			<point x="597" y="480"/>
+			<point x="480" y="363"/>
+			<point x="480" y="280" type="qcurve"/>
+			<point x="480" y="197"/>
+		</contour>
+		<contour>
+			<point x="746" y="186" type="line"/>
+			<point x="660" y="272" type="line"/>
+			<point x="660" y="400" type="line"/>
+			<point x="700" y="400" type="line"/>
+			<point x="700" y="288" type="line"/>
+			<point x="774" y="214" type="line"/>
+		</contour>
+		<contour>
+			<point x="200" y="372" type="qcurve"/>
+			<point x="200" y="280" type="line"/>
+			<point x="200" y="420" type="line"/>
+			<point x="200" y="420" type="line"/>
+			<point x="200" y="540" type="line"/>
+			<point x="200" y="540" type="line"/>
+			<point x="200" y="680" type="line"/>
+			<point x="200" y="530" type="line"/>
+			<point x="200" y="504"/>
+			<point x="200" y="420"/>
+		</contour>
+	</outline>
+</glyph>

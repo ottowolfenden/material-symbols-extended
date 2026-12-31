@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="heap_snapshot_large.fill" format="2">
+	<advance width="960"/>
+	<outline>
+		<contour>
+			<point x="580" y="230" type="qcurve"/>
+			<point x="560" y="230"/>
+			<point x="530" y="260"/>
+			<point x="530" y="280" type="qcurve"/>
+			<point x="530" y="301"/>
+			<point x="560" y="330"/>
+			<point x="580" y="330" type="qcurve"/>
+			<point x="601" y="330"/>
+			<point x="630" y="301"/>
+			<point x="630" y="280" type="qcurve"/>
+			<point x="630" y="260"/>
+			<point x="601" y="230"/>
+		</contour>
+		<contour>
+			<point x="378" y="236" type="line"/>
+			<point x="336" y="278" type="line"/>
+			<point x="582" y="524" type="line"/>
+			<point x="624" y="482" type="line"/>
+		</contour>
+		<contour>
+			<point x="380" y="430" type="qcurve"/>
+			<point x="360" y="430"/>
+			<point x="330" y="460"/>
+			<point x="330" y="480" type="qcurve"/>
+			<point x="330" y="501"/>
+			<point x="360" y="530"/>
+			<point x="380" y="530" type="qcurve"/>
+			<point x="401" y="530"/>
+			<point x="430" y="501"/>
+			<point x="430" y="480" type="qcurve"/>
+			<point x="430" y="460"/>
+			<point x="401" y="430"/>
+		</contour>
+		<contour>
+			<point x="220" y="80" type="qcurve"/>
+			<point x="740" y="80" type="line"/>
+			<point x="764" y="80"/>
+			<point x="800" y="116"/>
+			<point x="800" y="140" type="qcurve"/>
+			<point x="800" y="661" type="line"/>
+			<point x="581" y="880" type="line"/>
+			<point x="220" y="880" type="line"/>
+			<point x="196" y="880"/>
+			<point x="160" y="844"/>
+			<point x="160" y="820" type="qcurve"/>
+			<point x="160" y="140" type="line"/>
+			<point x="160" y="116"/>
+			<point x="196" y="80"/>
+		</contour>
+		<contour>
+			<point x="551" y="634" type="line"/>
+			<point x="551" y="820" type="line"/>
+			<point x="740" y="634" type="line"/>
+		</contour>
+	</outline>
+</glyph>

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="garage_home.fill" format="2">
+	<advance width="960"/>
+	<outline>
+		<contour>
+			<point x="160" y="120" type="line"/>
+			<point x="280" y="120" type="line"/>
+			<point x="280" y="520" type="line"/>
+			<point x="480" y="520" type="line"/>
+			<point x="680" y="520" type="line"/>
+			<point x="680" y="120" type="line"/>
+			<point x="800" y="120" type="line"/>
+			<point x="800" y="600" type="line"/>
+			<point x="480" y="840" type="line"/>
+			<point x="160" y="600" type="line"/>
+		</contour>
+		<contour>
+			<point x="340" y="180" type="line"/>
+			<point x="340" y="290" type="line"/>
+			<point x="620" y="290" type="line"/>
+			<point x="620" y="180" type="line"/>
+		</contour>
+		<contour>
+			<point x="340" y="350" type="line"/>
+			<point x="340" y="460" type="line"/>
+			<point x="620" y="460" type="line"/>
+			<point x="620" y="350" type="line"/>
+		</contour>
+	</outline>
+</glyph>

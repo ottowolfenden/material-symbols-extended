@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="align_self_stretch" format="2">
+	<unicode hex="F78B"/>
+	<advance width="960"/>
+	<outline>
+		<contour>
+			<point x="80" y="800" type="line"/>
+			<point x="880" y="800" type="line"/>
+			<point x="880" y="880" type="line"/>
+			<point x="80" y="880" type="line"/>
+		</contour>
+		<contour>
+			<point x="80" y="80" type="line"/>
+			<point x="880" y="80" type="line"/>
+			<point x="880" y="160" type="line"/>
+			<point x="80" y="160" type="line"/>
+		</contour>
+		<contour>
+			<point x="420" y="260" type="line"/>
+			<point x="540" y="260" type="line"/>
+			<point x="540" y="720" type="line"/>
+			<point x="420" y="720" type="line"/>
+		</contour>
+	</outline>
+</glyph>

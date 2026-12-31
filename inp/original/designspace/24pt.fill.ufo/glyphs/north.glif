@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="north" format="2">
+	<unicode hex="F1E0"/>
+	<advance width="960"/>
+	<outline>
+		<contour>
+			<point x="440" y="80" type="line"/>
+			<point x="520" y="80" type="line"/>
+			<point x="520" y="727" type="line"/>
+			<point x="704" y="543" type="line"/>
+			<point x="760" y="600" type="line"/>
+			<point x="480" y="880" type="line"/>
+			<point x="200" y="600" type="line"/>
+			<point x="256" y="544" type="line"/>
+			<point x="440" y="727" type="line"/>
+		</contour>
+	</outline>
+</glyph>

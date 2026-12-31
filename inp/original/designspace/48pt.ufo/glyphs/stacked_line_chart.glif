@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="stacked_line_chart" format="2">
+	<unicode hex="F22B"/>
+	<advance width="960"/>
+	<outline>
+		<contour>
+			<point x="140" y="85" type="line"/>
+			<point x="394" y="339" type="line"/>
+			<point x="554" y="180" type="line"/>
+			<point x="894" y="564" type="line"/>
+			<point x="852" y="605" type="line"/>
+			<point x="554" y="270" type="line"/>
+			<point x="394" y="431" type="line"/>
+			<point x="94" y="131" type="line"/>
+		</contour>
+		<contour>
+			<point x="140" y="354" type="line"/>
+			<point x="394" y="608" type="line"/>
+			<point x="554" y="449" type="line"/>
+			<point x="894" y="833" type="line"/>
+			<point x="852" y="874" type="line"/>
+			<point x="554" y="539" type="line"/>
+			<point x="394" y="700" type="line"/>
+			<point x="94" y="400" type="line"/>
+		</contour>
+	</outline>
+</glyph>

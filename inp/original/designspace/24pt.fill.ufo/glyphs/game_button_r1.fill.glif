@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="game_button_r1.fill" format="2">
+	<advance width="960"/>
+	<outline>
+		<contour>
+			<point x="880" y="800" type="line"/>
+			<point x="80" y="800" type="line"/>
+			<point x="80" y="320" type="line"/>
+			<point x="80" y="254"/>
+			<point x="174" y="160"/>
+			<point x="240" y="160" type="qcurve"/>
+			<point x="720" y="160" type="line"/>
+			<point x="786" y="160"/>
+			<point x="880" y="254"/>
+			<point x="880" y="320" type="qcurve"/>
+		</contour>
+		<contour>
+			<point x="612" y="340" type="line"/>
+			<point x="612" y="548" type="line"/>
+			<point x="560" y="509" type="line"/>
+			<point x="531" y="548" type="line"/>
+			<point x="630" y="620" type="line"/>
+			<point x="667" y="620" type="line"/>
+			<point x="667" y="340" type="line"/>
+		</contour>
+		<contour>
+			<point x="293" y="340" type="line"/>
+			<point x="293" y="620" type="line"/>
+			<point x="391" y="620" type="line"/>
+			<point x="445" y="620"/>
+			<point x="498" y="576"/>
+			<point x="498" y="531" type="qcurve"/>
+			<point x="498" y="501"/>
+			<point x="469" y="460"/>
+			<point x="441" y="449" type="qcurve"/>
+			<point x="522" y="340" type="line"/>
+			<point x="457" y="340" type="line"/>
+			<point x="384" y="442" type="line"/>
+			<point x="348" y="442" type="line"/>
+			<point x="348" y="340" type="line"/>
+		</contour>
+		<contour>
+			<point x="348" y="483" type="line"/>
+			<point x="392" y="483" type="line"/>
+			<point x="415" y="483"/>
+			<point x="442" y="506"/>
+			<point x="442" y="528" type="qcurve"/>
+			<point x="442" y="549"/>
+			<point x="419" y="572"/>
+			<point x="393" y="572" type="qcurve"/>
+			<point x="348" y="572" type="line"/>
+		</contour>
+	</outline>
+</glyph>

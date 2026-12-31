@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="turn_right" format="2">
+	<unicode hex="EBAB"/>
+	<advance width="960"/>
+	<outline>
+		<contour>
+			<point x="280" y="160" type="line"/>
+			<point x="360" y="160" type="line"/>
+			<point x="360" y="520" type="line"/>
+			<point x="360" y="520"/>
+			<point x="360" y="520"/>
+			<point x="360" y="520" type="qcurve"/>
+			<point x="688" y="520" type="line"/>
+			<point x="624" y="456" type="line"/>
+			<point x="680" y="400" type="line"/>
+			<point x="840" y="560" type="line"/>
+			<point x="680" y="720" type="line"/>
+			<point x="624" y="664" type="line"/>
+			<point x="688" y="600" type="line"/>
+			<point x="360" y="600" type="line"/>
+			<point x="327" y="600"/>
+			<point x="280" y="553"/>
+			<point x="280" y="520" type="qcurve"/>
+		</contour>
+	</outline>
+</glyph>

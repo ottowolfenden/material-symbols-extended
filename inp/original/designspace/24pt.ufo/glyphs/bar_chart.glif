@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="bar_chart" format="2">
+	<unicode hex="E26B"/>
+	<advance width="960"/>
+	<outline>
+		<contour>
+			<point x="640" y="160" type="line"/>
+			<point x="800" y="160" type="line"/>
+			<point x="800" y="440" type="line"/>
+			<point x="640" y="440" type="line"/>
+		</contour>
+		<contour>
+			<point x="400" y="160" type="line"/>
+			<point x="560" y="160" type="line"/>
+			<point x="560" y="800" type="line"/>
+			<point x="400" y="800" type="line"/>
+		</contour>
+		<contour>
+			<point x="160" y="160" type="line"/>
+			<point x="320" y="160" type="line"/>
+			<point x="320" y="600" type="line"/>
+			<point x="160" y="600" type="line"/>
+		</contour>
+	</outline>
+</glyph>

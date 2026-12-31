@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="grading" format="2">
+	<unicode hex="EA4F"/>
+	<advance width="960"/>
+	<outline>
+		<contour>
+			<point x="660" y="120" type="line"/>
+			<point x="842" y="302" type="line"/>
+			<point x="799" y="344" type="line"/>
+			<point x="661" y="205" type="line"/>
+			<point x="598" y="268" type="line"/>
+			<point x="555" y="226" type="line"/>
+		</contour>
+		<contour>
+			<point x="120" y="120" type="line"/>
+			<point x="480" y="120" type="line"/>
+			<point x="480" y="180" type="line"/>
+			<point x="120" y="180" type="line"/>
+		</contour>
+		<contour>
+			<point x="120" y="285" type="line"/>
+			<point x="480" y="285" type="line"/>
+			<point x="480" y="345" type="line"/>
+			<point x="120" y="345" type="line"/>
+		</contour>
+		<contour>
+			<point x="120" y="450" type="line"/>
+			<point x="840" y="450" type="line"/>
+			<point x="840" y="510" type="line"/>
+			<point x="120" y="510" type="line"/>
+		</contour>
+		<contour>
+			<point x="120" y="615" type="line"/>
+			<point x="840" y="615" type="line"/>
+			<point x="840" y="675" type="line"/>
+			<point x="120" y="675" type="line"/>
+		</contour>
+		<contour>
+			<point x="120" y="780" type="line"/>
+			<point x="840" y="780" type="line"/>
+			<point x="840" y="840" type="line"/>
+			<point x="120" y="840" type="line"/>
+		</contour>
+	</outline>
+</glyph>

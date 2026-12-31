@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="airline_seat_legroom_reduced" format="2">
+	<unicode hex="E635"/>
+	<advance width="960"/>
+	<outline>
+		<contour>
+			<point x="577" y="120" type="line"/>
+			<point x="750" y="120" type="line"/>
+			<point x="773" y="120"/>
+			<point x="800" y="148"/>
+			<point x="800" y="170" type="qcurve"/>
+			<point x="800" y="193"/>
+			<point x="771" y="220"/>
+			<point x="748" y="220" type="qcurve"/>
+			<point x="674" y="220" type="line"/>
+			<point x="760" y="521" type="line"/>
+			<point x="759" y="550"/>
+			<point x="719" y="590"/>
+			<point x="690" y="590" type="qcurve"/>
+			<point x="470" y="590" type="line"/>
+			<point x="470" y="840" type="line"/>
+			<point x="250" y="840" type="line"/>
+			<point x="250" y="480" type="line"/>
+			<point x="250" y="451"/>
+			<point x="291" y="410"/>
+			<point x="320" y="410" type="qcurve"/>
+			<point x="623" y="410" type="line"/>
+			<point x="577" y="229" type="line"/>
+		</contour>
+		<contour>
+			<point x="480" y="280" type="line"/>
+			<point x="480" y="340" type="line"/>
+			<point x="180" y="340" type="line"/>
+			<point x="180" y="340"/>
+			<point x="180" y="340"/>
+			<point x="180" y="340" type="qcurve"/>
+			<point x="180" y="840" type="line"/>
+			<point x="120" y="840" type="line"/>
+			<point x="120" y="340" type="line"/>
+			<point x="120" y="315"/>
+			<point x="155" y="280"/>
+			<point x="180" y="280" type="qcurve"/>
+		</contour>
+	</outline>
+</glyph>

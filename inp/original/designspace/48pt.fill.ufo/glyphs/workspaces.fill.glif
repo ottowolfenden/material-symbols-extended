@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="workspaces.fill" format="2">
+	<advance width="960"/>
+	<outline>
+		<contour>
+			<point x="167" y="120"/>
+			<point x="293" y="120"/>
+			<point x="380" y="207"/>
+			<point x="380" y="333"/>
+			<point x="293" y="420"/>
+			<point x="167" y="420"/>
+			<point x="80" y="333"/>
+			<point x="80" y="207"/>
+		</contour>
+		<contour>
+			<point x="668" y="120"/>
+			<point x="794" y="120"/>
+			<point x="881" y="207"/>
+			<point x="881" y="333"/>
+			<point x="794" y="420"/>
+			<point x="668" y="420"/>
+			<point x="581" y="333"/>
+			<point x="581" y="207"/>
+		</contour>
+		<contour>
+			<point x="418" y="541"/>
+			<point x="544" y="541"/>
+			<point x="631" y="628"/>
+			<point x="631" y="754"/>
+			<point x="544" y="841"/>
+			<point x="418" y="841"/>
+			<point x="331" y="754"/>
+			<point x="331" y="628"/>
+		</contour>
+	</outline>
+</glyph>

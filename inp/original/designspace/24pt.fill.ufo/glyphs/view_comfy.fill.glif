@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="view_comfy.fill" format="2">
+	<advance width="960"/>
+	<outline>
+		<contour>
+			<point x="80" y="520" type="line"/>
+			<point x="880" y="520" type="line"/>
+			<point x="880" y="800" type="line"/>
+			<point x="80" y="800" type="line"/>
+		</contour>
+		<contour>
+			<point x="400" y="160" type="line"/>
+			<point x="880" y="160" type="line"/>
+			<point x="880" y="440" type="line"/>
+			<point x="400" y="440" type="line"/>
+		</contour>
+		<contour>
+			<point x="80" y="160" type="line"/>
+			<point x="320" y="160" type="line"/>
+			<point x="320" y="440" type="line"/>
+			<point x="80" y="440" type="line"/>
+		</contour>
+	</outline>
+</glyph>

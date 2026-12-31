@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="arrow_shape_up" format="2">
+	<unicode hex="EEF6"/>
+	<advance width="960"/>
+	<outline>
+		<contour>
+			<point x="320" y="120" type="line"/>
+			<point x="640" y="120" type="line"/>
+			<point x="640" y="350" type="line"/>
+			<point x="840" y="350" type="line"/>
+			<point x="480" y="800" type="line"/>
+			<point x="120" y="350" type="line"/>
+			<point x="320" y="350" type="line"/>
+		</contour>
+		<contour>
+			<point x="380" y="180" type="line"/>
+			<point x="380" y="410" type="line"/>
+			<point x="247" y="410" type="line"/>
+			<point x="480" y="703" type="line"/>
+			<point x="713" y="410" type="line"/>
+			<point x="580" y="410" type="line"/>
+			<point x="580" y="180" type="line"/>
+		</contour>
+		<contour>
+			<point x="380" y="180" type="line"/>
+			<point x="580" y="180" type="line"/>
+			<point x="580" y="410" type="line"/>
+			<point x="713" y="410" type="line"/>
+			<point x="480" y="703" type="line"/>
+			<point x="247" y="410" type="line"/>
+			<point x="380" y="410" type="line"/>
+		</contour>
+	</outline>
+</glyph>

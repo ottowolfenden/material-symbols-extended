@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="brick" format="2">
+	<unicode hex="F388"/>
+	<advance width="960"/>
+	<outline>
+		<contour>
+			<point x="80" y="160" type="line"/>
+			<point x="880" y="160" type="line"/>
+			<point x="880" y="634" type="line"/>
+			<point x="757" y="634" type="line"/>
+			<point x="757" y="800" type="line"/>
+			<point x="532" y="800" type="line"/>
+			<point x="532" y="634" type="line"/>
+			<point x="428" y="634" type="line"/>
+			<point x="428" y="800" type="line"/>
+			<point x="203" y="800" type="line"/>
+			<point x="203" y="634" type="line"/>
+			<point x="80" y="634" type="line"/>
+		</contour>
+		<contour>
+			<point x="140" y="220" type="line"/>
+			<point x="140" y="574" type="line"/>
+			<point x="820" y="574" type="line"/>
+			<point x="820" y="220" type="line"/>
+		</contour>
+		<contour>
+			<point x="263" y="634" type="line"/>
+			<point x="263" y="740" type="line"/>
+			<point x="368" y="740" type="line"/>
+			<point x="368" y="634" type="line"/>
+		</contour>
+		<contour>
+			<point x="592" y="634" type="line"/>
+			<point x="592" y="740" type="line"/>
+			<point x="697" y="740" type="line"/>
+			<point x="697" y="634" type="line"/>
+		</contour>
+		<contour>
+			<point x="140" y="220" type="line"/>
+			<point x="820" y="220" type="line"/>
+			<point x="820" y="220" type="line"/>
+			<point x="140" y="220" type="line"/>
+		</contour>
+		<contour>
+			<point x="263" y="634" type="line"/>
+			<point x="368" y="634" type="line"/>
+			<point x="368" y="634" type="line"/>
+			<point x="263" y="634" type="line"/>
+		</contour>
+		<contour>
+			<point x="592" y="634" type="line"/>
+			<point x="697" y="634" type="line"/>
+			<point x="697" y="634" type="line"/>
+			<point x="592" y="634" type="line"/>
+		</contour>
+	</outline>
+</glyph>

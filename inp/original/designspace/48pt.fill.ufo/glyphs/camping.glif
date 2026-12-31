@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="camping" format="2">
+	<unicode hex="F8A2"/>
+	<advance width="960"/>
+	<outline>
+		<contour>
+			<point x="80" y="80" type="line"/>
+			<point x="880" y="80" type="line"/>
+			<point x="880" y="263" type="line"/>
+			<point x="518" y="754" type="line"/>
+			<point x="584" y="844" type="line"/>
+			<point x="536" y="879" type="line"/>
+			<point x="480" y="804" type="line"/>
+			<point x="425" y="879" type="line"/>
+			<point x="376" y="844" type="line"/>
+			<point x="443" y="754" type="line"/>
+			<point x="80" y="263" type="line"/>
+		</contour>
+		<contour>
+			<point x="480" y="703" type="line"/>
+			<point x="820" y="243" type="line"/>
+			<point x="820" y="140" type="line"/>
+			<point x="675" y="140" type="line"/>
+			<point x="480" y="413" type="line"/>
+			<point x="285" y="140" type="line"/>
+			<point x="140" y="140" type="line"/>
+			<point x="140" y="243" type="line"/>
+		</contour>
+		<contour>
+			<point x="322" y="140" type="line"/>
+			<point x="480" y="361" type="line"/>
+			<point x="638" y="140" type="line"/>
+		</contour>
+		<contour>
+			<point x="480" y="703" type="line"/>
+			<point x="140" y="243" type="line"/>
+			<point x="140" y="140" type="line"/>
+			<point x="285" y="140" type="line"/>
+			<point x="480" y="413" type="line"/>
+			<point x="675" y="140" type="line"/>
+			<point x="820" y="140" type="line"/>
+			<point x="820" y="243" type="line"/>
+		</contour>
+	</outline>
+</glyph>

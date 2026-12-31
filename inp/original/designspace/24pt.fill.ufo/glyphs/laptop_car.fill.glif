@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="laptop_car.fill" format="2">
+	<advance width="960"/>
+	<outline>
+		<contour>
+			<point x="40" y="160" type="line"/>
+			<point x="320" y="160" type="line"/>
+			<point x="320" y="348" type="line"/>
+			<point x="382" y="526" type="line"/>
+			<point x="394" y="561"/>
+			<point x="457" y="600"/>
+			<point x="494" y="600" type="qcurve"/>
+			<point x="800" y="600" type="line"/>
+			<point x="800" y="720" type="line"/>
+			<point x="800" y="753"/>
+			<point x="753" y="800"/>
+			<point x="720" y="800" type="qcurve"/>
+			<point x="200" y="800" type="line"/>
+			<point x="167" y="800"/>
+			<point x="120" y="753"/>
+			<point x="120" y="720" type="qcurve"/>
+			<point x="120" y="280" type="line"/>
+			<point x="40" y="280" type="line"/>
+		</contour>
+		<contour>
+			<point x="426" y="80" type="qcurve"/>
+			<point x="454" y="80" type="line"/>
+			<point x="465" y="80"/>
+			<point x="480" y="95"/>
+			<point x="480" y="106" type="qcurve"/>
+			<point x="480" y="140" type="line"/>
+			<point x="800" y="140" type="line"/>
+			<point x="800" y="106" type="line"/>
+			<point x="800" y="95"/>
+			<point x="815" y="80"/>
+			<point x="826" y="80" type="qcurve"/>
+			<point x="854" y="80" type="line"/>
+			<point x="865" y="80"/>
+			<point x="880" y="95"/>
+			<point x="880" y="106" type="qcurve"/>
+			<point x="880" y="329" type="line"/>
+			<point x="823" y="493" type="line"/>
+			<point x="818" y="505"/>
+			<point x="798" y="520"/>
+			<point x="785" y="520" type="qcurve"/>
+			<point x="495" y="520" type="line"/>
+			<point x="482" y="520"/>
+			<point x="462" y="505"/>
+			<point x="457" y="493" type="qcurve"/>
+			<point x="400" y="329" type="line"/>
+			<point x="400" y="106" type="line"/>
+			<point x="400" y="95"/>
+			<point x="415" y="80"/>
+		</contour>
+		<contour>
+			<point x="474" y="360" type="line"/>
+			<point x="509" y="460" type="line"/>
+			<point x="771" y="460" type="line"/>
+			<point x="806" y="360" type="line"/>
+		</contour>
+		<contour>
+			<point x="540" y="210" type="qcurve"/>
+			<point x="523" y="210"/>
+			<point x="500" y="233"/>
+			<point x="500" y="267"/>
+			<point x="523" y="290"/>
+			<point x="557" y="290"/>
+			<point x="580" y="267"/>
+			<point x="580" y="233"/>
+			<point x="557" y="210"/>
+		</contour>
+		<contour>
+			<point x="740" y="210" type="qcurve"/>
+			<point x="723" y="210"/>
+			<point x="700" y="233"/>
+			<point x="700" y="267"/>
+			<point x="723" y="290"/>
+			<point x="757" y="290"/>
+			<point x="780" y="267"/>
+			<point x="780" y="233"/>
+			<point x="757" y="210"/>
+		</contour>
+	</outline>
+</glyph>

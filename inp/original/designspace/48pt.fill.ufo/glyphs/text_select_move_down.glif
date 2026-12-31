@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="text_select_move_down" format="2">
+	<unicode hex="F739"/>
+	<advance width="960"/>
+	<outline>
+		<contour>
+			<point x="130" y="780" type="line"/>
+			<point x="830" y="780" type="line"/>
+			<point x="830" y="840" type="line"/>
+			<point x="130" y="840" type="line"/>
+		</contour>
+		<contour>
+			<point x="480" y="294" type="line"/>
+			<point x="626" y="440" type="line"/>
+			<point x="584" y="482" type="line"/>
+			<point x="510" y="409" type="line"/>
+			<point x="510" y="670" type="line"/>
+			<point x="450" y="670" type="line"/>
+			<point x="450" y="409" type="line"/>
+			<point x="376" y="482" type="line"/>
+			<point x="334" y="440" type="line"/>
+		</contour>
+		<contour>
+			<point x="130" y="120" type="line"/>
+			<point x="830" y="120" type="line"/>
+			<point x="830" y="180" type="line"/>
+			<point x="130" y="180" type="line"/>
+		</contour>
+	</outline>
+</glyph>

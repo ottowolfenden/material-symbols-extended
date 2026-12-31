@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="laptop_chromebook" format="2">
+	<unicode hex="E31F"/>
+	<advance width="960"/>
+	<outline>
+		<contour>
+			<point x="0" y="160" type="line"/>
+			<point x="960" y="160" type="line"/>
+			<point x="960" y="220" type="line"/>
+			<point x="880" y="220" type="line"/>
+			<point x="880" y="840" type="line"/>
+			<point x="80" y="840" type="line"/>
+			<point x="80" y="220" type="line"/>
+			<point x="0" y="220" type="line"/>
+		</contour>
+		<contour>
+			<point x="396" y="220" type="line"/>
+			<point x="396" y="262" type="line"/>
+			<point x="566" y="262" type="line"/>
+			<point x="566" y="220" type="line"/>
+		</contour>
+		<contour>
+			<point x="144" y="322" type="line"/>
+			<point x="144" y="780" type="line"/>
+			<point x="824" y="780" type="line"/>
+			<point x="824" y="322" type="line"/>
+		</contour>
+		<contour>
+			<point x="484" y="551" type="line"/>
+			<point x="484" y="551" type="line"/>
+			<point x="484" y="551" type="line"/>
+			<point x="484" y="551" type="line"/>
+		</contour>
+	</outline>
+</glyph>

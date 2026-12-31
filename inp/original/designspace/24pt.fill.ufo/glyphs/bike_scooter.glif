@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="bike_scooter" format="2">
+	<unicode hex="EF45"/>
+	<advance width="960"/>
+	<outline>
+		<contour>
+			<point x="0" y="200" type="line"/>
+			<point x="240" y="200" type="line"/>
+			<point x="240" y="240" type="line"/>
+			<point x="240" y="306"/>
+			<point x="334" y="400"/>
+			<point x="400" y="400" type="qcurve"/>
+			<point x="430" y="400" type="line"/>
+			<point x="352" y="738" type="line"/>
+			<point x="346" y="765"/>
+			<point x="301" y="800"/>
+			<point x="274" y="800" type="qcurve"/>
+			<point x="120" y="800" type="line"/>
+			<point x="120" y="720" type="line"/>
+			<point x="274" y="720" type="line"/>
+			<point x="274" y="720"/>
+			<point x="274" y="720"/>
+			<point x="274" y="720" type="qcurve"/>
+			<point x="332" y="470" type="line"/>
+			<point x="266" y="450"/>
+			<point x="175" y="348"/>
+			<point x="164" y="280" type="qcurve"/>
+			<point x="0" y="280" type="line"/>
+		</contour>
+		<contour>
+			<point x="350" y="120"/>
+			<point x="450" y="120"/>
+			<point x="520" y="190"/>
+			<point x="520" y="290"/>
+			<point x="450" y="360"/>
+			<point x="350" y="360"/>
+			<point x="280" y="290"/>
+			<point x="280" y="190"/>
+		</contour>
+		<contour>
+			<point x="417" y="200"/>
+			<point x="383" y="200"/>
+			<point x="360" y="223"/>
+			<point x="360" y="257"/>
+			<point x="383" y="280"/>
+			<point x="417" y="280"/>
+			<point x="440" y="257"/>
+			<point x="440" y="223"/>
+		</contour>
+		<contour>
+			<point x="760" y="240" type="qcurve"/>
+			<point x="843" y="240"/>
+			<point x="960" y="357"/>
+			<point x="960" y="442" type="qcurve"/>
+			<point x="960" y="525"/>
+			<point x="843" y="642"/>
+			<point x="760" y="642" type="qcurve"/>
+			<point x="728" y="642" type="line"/>
+			<point x="674" y="788" type="line"/>
+			<point x="665" y="812"/>
+			<point x="624" y="840"/>
+			<point x="598" y="840" type="qcurve"/>
+			<point x="494" y="840" type="line"/>
+			<point x="494" y="760" type="line"/>
+			<point x="598" y="760" type="line"/>
+			<point x="598" y="760"/>
+			<point x="598" y="760"/>
+			<point x="598" y="760" type="qcurve"/>
+			<point x="642" y="640" type="line"/>
+			<point x="416" y="640" type="line"/>
+			<point x="434" y="560" type="line"/>
+			<point x="600" y="560" type="line"/>
+			<point x="586" y="543"/>
+			<point x="569" y="503"/>
+			<point x="564" y="480" type="qcurve"/>
+			<point x="452" y="480" type="line"/>
+			<point x="470" y="400" type="line"/>
+			<point x="564" y="400" type="line"/>
+			<point x="579" y="329"/>
+			<point x="688" y="240"/>
+		</contour>
+		<contour>
+			<point x="760" y="320" type="qcurve"/>
+			<point x="709" y="320"/>
+			<point x="640" y="390"/>
+			<point x="640" y="440" type="qcurve"/>
+			<point x="640" y="469"/>
+			<point x="662" y="515"/>
+			<point x="682" y="532" type="qcurve"/>
+			<point x="720" y="426" type="line"/>
+			<point x="796" y="454" type="line"/>
+			<point x="756" y="560" type="line"/>
+			<point x="758" y="560"/>
+			<point x="758" y="560"/>
+			<point x="760" y="560" type="qcurve"/>
+			<point x="811" y="560"/>
+			<point x="880" y="491"/>
+			<point x="880" y="440" type="qcurve"/>
+			<point x="880" y="390"/>
+			<point x="811" y="320"/>
+		</contour>
+		<contour>
+			<point x="383" y="200"/>
+			<point x="417" y="200"/>
+			<point x="440" y="223"/>
+			<point x="440" y="257"/>
+			<point x="417" y="280"/>
+			<point x="383" y="280"/>
+			<point x="360" y="257"/>
+			<point x="360" y="223"/>
+		</contour>
+		<contour>
+			<point x="760" y="320" type="qcurve"/>
+			<point x="709" y="320"/>
+			<point x="640" y="390"/>
+			<point x="640" y="440" type="qcurve"/>
+			<point x="640" y="469"/>
+			<point x="662" y="515"/>
+			<point x="682" y="532" type="qcurve"/>
+			<point x="756" y="560" type="line"/>
+			<point x="758" y="560"/>
+			<point x="758" y="560"/>
+			<point x="760" y="560" type="qcurve"/>
+			<point x="811" y="560"/>
+			<point x="880" y="491"/>
+			<point x="880" y="440" type="qcurve"/>
+			<point x="880" y="390"/>
+			<point x="811" y="320"/>
+		</contour>
+	</outline>
+</glyph>

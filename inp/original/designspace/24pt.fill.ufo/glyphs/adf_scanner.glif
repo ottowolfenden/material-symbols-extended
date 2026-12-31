@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="adf_scanner" format="2">
+	<unicode hex="EADA"/>
+	<advance width="960"/>
+	<outline>
+		<contour>
+			<point x="80" y="160" type="line"/>
+			<point x="880" y="160" type="line"/>
+			<point x="880" y="360" type="line"/>
+			<point x="880" y="410"/>
+			<point x="810" y="480"/>
+			<point x="760" y="480" type="qcurve"/>
+			<point x="720" y="480" type="line"/>
+			<point x="720" y="800" type="line"/>
+			<point x="240" y="800" type="line"/>
+			<point x="240" y="480" type="line"/>
+			<point x="200" y="480" type="line"/>
+			<point x="150" y="480"/>
+			<point x="80" y="410"/>
+			<point x="80" y="360" type="qcurve"/>
+		</contour>
+		<contour>
+			<point x="320" y="480" type="line"/>
+			<point x="320" y="720" type="line"/>
+			<point x="640" y="720" type="line"/>
+			<point x="640" y="480" type="line"/>
+		</contour>
+		<contour>
+			<point x="160" y="240" type="line"/>
+			<point x="160" y="360" type="line"/>
+			<point x="160" y="377"/>
+			<point x="183" y="400"/>
+			<point x="200" y="400" type="qcurve"/>
+			<point x="760" y="400" type="line"/>
+			<point x="777" y="400"/>
+			<point x="800" y="377"/>
+			<point x="800" y="360" type="qcurve"/>
+			<point x="800" y="240" type="line"/>
+		</contour>
+		<contour>
+			<point x="720" y="280" type="qcurve"/>
+			<point x="703" y="280"/>
+			<point x="680" y="303"/>
+			<point x="680" y="320" type="qcurve"/>
+			<point x="680" y="337"/>
+			<point x="703" y="360"/>
+			<point x="720" y="360" type="qcurve"/>
+			<point x="737" y="360"/>
+			<point x="760" y="337"/>
+			<point x="760" y="320" type="qcurve"/>
+			<point x="760" y="303"/>
+			<point x="737" y="280"/>
+		</contour>
+		<contour>
+			<point x="160" y="240" type="line"/>
+			<point x="800" y="240" type="line"/>
+			<point x="800" y="360" type="line"/>
+			<point x="800" y="377"/>
+			<point x="777" y="400"/>
+			<point x="760" y="400" type="qcurve"/>
+			<point x="200" y="400" type="line"/>
+			<point x="183" y="400"/>
+			<point x="160" y="377"/>
+			<point x="160" y="360" type="qcurve"/>
+		</contour>
+	</outline>
+</glyph>

@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="park" format="2">
+	<unicode hex="EA63"/>
+	<advance width="960"/>
+	<outline>
+		<contour>
+			<point x="558" y="80" type="line"/>
+			<point x="558" y="240" type="line"/>
+			<point x="840" y="240" type="line"/>
+			<point x="680" y="480" type="line"/>
+			<point x="760" y="480" type="line"/>
+			<point x="480" y="880" type="line"/>
+			<point x="200" y="480" type="line"/>
+			<point x="280" y="480" type="line"/>
+			<point x="120" y="240" type="line"/>
+			<point x="402" y="240" type="line"/>
+			<point x="402" y="80" type="line"/>
+		</contour>
+		<contour>
+			<point x="270" y="320" type="line"/>
+			<point x="690" y="320" type="line"/>
+			<point x="530" y="560" type="line"/>
+			<point x="606" y="560" type="line"/>
+			<point x="480" y="740" type="line"/>
+			<point x="354" y="560" type="line"/>
+			<point x="430" y="560" type="line"/>
+		</contour>
+		<contour>
+			<point x="270" y="320" type="line"/>
+			<point x="430" y="560" type="line"/>
+			<point x="354" y="560" type="line"/>
+			<point x="480" y="740" type="line"/>
+			<point x="606" y="560" type="line"/>
+			<point x="530" y="560" type="line"/>
+			<point x="690" y="320" type="line"/>
+		</contour>
+	</outline>
+</glyph>

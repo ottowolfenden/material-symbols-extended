@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="release_alert.fill" format="2">
+	<advance width="960"/>
+	<outline>
+		<contour>
+			<point x="346" y="60" type="line"/>
+			<point x="480" y="122" type="line"/>
+			<point x="614" y="60" type="line"/>
+			<point x="691" y="190" type="line"/>
+			<point x="841" y="221" type="line"/>
+			<point x="824" y="368" type="line"/>
+			<point x="920" y="480" type="line"/>
+			<point x="824" y="591" type="line"/>
+			<point x="841" y="738" type="line"/>
+			<point x="691" y="769" type="line"/>
+			<point x="614" y="900" type="line"/>
+			<point x="480" y="838" type="line"/>
+			<point x="346" y="900" type="line"/>
+			<point x="270" y="769" type="line"/>
+			<point x="119" y="738" type="line"/>
+			<point x="136" y="591" type="line"/>
+			<point x="40" y="480" type="line"/>
+			<point x="136" y="368" type="line"/>
+			<point x="119" y="221" type="line"/>
+			<point x="270" y="190" type="line"/>
+		</contour>
+		<contour>
+			<point x="494" y="280"/>
+			<point x="466" y="280"/>
+			<point x="447" y="299"/>
+			<point x="447" y="327"/>
+			<point x="466" y="346"/>
+			<point x="494" y="346"/>
+			<point x="513" y="327"/>
+			<point x="513" y="299"/>
+		</contour>
+		<contour>
+			<point x="453" y="433" type="line"/>
+			<point x="453" y="686" type="line"/>
+			<point x="513" y="686" type="line"/>
+			<point x="513" y="433" type="line"/>
+		</contour>
+	</outline>
+</glyph>

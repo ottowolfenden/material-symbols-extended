@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="help_clinic.fill" format="2">
+	<advance width="960"/>
+	<outline>
+		<contour>
+			<point x="450" y="280" type="line"/>
+			<point x="450" y="480" type="line"/>
+			<point x="510" y="480" type="line"/>
+			<point x="510" y="280" type="line"/>
+		</contour>
+		<contour>
+			<point x="493" y="570"/>
+			<point x="467" y="570"/>
+			<point x="450" y="587"/>
+			<point x="450" y="613"/>
+			<point x="467" y="630"/>
+			<point x="493" y="630"/>
+			<point x="510" y="613"/>
+			<point x="510" y="587"/>
+		</contour>
+		<contour>
+			<point x="160" y="120" type="line"/>
+			<point x="800" y="120" type="line"/>
+			<point x="800" y="600" type="line"/>
+			<point x="480" y="840" type="line"/>
+			<point x="160" y="600" type="line"/>
+		</contour>
+	</outline>
+</glyph>

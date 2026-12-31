@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="subtitles_off.fill" format="2">
+	<advance width="960"/>
+	<outline>
+		<contour>
+			<point x="720" y="530" type="line"/>
+			<point x="720" y="470" type="line"/>
+			<point x="577" y="470" type="line"/>
+			<point x="871" y="175" type="line"/>
+			<point x="876" y="186"/>
+			<point x="880" y="208"/>
+			<point x="880" y="220" type="qcurve"/>
+			<point x="880" y="740" type="line"/>
+			<point x="880" y="763"/>
+			<point x="843" y="800"/>
+			<point x="820" y="800" type="qcurve"/>
+			<point x="248" y="800" type="line"/>
+			<point x="517" y="530" type="line"/>
+		</contour>
+		<contour>
+			<point x="835" y="42" type="line"/>
+			<point x="877" y="84" type="line"/>
+			<point x="83" y="879" type="line"/>
+			<point x="41" y="837" type="line"/>
+			<point x="140" y="737" type="line"/>
+			<point x="140" y="800" type="line"/>
+			<point x="116" y="800"/>
+			<point x="80" y="764"/>
+			<point x="80" y="740" type="qcurve"/>
+			<point x="80" y="220" type="line"/>
+			<point x="80" y="195"/>
+			<point x="116" y="160"/>
+			<point x="140" y="160" type="qcurve"/>
+			<point x="717" y="160" type="line"/>
+		</contour>
+		<contour>
+			<point x="240" y="470" type="line"/>
+			<point x="240" y="530" type="line"/>
+			<point x="300" y="530" type="line"/>
+			<point x="300" y="530" type="line"/>
+			<point x="300" y="470" type="line"/>
+		</contour>
+		<contour>
+			<point x="468" y="410" type="line"/>
+			<point x="529" y="350" type="line"/>
+			<point x="240" y="350" type="line"/>
+			<point x="240" y="410" type="line"/>
+		</contour>
+	</outline>
+</glyph>

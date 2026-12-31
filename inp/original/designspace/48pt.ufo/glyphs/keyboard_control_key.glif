@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="keyboard_control_key" format="2">
+	<unicode hex="EAE6"/>
+	<advance width="960"/>
+	<outline>
+		<contour>
+			<point x="242" y="438" type="line"/>
+			<point x="480" y="675" type="line"/>
+			<point x="718" y="438" type="line"/>
+			<point x="760" y="480" type="line"/>
+			<point x="480" y="760" type="line"/>
+			<point x="200" y="480" type="line"/>
+		</contour>
+	</outline>
+</glyph>

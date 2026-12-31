@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="takeout_dining_2.fill" format="2">
+	<advance width="960"/>
+	<outline>
+		<contour>
+			<point x="120" y="80" type="line"/>
+			<point x="840" y="80" type="line"/>
+			<point x="802" y="767" type="line"/>
+			<point x="799" y="815"/>
+			<point x="730" y="880"/>
+			<point x="682" y="880" type="qcurve"/>
+			<point x="240" y="880" type="line"/>
+			<point x="190" y="880"/>
+			<point x="120" y="810"/>
+			<point x="120" y="760" type="qcurve"/>
+			<point x="120" y="680" type="line"/>
+			<point x="200" y="680" type="line"/>
+			<point x="200" y="760" type="line"/>
+			<point x="200" y="777"/>
+			<point x="223" y="800"/>
+			<point x="240" y="800" type="qcurve"/>
+			<point x="257" y="800"/>
+			<point x="279" y="775"/>
+			<point x="280" y="758" type="qcurve"/>
+			<point x="282" y="730" type="line"/>
+		</contour>
+		<contour>
+			<point x="224" y="160" type="line"/>
+			<point x="298" y="464" type="line"/>
+			<point x="317" y="160" type="line"/>
+		</contour>
+		<contour>
+			<point x="520" y="240" type="line"/>
+			<point x="520" y="400" type="line"/>
+			<point x="494" y="406"/>
+			<point x="460" y="449"/>
+			<point x="460" y="477" type="qcurve"/>
+			<point x="460" y="640" type="line"/>
+			<point x="500" y="640" type="line"/>
+			<point x="500" y="489" type="line"/>
+			<point x="530" y="489" type="line"/>
+			<point x="530" y="640" type="line"/>
+			<point x="570" y="640" type="line"/>
+			<point x="570" y="489" type="line"/>
+			<point x="600" y="489" type="line"/>
+			<point x="600" y="640" type="line"/>
+			<point x="640" y="640" type="line"/>
+			<point x="640" y="477" type="line"/>
+			<point x="640" y="449"/>
+			<point x="606" y="406"/>
+			<point x="580" y="400" type="qcurve"/>
+			<point x="580" y="240" type="line"/>
+		</contour>
+	</outline>
+</glyph>

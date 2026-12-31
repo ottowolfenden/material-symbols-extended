@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="contract_delete.fill" format="2">
+	<advance width="960"/>
+	<outline>
+		<contour>
+			<point x="677" y="106" type="line"/>
+			<point x="762" y="191" type="line"/>
+			<point x="847" y="106" type="line"/>
+			<point x="889" y="148" type="line"/>
+			<point x="804" y="233" type="line"/>
+			<point x="889" y="318" type="line"/>
+			<point x="847" y="360" type="line"/>
+			<point x="762" y="275" type="line"/>
+			<point x="677" y="360" type="line"/>
+			<point x="635" y="318" type="line"/>
+			<point x="720" y="233" type="line"/>
+			<point x="635" y="148" type="line"/>
+		</contour>
+		<contour>
+			<point x="360" y="640" type="line"/>
+			<point x="720" y="640" type="line"/>
+			<point x="720" y="700" type="line"/>
+			<point x="360" y="700" type="line"/>
+		</contour>
+		<contour>
+			<point x="360" y="520" type="line"/>
+			<point x="720" y="520" type="line"/>
+			<point x="720" y="580" type="line"/>
+			<point x="360" y="580" type="line"/>
+		</contour>
+		<contour>
+			<point x="225" y="80" type="qcurve"/>
+			<point x="612" y="80" type="line"/>
+			<point x="580" y="111"/>
+			<point x="548" y="191"/>
+			<point x="548" y="233" type="qcurve"/>
+			<point x="548" y="255"/>
+			<point x="557" y="299"/>
+			<point x="566" y="320" type="qcurve"/>
+			<point x="300" y="320" type="line"/>
+			<point x="300" y="820" type="line"/>
+			<point x="780" y="820" type="line"/>
+			<point x="780" y="447" type="line"/>
+			<point x="796" y="445"/>
+			<point x="826" y="439"/>
+			<point x="840" y="434" type="qcurve"/>
+			<point x="840" y="880" type="line"/>
+			<point x="240" y="880" type="line"/>
+			<point x="240" y="320" type="line"/>
+			<point x="120" y="320" type="line"/>
+			<point x="120" y="185" type="line"/>
+			<point x="120" y="141"/>
+			<point x="181" y="80"/>
+		</contour>
+	</outline>
+</glyph>

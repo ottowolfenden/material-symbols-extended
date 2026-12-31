@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="signal_cellular_4_bar" format="2">
+	<unicode hex="E1C8"/>
+	<advance width="960"/>
+	<outline>
+		<contour>
+			<point x="80" y="80" type="line"/>
+			<point x="880" y="80" type="line"/>
+			<point x="880" y="880" type="line"/>
+		</contour>
+	</outline>
+</glyph>

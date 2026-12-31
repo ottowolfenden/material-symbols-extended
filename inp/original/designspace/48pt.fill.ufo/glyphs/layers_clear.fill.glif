@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="layers_clear.fill" format="2">
+	<advance width="960"/>
+	<outline>
+		<contour>
+			<point x="650" y="415" type="line"/>
+			<point x="840" y="562" type="line"/>
+			<point x="480" y="842" type="line"/>
+			<point x="335" y="730" type="line"/>
+		</contour>
+		<contour>
+			<point x="736" y="329" type="line"/>
+			<point x="840" y="410" type="line"/>
+			<point x="790" y="447" type="line"/>
+			<point x="693" y="372" type="line"/>
+		</contour>
+		<contour>
+			<point x="830" y="65" type="line"/>
+			<point x="873" y="108" type="line"/>
+			<point x="116" y="865" type="line"/>
+			<point x="73" y="822" type="line"/>
+			<point x="240" y="656" type="line"/>
+			<point x="120" y="562" type="line"/>
+			<point x="480" y="282" type="line"/>
+			<point x="555" y="341" type="line"/>
+			<point x="598" y="298" type="line"/>
+			<point x="480" y="206" type="line"/>
+			<point x="170" y="447" type="line"/>
+			<point x="120" y="410" type="line"/>
+			<point x="480" y="130" type="line"/>
+			<point x="641" y="255" type="line"/>
+		</contour>
+	</outline>
+</glyph>

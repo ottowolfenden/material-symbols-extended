@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="flutter" format="2">
+	<unicode hex="F1DD"/>
+	<advance width="960"/>
+	<outline>
+		<contour>
+			<point x="236" y="345" type="line"/>
+			<point x="811" y="920" type="line"/>
+			<point x="540" y="920" type="line"/>
+			<point x="100" y="480" type="line"/>
+		</contour>
+		<contour>
+			<point x="540" y="40" type="line"/>
+			<point x="811" y="40" type="line"/>
+			<point x="574" y="277" type="line"/>
+			<point x="811" y="514" type="line"/>
+			<point x="540" y="514" type="line"/>
+			<point x="303" y="277" type="line"/>
+		</contour>
+	</outline>
+</glyph>

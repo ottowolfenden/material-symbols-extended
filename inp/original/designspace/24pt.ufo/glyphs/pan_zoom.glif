@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="pan_zoom" format="2">
+	<unicode hex="F655"/>
+	<advance width="960"/>
+	<outline>
+		<contour>
+			<point x="120" y="120" type="line"/>
+			<point x="360" y="120" type="line"/>
+			<point x="360" y="200" type="line"/>
+			<point x="256" y="200" type="line"/>
+			<point x="380" y="324" type="line"/>
+			<point x="324" y="380" type="line"/>
+			<point x="200" y="256" type="line"/>
+			<point x="200" y="360" type="line"/>
+			<point x="120" y="360" type="line"/>
+		</contour>
+		<contour>
+			<point x="636" y="580" type="line"/>
+			<point x="760" y="704" type="line"/>
+			<point x="760" y="600" type="line"/>
+			<point x="840" y="600" type="line"/>
+			<point x="840" y="840" type="line"/>
+			<point x="600" y="840" type="line"/>
+			<point x="600" y="760" type="line"/>
+			<point x="704" y="760" type="line"/>
+			<point x="580" y="636" type="line"/>
+		</contour>
+	</outline>
+</glyph>
