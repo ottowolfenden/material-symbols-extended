@@ -1,20 +1,6 @@
 {
     "name": "material-symbols-extended",
     "version": "0.0.0",
-    "description": "Variable Material Symbols fonts containing extra icons.",
-    "keywords": [
-        "font",
-        "icons",
-        "symbols",
-        "icon-font",
-        "material-symbols",
-        "material",
-        "material-design"
-    ],
-    "homepage": "https://github.com/ottowolfenden/material-symbols-extended#readme",
-    "bugs": {
-        "url": "https://github.com/ottowolfenden/material-symbols-extended/issues"
-    },
     "repository": {
         "type": "git",
         "url": "git+https://github.com/ottowolfenden/material-symbols-extended.git"
@@ -24,12 +10,32 @@
     "scripts": {
         "build": "scripts/build.sh"
     },
+    "dependencies": {
+        "fontkit": "^3.1.1",
+        "subset-font": "^2.10.0"
+    },
     "devDependencies": {
-        "@types/node": "^26.6.12",
+        "typescript": "^7.1.2",
         "tsx": "^4.23.18",
-        "typescript": "^7.1.2"
+        "@types/fontkit": "^2.0.9",
+        "@types/node": "^26.6.12",
+        "@types/subset-font": "^2.3.0"
     },
     "allowScripts": {
         "esbuild@0.28.2": true
-    }
+    },
+    "description": "Variable Material Symbols fonts containing extra icons.",
+    "homepage": "https://github.com/ottowolfenden/material-symbols-extended#readme",
+    "bugs": {
+        "url": "https://github.com/ottowolfenden/material-symbols-extended/issues"
+    },
+    "keywords": [
+        "font",
+        "icons",
+        "symbols",
+        "icon-font",
+        "material-symbols",
+        "material",
+        "material-design"
+    ]
 }
