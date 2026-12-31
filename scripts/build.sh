@@ -1,4 +1,6 @@
-#!/bin/bash
+#!/usr/bin/env bash
+
+(( BASH_VERSINFO[0] >= 5 )) || { echo "update bash to >=5.0"; exit 1; }
 
 set -e
 shopt -s nullglob
