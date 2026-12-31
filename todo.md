@@ -2,7 +2,7 @@
 
 2. ~~generate fontinfo.plist using inp/fontinfo.json (include ability to input version), maybe use ts with an xml library. then copy it into each dist/designspace master~~
 
-3. script to download all original svgs and place into inp/original/svg (could get svgs directly from font if quicker)
+3. script to download all original svgs and place into inp/original/svg (could get svgs directly from font if quicker using fontkit)
 
 4. script to combine inp/original/svg with inp/extended/svg (throwing on duplicates), place in dist/svg
 
@@ -16,7 +16,7 @@
 
 9.  generate a codepoints.json file and metadata.json so the fonts are easy to use (can continue doing this with python from the ttf produced but probably better to use fontkit so contributors don't have to install python dependencies)
 
-10. distribute variable and static fonts (ttf and woff2) as well as svgs (including original svgs) as an npm package. could also release fonts in gh releases using gh actions. npm package will have json files for processing icons (JSON file(s) with codepoints, tags, isExtended etc.), easy font updating and subsetting. will also have easy way to download a zip containing specific SVGs. probably can't use fonttools for subsetting since that must happen on devs' machines and cannot bundle python in an npm package. code for this will go in lib. will use [fontkit](https://www.npmjs.com/package/fontkit) and [subset-font](https://www.npmjs.com/package/subset-font)
+10. distribute variable and static fonts (ttf and woff2) as well as svgs (including original svgs) as an npm package. could also release fonts in gh releases using gh actions. npm package will have json files for processing icons (JSON file(s) with codepoints, tags, isExtended etc.), easy font updating and subsetting. will also have easy way to download a zip containing specific SVGs. probably can't use fonttools for subsetting since that must happen on devs' machines and cannot bundle python in an npm package. code for this will go in lib. will use [fontkit](https://www.npmjs.com/package/fontkit) and [subset-font](https://www.npmjs.com/package/subset-font). must use subset-font for subsetting and not fontkit as fontkit only supports embedding subsetted fonts in a pdf, not ttf/woff2 output.
 
 11. remove previous stuff and make /variable the project root
 
