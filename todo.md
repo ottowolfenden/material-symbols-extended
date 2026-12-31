@@ -1,6 +1,6 @@
 1. ~~script to copy over layercontents.plist, metainfo.plist and material-symbols-extended.designspace (no change)~~
 
-2. generate fontinfo.plist using inp/fontinfo.json (include ability to input version), maybe use ts with an xml library. then copy it into each dist/designspace master
+2. ~~generate fontinfo.plist using inp/fontinfo.json (include ability to input version), maybe use ts with an xml library. then copy it into each dist/designspace master~~
 
 3. download all original svgs and place into inp/original/svg (could get svgs directly from font if quicker)
 
