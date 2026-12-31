@@ -1,23 +1,20 @@
 {
     "*": {
         "familyName": "Material Symbols Extended",
-        "versionMajor": 0,
-        "versionMinor": 0,
-        "openTypeNameVersion": "Version 0.000",
-        "openTypeNameUniqueID": "0.000;OWLF;MaterialSymbolsExtended-Regular",
+        "openTypeNamePreferredFamilyName": "Material Symbols Extended",
+        "styleMapFamilyName": "Material Symbols Extended",
+        "openTypeNameCompatibleFullName": "Material Symbols Extended Regular",
+        "openTypeNamePreferredSubfamilyName": "Regular",
+        "styleName": "Regular",
+        "styleMapStyleName": "regular",
         "openTypeNameDesigner": "Otto Wolfenden",
         "openTypeNameManufacturer": "Otto Wolfenden",
         "openTypeOS2VendorID": "OWLF",
         "openTypeNameDescription": "An extended version of Material Symbols Outlined icon fonts containing extra icons missing from the original fonts.",
-        "openTypeNamePreferredFamilyName": "Material Symbols Extended",
-        "openTypeNameCompatibleFullName": "Material Symbols Extended Regular",
-        "openTypeNameWWSFamilyName": "Material Symbols Extended",
         "copyright": "Original Material Symbols glyphs: Copyright 2026 Google LLC. Additional glyphs: Copyright 2026 Otto Wolfenden.",
         "trademark": "Material Symbols is a Google product name. No affiliation or endorsement is implied.",
         "openTypeNameLicense": "Apache 2.0",
         "openTypeNameLicenseURL": "https://www.apache.org/licenses/LICENSE-2.0",
-        "styleMapStyleName": "regular",
-        "styleName": "Regular",
         "ascender": 1056,
         "capHeight": 960,
         "descender": -96,
@@ -25,7 +22,6 @@
         "openTypeHheaAscender": 1056,
         "openTypeHheaDescender": -96,
         "openTypeHheaLineGap": 0,
-        "openTypeOS2Type": [],
         "openTypeOS2TypoAscender": 1056,
         "openTypeOS2TypoDescender": -96,
         "openTypeOS2TypoLineGap": 0,
@@ -37,20 +33,8 @@
         "unitsPerEm": 960,
         "xHeight": 960
     },
-    "24pt": {
-        "postscriptFontName": "MaterialSymbolsExtended-Regular",
-        "styleMapFamilyName": "Material Symbols Extended"
-    },
-    "24pt.fill": {
-        "postscriptFontName": "MaterialSymbolsExtendedFilled-Regular",
-        "styleMapFamilyName": "Material Symbols Extended Filled"
-    },
-    "48pt": {
-        "postscriptFontName": "MaterialSymbolsExtended48pt-Regular",
-        "styleMapFamilyName": "Material Symbols Extended 48pt"
-    },
-    "48pt.fill": {
-        "postscriptFontName": "MaterialSymbolsExtendedFilled48pt-Regular",
-        "styleMapFamilyName": "Material Symbols Extended Filled 48pt"
-    }
+    "24pt": { "postscriptFontName": "MaterialSymbolsExtended-Regular" },
+    "24pt.fill": { "postscriptFontName": "MaterialSymbolsExtendedFilled-Regular" },
+    "48pt": { "postscriptFontName": "MaterialSymbolsExtended48pt-Regular" },
+    "48pt.fill": { "postscriptFontName": "MaterialSymbolsExtendedFilled48pt-Regular" }
 }
