@@ -7,7 +7,7 @@ This is currently a work in progress. The listed icons have been produced in [ot
 ## Progress
 - [x] script to copy over layercontents.plist, metainfo.plist and material-symbols-extended.designspace (no change)
 - [x] generate fontinfo.plist using inp/fontinfo.json (include ability to input version), maybe use ts with an xml library. then copy it into each dist/designspace master
-- [ ] script to download all original svgs and place into inp/original/svg (could get svgs directly from font if quicker using fontkit)
+- [x] script to download all original svgs and place into inp/original/svg (could get svgs directly from font if quicker using fontkit)
 - [ ] script to combine inp/original/svg with inp/extended/svg (throwing on duplicates), place in dist/svg
 - [ ] manually edit the path points of all the existing extended glyphs to create a standalone font with just the extended glyphs in inp/extended/designspace, then copy over the glifs into dist/designspace/*.ufo/glyphs. also copy over glifs from inp/original (move away from prepending underscores for all extended names and instead just check for ligature conflicts in the build script)
 - [ ] generate lib.plist (names of all glyphs from contents of original/font/24pt and extended/font/24pt.ufo/glyphs/*.glif). must handle edge cases, e.g .notdef is called _notdef
