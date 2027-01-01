@@ -16,3 +16,5 @@ done
 
 cp inp/material-symbols-extended.designspace dist/designspace
 cp -R inp/{original,extended}/svg/* dist/svg
+
+(cd scripts; npx tsx gen-fontinfo.mts)
