@@ -33,8 +33,10 @@ const toSVG = (glyph: Glyph, instance: { "opsz": number; "FILL": number }, font:
     ].join(" ");
 };
 
+console.log("fetching css");
 const css = await fetch(cssUrl, { headers }).then(r => r.text());
 const fontUrl = css.substring(css.indexOf("url(") + 4, css.indexOf(")", css.indexOf("url(")));
+console.log("fetching font");
 const woff2 = await fetch(fontUrl).then(r => r.arrayBuffer());
 await writeFile("/tmp/font.woff2", Buffer.from(woff2));
 
@@ -46,6 +48,7 @@ const instances = {
     "48pt.fill": { "opsz": 48, "FILL": 1 }
 };
 
+console.log(`extracting svgs`);
 await Promise.all(
     Object.entries(instances).map(async ([k, instance]) => {
         const font = fontKit.getVariation(instance);

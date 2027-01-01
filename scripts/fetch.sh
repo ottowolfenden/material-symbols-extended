@@ -5,5 +5,4 @@
 cd "$(dirname "${BASH_SOURCE[0]}")"/.. || exit
 
 rm -rf inp/original/svg; mkdir inp/original/svg
-echo "fetching svgs"
-(cd scripts && npx tsx fetch-svgs.mts) && echo "fetched svgs"
+(cd scripts && npx tsx fetch-svgs.mts)
